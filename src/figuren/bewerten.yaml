@@ -26,7 +26,7 @@ blocks:
             info: Leihen ist nichts Falsches.
           - text: "Jonas sagte: „Ich habe es noch nicht fertig.“"
             correct: true
-            info: Damit verschweigt er den Schaden und sagt Aylin etwas Falsches.
+            info: Damit weicht er aus und verschweigt den Schaden.
           - text: Am nächsten Tag fragte Aylin danach.
             correct: false
             info: Das tut Aylin, nicht Jonas.
@@ -85,12 +85,12 @@ blocks:
                   }
                 - {
                     id: d,
-                    text: "Lilli weinte, weil sie die Kette ihrer Oma verloren hatte.",
+                    text: "Zu Hause hörte sie, dass Lilli weinte, weil sie die Kette ihrer Oma verloren hatte.",
                     feld: eigenschaften,
                     grund: "",
                   }
               urteile:
-                - { id: gut, text: "Ich finde Sofias Verhalten am Ende richtig.", belege: [c] }
+                - { id: gut, text: "Ich finde Sofias Verhalten am Ende richtig.", belege: [c, d] }
                 - {
                     id: schlecht,
                     text: "Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte.",
@@ -206,8 +206,8 @@ blocks:
       - type: open-task
         id: eigenes-urteil
         task:
-          Schreibe dein Urteil über Maliks Verhalten. Beginne mit „Ich finde es … , dass …, weil …“ und nenne eine Stelle
-          aus dem Text.
+          Schreibe dein Urteil über Maliks Verhalten. Beginne mit „Ich finde es …, dass …, weil …“ und nenne eine Stelle aus
+          dem Text.
         points:
           - {
               text: "Das Urteil ist klar, richtig oder falsch oder etwas dazwischen.",

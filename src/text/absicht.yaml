@@ -39,10 +39,10 @@ blocks:
           Frage: **Was will der Text von mir?**
 
           - **erzählen:** Du sollst mit jemandem mitfiebern. Eine Figur erlebt etwas nacheinander.
-          - **beschreiben:** Du sollst etwas vor dir sehen. Farbe, Form und Größe, keine Ereignisse.
+          - **beschreiben:** Du sollst etwas vor dir sehen. Farbe, Form und Größe eines bestimmten Dings oder Tiers, keine Ereignisse.
           - **informieren:** Du sollst etwas wissen. Aussagen, die man nachprüfen kann.
           - **anleiten:** Du sollst etwas tun. „Nimm …“, „Zuerst …, dann …“.
-          - **überzeugen:** Du sollst etwas glauben oder mitmachen. Eine Meinung mit „weil“ oder „unbedingt“.
+          - **überzeugen:** Du sollst etwas glauben oder mitmachen. Eine Meinung mit „weil“ oder „unbedingt“, oder eine Einladung mit Lob („spannend!“), auch wenn sie mit „Komm!“ beginnt.
       - type: note
         title: Merke
         blocks:
@@ -123,7 +123,7 @@ blocks:
         points:
           - { text: "Die beiden Texte haben verschiedene Absichten.", source: /text/absicht/#erklaerung }
           - {
-              text: "Zu jeder Absicht passt mindestens ein erkennbares Zeichen aus der Tabelle.",
+              text: "Zu jeder Absicht passt mindestens ein erkennbares Zeichen aus der Liste.",
               source: /text/absicht/#erklaerung,
             }
           - { text: "Die Sätze sind vollständig.", kind: form }

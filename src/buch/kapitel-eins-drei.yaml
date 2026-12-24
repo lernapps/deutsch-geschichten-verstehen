@@ -13,8 +13,7 @@ blocks:
         text: |
           Ich kann ein Buch Kapitel für Kapitel lesen und das Wichtige festhalten.
 
-          **Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln. Bevor du liest: Was könnte in einer Dose unter einem
-          Baum liegen?
+          **Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln.
       - type: single-choice
         id: vermutung
         text: Was hilft dir beim Lesen eines langen Buches am meisten?

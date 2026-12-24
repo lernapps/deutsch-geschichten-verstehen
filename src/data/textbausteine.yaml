@@ -40,11 +40,11 @@
   saetze:
     [
       "Am {a} öffnete {b} leise die Tür und lauschte in den Flur.",
-      "{b} rannte am {a} bis zur Ecke, denn dort wartete niemand.",
+      "{b} rannte am {a} schnell bis zur Ecke, weil dort der Bus hielt.",
     ]
   woerter:
     a: [Montag, Abend, Morgen]
-    b: [Mia, Paul, die Schnecke Berta]
+    b: [Mia, Paul, Berta]
   hinweis: "Gibt es jemanden, der erzählt, was passiert?"
 - runde: gattungen
   fach: dramatik

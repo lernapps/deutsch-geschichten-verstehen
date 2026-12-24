@@ -2,8 +2,8 @@ title: Erfunden oder wirklich?
 description: Sachtexte und erzählende Texte unterscheiden, mit Grenzfällen.
 competencies: [fiktion-und-wirklichkeit]
 scope: |
-  Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt eine erfundene Welt, auch
-  wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
+  Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt, was eine Figur erlebt, und ist oft
+  erfunden, auch wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
 blocks:
   - type: section
     id: einstieg
@@ -11,7 +11,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ich kann sagen, ob ein Text von der wirklichen Welt berichtet oder eine erfundene Welt erzählt.
+          Ich kann sagen, ob ein Text von der wirklichen Welt berichtet oder etwas Erfundenes erzählt.
 
           **Text A:** Igel halten von etwa November bis März Winterschlaf. Dabei sinkt ihre Körpertemperatur stark, und sie
           leben von ihrem Fett.
@@ -40,7 +40,7 @@ blocks:
         text: |
           Ein **Sachtext** berichtet über die wirkliche Welt. Du kannst seine Angaben nachprüfen.
 
-          Ein **erzählender Text** erzählt eine erfundene Welt. Darin erlebt eine Figur etwas. Dinge wie ein sprechender
+          Ein **erzählender Text** erzählt, was eine Figur erlebt. Oft ist das erfunden. Dinge wie ein sprechender
           Igel können darin geschehen.
       - type: example
         title: Achtung, Falle
@@ -122,6 +122,9 @@ blocks:
           - text: In Deutschland gibt es mehrere Zoos.
             correct: true
             info: Das kannst du auf einer Liste der Zoos nachsehen.
+          - text: Igel legen Eier.
+            correct: true
+            info: Das kannst du nachprüfen, und es ist falsch. Igel bekommen lebende Junge. Auch ein Sachtext kann Fehler enthalten.
           - text: Der Zoo schloss traurig seine Augen.
             correct: false
             info: Ein Zoo hat keine Augen. Das erzählt eine erfundene Welt.

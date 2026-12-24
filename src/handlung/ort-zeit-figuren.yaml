@@ -13,7 +13,7 @@ blocks:
         text: |
           Ich kann erschließen, wo und wann eine Geschichte spielt und wer die Hauptfigur ist.
 
-          „Der letzte Bus war längst weg. Hinter dem Tresen wischte die Verkäuferin schon die Theke ab, und im Regal
+          „Der letzte Bus war längst weg. Die Verkäuferin wischte schon die Theke ab, und im Regal
           standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
       - type: single-choice
         id: wo-ist-jule
@@ -65,8 +65,7 @@ blocks:
       - type: quote
         text: |
           „Warte doch!“, rief Ole. Seine große Schwester war schon drei Stände weiter. Überall roch es nach Äpfeln und
-          Zwiebeln, und eine Frau wog Kartoffeln ab. Ole hatte sich an einem Luftballon festgehalten, und nun war er
-          davongeflogen.
+          Zwiebeln, und eine Frau wog Kartoffeln ab. Ole hatte nur kurz seinen Luftballon losgelassen, und schon flog der davon.
         origin: { author: Für diese App geschrieben, work: Oles Ballon, year: 2026 }
         source: Für diese App geschrieben
         licence: CC-BY-4.0
@@ -99,7 +98,7 @@ blocks:
             info: Sie ist wichtig für Ole, aber erzählt wird, was Ole erlebt.
         explanation: Die Hauptfigur ist die Figur, um die sich die Geschichte dreht.
       - type: text
-        text: Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Ort und Zeit erschließt du aus den Schritten.
+        text: Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Lies dazu jeden Schritt genau.
       - type: vue-component
         id: fuss-treppe
         component: Handlungstreppe

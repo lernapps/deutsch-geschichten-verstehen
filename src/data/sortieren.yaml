@@ -126,7 +126,7 @@
         fach: sach,
         text: "Liebe Klasse, der Ausflug beginnt am Freitag um acht Uhr am Schultor.",
         hinweis: "Ein Brief kann beides sein. Ist hier etwas erfunden?",
-        grenzfall: "Die Form ist ein Brief, der Inhalt stimmt nachprüfbar. Es ist ein Sachtext.",
+        grenzfall: "Die Form ist ein Brief, der Brief berichtet, was wirklich geplant ist. Es ist ein Sachtext.",
       }
     - {
         id: z1,
@@ -150,7 +150,7 @@
     - {
         id: z4,
         fach: erzaehl,
-        text: "Mia sah den Hund an und dachte, er habe ihr gerade zugezwinkert.",
+        text: "Mia sah den Hund an. Da zwinkerte er und flüsterte: „Psst!“",
         hinweis: "Wird von einer Figur erzählt, die nur im Text lebt?",
       }
 - id: gattungen
@@ -175,7 +175,7 @@
     - {
         id: l3,
         fach: lyrik,
-        text: "In einem leeren Haselstrauch,\nda sitzen drei Spatzen, Bauch an Bauch.",
+        text: "In einem leeren Haselstrauch\nda sitzen drei Spatzen, Bauch an Bauch.",
         hinweis: "Achte auf die Zeilen: Endet jede an einer festen Stelle?",
       }
     - {
@@ -233,9 +233,9 @@
     - {
         id: p3,
         fach: passiert,
-        text: "Ilyas erzählt, dass alle im Haus Herrn Brandt für unfreundlich halten.",
+        text: "Alle im Haus halten Herrn Brandt für unfreundlich.",
         hinweis: "Berichtet der Satz, was im Buch geschieht?",
-        grenzfall: "„Alle halten ihn für unfreundlich“ ist eine Meinung, aber sie gehört zum Buch: Ilyas sagt sie. Deshalb ist es „Was passiert?“.",
+        grenzfall: "Das ist eine Meinung, aber nicht deine: So steht es in Kapitel 2. Deshalb gehört der Satz zu „Was passiert?“.",
       }
     - {
         id: d1,
@@ -252,7 +252,7 @@
     - {
         id: f1,
         fach: frage,
-        text: "Warum hat Hanna den Schlüssel wohl so gut versteckt?",
+        text: "Warum schimpft Herr Brandt wohl über jeden Ball im Hof?",
         hinweis: "Weißt du die Antwort schon, oder willst du sie wissen?",
       }
     - {

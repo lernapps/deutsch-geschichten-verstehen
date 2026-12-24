@@ -82,13 +82,13 @@
     - {
         "id": "s2",
         "ab": 8,
-        "text": "Eine Böe reißt {name} die Schnur aus der Hand.",
+        "text": "Eine Böe reißt {name} die Schnur aus der Hand, und der Drachen treibt davon.",
         "grund": "Die Schnur kann nur wegfliegen, wenn der Drachen schon in der Luft ist.",
       }
     - {
         "id": "s3",
         "ab": 3,
-        "text": "Der Drachen von {name} verfängt sich beim Steigen hoch oben in der alten Eiche auf der Wiese.",
+        "text": "Der Drachen von {name} verfängt sich hoch oben in der alten Eiche auf der Wiese.",
         "grund": "Hängen bleiben kann er erst, wenn er fliegt.",
       }
     - {
@@ -118,8 +118,8 @@
     - {
         "id": "s8",
         "ab": 5,
-        "text": "{name} bindet sich die Schnur diesmal fest ums Handgelenk.",
-        "grund": "Das tut {name}, weil der Drachen einmal weggeflogen ist.",
+        "text": "{name} wickelt die Schnur auf und läuft mit dem Drachen froh nach Hause.",
+        "grund": "Nach Hause geht {name} erst, wenn der Drachen wieder unten ist.",
       }
 - id: kuchen
   titel: "Der Kuchen für die Nachbarin"
@@ -281,7 +281,7 @@
         "id": "s6",
         "ab": 3,
         "text": "Endlich fliegt der Mond bis an seinen Platz am Himmel, aber dort wackelt er gefährlich.",
-        "grund": "„Endlich“: Vorher hat {name} schon versucht, den Mond hochzubekommen.",
+        "grund": "Erst muss der Mond gefunden sein. „Endlich“ zeigt: Er kommt nicht sofort hinauf.",
       }
     - {
         "id": "s7",

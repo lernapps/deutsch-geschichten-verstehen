@@ -14,7 +14,7 @@ blocks:
           Ich kann zu einer Figur sammeln, was der Text über sie sagt.
 
           „Mia zog ihre gelben Gummistiefel an. Sie wollte unbedingt den Frosch im Teich sehen. Ihrem Nachbarn Herrn Koch
-          half sie dabei jeden Sonntag beim Gießen.“
+          half sie jeden Sonntag beim Gießen.“
       - type: single-choice
         id: was-ist-wunsch
         text: Welche Stelle sagt, was Mia will?
@@ -22,7 +22,7 @@ blocks:
           - text: Mia zog ihre gelben Gummistiefel an.
             correct: false
             info: Das kann man sehen. Es gehört zum Aussehen.
-          - text: Ihrem Nachbarn half sie jeden Sonntag beim Gießen.
+          - text: Ihrem Nachbarn Herrn Koch half sie jeden Sonntag beim Gießen.
             correct: false
             info: Das zeigt, wie sie zu ihrem Nachbarn steht und wie sie ist.
           - text: Sie wollte unbedingt den Frosch im Teich sehen.
@@ -52,7 +52,7 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Tippe eine Textstelle an und dann ein Feld. Beginne mit vier Stellen.
+        text: Tippe eine Textstelle an und dann ein Feld. Beginne mit fünf Stellen.
       - type: vue-component
         id: karte-vier
         component: Figurenkarte
@@ -60,7 +60,7 @@ blocks:
           modus: felder
           figuren: { data: figuren }
           auswahl: paula,emil
-          anzahl: 4
+          anzahl: 5
           texte: &texte
             aufgabe: "Die Figurenkarte: {name}"
             haupt: Hauptfigur
@@ -82,17 +82,19 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                m2: eigenschaften
                 m5: aussehen
-                m4: beziehungen
+                m6: eigenschaften
+                m2: eigenschaften
                 m3: wuensche
+                m4: beziehungen
           rejected:
             - seed: 1
               answer:
-                m2: aussehen
-                m5: aussehen
-                m4: beziehungen
+                m5: eigenschaften
+                m6: eigenschaften
+                m2: eigenschaften
                 m3: wuensche
+                m4: beziehungen
       - type: text
         text: Jetzt mit sechs Stellen.
       - type: vue-component

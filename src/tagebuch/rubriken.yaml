@@ -108,4 +108,4 @@ blocks:
             }
           - { text: "Beide sind ganze Sätze.", kind: form }
         solution: |
-          Zum Beispiel: Frage: „Woher hat Herr Brandt das H?“ Gedanke: „Ich finde, Ilyas hat recht.“
+          Zum Beispiel: Frage: „Wofür steht das H?“ Gedanke: „Ich finde, Ilyas hat recht.“

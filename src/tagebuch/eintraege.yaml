@@ -57,7 +57,7 @@ blocks:
         text: Jedem Eintrag fehlt vor allem eines. Ordne zu.
         pairs:
           - {
-              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen.“",
+              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“",
               right: eigene Worte,
             }
           - { left: "„Nela findet die Dose und versteckt sie. Ich finde das falsch.“", right: die Angabe der Stelle }
@@ -74,6 +74,9 @@ blocks:
           - text: Ist ein eigener Gedanke dabei?
             correct: true
             info: "„Ich freue mich …“ ist ein eigener Gedanke."
+          - text: Sind es eigene Worte?
+            correct: true
+            info: Kein Satz ist aus dem Buch abgeschrieben.
           - text: Ist eine Lieblingsstelle wörtlich abgeschrieben?
             correct: false
             info: Es steht kein Zitat mit Anführungszeichen da.

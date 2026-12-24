@@ -55,9 +55,9 @@
     - { id: m3, text: "will Erfinder werden", feld: wuensche, grund: "„will werden“ zeigt einen Wunsch." }
     - {
         id: m4,
-        text: "hilft seiner kleinen Schwester bei den Aufgaben",
+        text: "ist der große Bruder von Lea",
         feld: beziehungen,
-        grund: "Es geht darum, wie Emil zu seiner Schwester steht.",
+        grund: "Es geht darum, wie Emil zu Lea steht.",
       }
     - { id: m5, text: "trägt eine Brille mit rundem Gestell", feld: aussehen, grund: "Die Brille kann man sehen." }
     - {
@@ -79,23 +79,18 @@
         text: "Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat.",
         passend: [ehrlich, aufrichtig],
         falsch: [unehrlich, feige, gleichgültig, geizig],
-        grund: "Er sagt die Wahrheit, auch wenn er auch schweigen könnte.",
+        grund: "Er sagt die Wahrheit, auch wenn er schweigen könnte.",
       }
 - id: nela
   name: Nela
   rolle: haupt
   stellen:
-    - {
-        id: n1,
-        text: "trägt nach der Gartenarbeit Erde unter den Nägeln",
-        feld: aussehen,
-        grund: "Die Erde kann man sehen.",
-      }
+    - { id: n1, text: "trägt beim Suchen ihre gelbe Jacke", feld: aussehen, grund: "Die Jacke kann man sehen." }
     - {
         id: n2,
-        text: "denkt immer wieder an den Zettel",
+        text: "gibt bei Rätseln keine Ruhe",
         feld: eigenschaften,
-        grund: "So ist Nela: Sie will Rätsel verstehen.",
+        grund: "So ist Nela immer wieder: neugierig.",
       }
     - {
         id: n3,
@@ -133,12 +128,7 @@
         feld: wuensche,
         grund: "Hier geht es um das, was er vorhat.",
       }
-    - {
-        id: b4,
-        text: "vermisst seine verstorbene Frau Hanna",
-        feld: beziehungen,
-        grund: "Es geht darum, wie er zu Hanna steht.",
-      }
+    - { id: b4, text: "war mit Hanna verheiratet", feld: beziehungen, grund: "Es geht darum, wie er zu Hanna steht." }
     - {
         id: b5,
         text: "pflanzt mit Nela und Ilyas",
@@ -147,7 +137,7 @@
       }
     - {
         id: b6,
-        text: "liest den Brief zweimal",
+        text: "ist hinter seiner rauen Art freundlich",
         feld: eigenschaften,
-        grund: "Die Stelle zeigt, dass ihm die Worte sehr wichtig sind: gefühlvoll.",
+        grund: "So ist er eigentlich: Er kocht Kakao und holt Nela zum Pflanzen ab.",
       }

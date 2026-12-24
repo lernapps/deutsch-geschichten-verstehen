@@ -51,7 +51,9 @@ blocks:
         explanation: Die Gedichte. Sie sind in Verse geteilt, oft auch in Strophen (Abschnitte), oft mit Reim.
       - type: definition
         term: Dramatik
-        explanation: "Die Theaterstücke. Vor jedem Satz steht, wer spricht. Regieanweisungen in Klammern sagen, wie gespielt wird."
+        explanation:
+          "Die Theaterstücke. Vor jeder Rede steht, wer spricht. Regieanweisungen, meist in Klammern, sagen, wie
+          gespielt wird."
       - type: note
         title: Merke
         blocks:
@@ -120,6 +122,8 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: Die Gedichtzeilen auf den Karten stammen von Christian Morgenstern und Johann Wolfgang von Goethe.
       - type: vue-component
         id: sortieren-formen
         component: Sortieren
