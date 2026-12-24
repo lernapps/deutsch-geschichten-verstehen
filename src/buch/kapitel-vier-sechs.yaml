@@ -19,7 +19,7 @@ blocks:
         options:
           - text: Sie mag den Schlüssel so gern.
             correct: false
-            info: Davon steht nichts da. Lies Kapitel 2 noch einmal.
+            info: Davon steht nichts da. Schau im Übungsbuch in Kapitel 2 nach.
           - text: Sie weiß nicht, wo Herr Brandt wohnt.
             correct: false
             info: Er wohnt im Erdgeschoss, das weiß sie.

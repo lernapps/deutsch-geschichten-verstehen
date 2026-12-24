@@ -144,6 +144,8 @@ blocks:
             correct: true
             info: Der Grund nennt, was das Zurückgeben für Lilli bedeutet.
         explanation: Eine gute Begründung nennt, warum das Verhalten anderen nützt oder schadet.
+      - type: text
+        text: "Wer ein Verhalten bewertet, muss wissen, was geschieht. Darum wiederholst du hier die Handlungstreppe."
       - type: vue-component
         id: treppe-wiederholen
         component: Handlungstreppe

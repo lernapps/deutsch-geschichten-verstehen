@@ -1,5 +1,5 @@
 title: Drei Formen
-description: Epik, Lyrik und Dramatik an ihren Merkmalen erkennen, mit Grenzfällen.
+description: Erzählung, Gedicht und Theaterstück an ihren Merkmalen erkennen, auch in schwierigen Fällen.
 competencies: [epik-lyrik-dramatik]
 scope: |
   Erzählungen (Epik) haben eine Erzählstimme und Fließtext. Gedichte (Lyrik) sind in Verse und oft in Strophen geteilt,
@@ -27,7 +27,7 @@ blocks:
           FROSCH (lacht): Du spinnst.
       - type: single-choice
         id: welche-form
-        text: Welcher Text ist in Verse geteilt?
+        text: Ein Vers ist eine Zeile eines Gedichts. Welcher Text ist in Verse geteilt?
         options:
           - text: Text A
             correct: false
@@ -82,7 +82,7 @@ blocks:
     title: Zwei Gedichte
     blocks:
       - type: text
-        text: Lies zwei Gedichte. Achte auf die Verse.
+        text: "Lies zwei Gedichte. Achte auf die Verse. („Ästhetisch“ heißt hier: auf Schönheit bedacht.)"
       - type: quote
         text: |
           Ein Wiesel\

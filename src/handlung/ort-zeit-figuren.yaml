@@ -11,7 +11,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ich kann erschließen, wo und wann eine Geschichte spielt und wer die Hauptfigur ist.
+          Ich kann herausfinden (erschließen), wo und wann eine Geschichte spielt und wer die Hauptfigur ist.
 
           „Der letzte Bus war längst weg. Die Verkäuferin wischte schon die Theke ab, und im Regal
           standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
@@ -35,7 +35,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Unten an der Handlungstreppe stehen drei Fragen: **Wo? Wann? Wer?**
+          Die Handlungstreppe kennst du schon. Unten an ihr, am **Fuß**, stehen drei Fragen: **Wo? Wann? Wer?**
 
           Ort und Zeit stehen oft nicht direkt da. Du erschließt sie aus **Hinweisen**: Was sieht man? Was machen die
           Leute? Welches Licht, welche Geräusche? „Die Laternen gingen an“ heißt zum Beispiel: Es wird dunkel, es ist Abend.
@@ -49,6 +49,9 @@ blocks:
             text: |
               - Ort und Zeit: Suche den Hinweis, der es verrät.
               - Hauptfigur: Frage „Um wen geht es vor allem?“, nicht „Wer redet zuerst?“
+      - type: definition
+        term: Hauptfigur
+        explanation: Die Figur, um die es in einer Geschichte vor allem geht.
   - type: section
     id: uebung
     title: Übung
@@ -61,6 +64,7 @@ blocks:
           - { left: "Der Hahn kräht, und die Zeitung liegt noch vor der Tür.", right: früher Morgen }
           - { left: "Die Kinder packen auf dem Schulhof ihre Brote aus.", right: Pause am Vormittag }
           - { left: "Überall liegt Schnee, und alle tragen Handschuhe.", right: Winter }
+        hint: Suche in jedem Satz, was man sehen oder hören kann. Welche Zeit passt dazu?
         explanation: "Ort und Zeit stehen oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie."
       - type: quote
         text: |
@@ -162,3 +166,21 @@ blocks:
                 rollen:
                   Nele: haupt
                   Bruder Tom: neben
+      - type: open-task
+        id: fuss-eigen
+        task:
+          Schreibe den Anfang einer Geschichte in zwei bis drei Sätzen. Verrate Ort und Zeit nur durch Hinweise. Schreibe
+          darunter, wo und wann sie spielt und wer die Hauptfigur ist.
+        points:
+          - {
+              text: "Ort und Zeit stehen nicht wörtlich im Anfang, man erkennt sie an Hinweisen.",
+              source: /handlung/ort-zeit-figuren/#erklaerung,
+            }
+          - {
+              text: "Die Hauptfigur ist die Figur, um die es vor allem geht.",
+              source: /handlung/ort-zeit-figuren/#erklaerung,
+            }
+          - { text: Die Sätze sind vollständig., kind: form }
+        solution: |
+          Zum Beispiel: „Die Laternen gingen an. Zwischen den Regalen suchte Ayla ihre Mutter, während die Verkäufer die Kisten
+          stapelten.“ Ort: ein Supermarkt. Zeit: Abend. Hauptfigur: Ayla.

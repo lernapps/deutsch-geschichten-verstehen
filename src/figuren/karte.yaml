@@ -33,14 +33,14 @@ blocks:
     id: erklaerung
     title: Die vier Felder
     blocks:
-      - type: table
-        caption: Was gehört in welches Feld?
-        header: [Feld, Frage, Beispiel]
-        rows:
-          - [Aussehen, "Was kann man sehen?", "trägt gelbe Stiefel"]
-          - [Eigenschaften, "Wie ist die Figur?", "hilft gern, ist geduldig"]
-          - [Wünsche, "Was will sie?", "möchte den Frosch sehen"]
-          - [Beziehungen, "Wie steht sie zu anderen?", "ist mit Herrn Koch befreundet"]
+      - type: text
+        text: |
+          Jede Stelle über eine Figur gehört in eines von vier Feldern:
+
+          - **Aussehen:** Was kann man sehen? „trägt gelbe Stiefel“
+          - **Eigenschaften:** Wie ist die Figur? „hilft gern, ist geduldig“
+          - **Wünsche:** Was will sie? „möchte den Frosch sehen“
+          - **Beziehungen:** Wie steht sie zu anderen? „ist mit Herrn Koch befreundet“
       - type: note
         title: Merke
         blocks:
@@ -52,7 +52,9 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Tippe eine Textstelle an und dann ein Feld. Beginne mit fünf Stellen.
+        text:
+          Paula und Emil sind Kinder aus der 5. Klasse und befreundet. Tippe eine Textstelle an und dann ein Feld. Beginne
+          mit fünf Stellen.
       - type: vue-component
         id: karte-vier
         component: Figurenkarte
@@ -103,7 +105,7 @@ blocks:
         props:
           modus: felder
           figuren: { data: figuren }
-          auswahl: paula,emil,nela
+          auswahl: paula,emil
           anzahl: 6
           texte: *texte
         examples:

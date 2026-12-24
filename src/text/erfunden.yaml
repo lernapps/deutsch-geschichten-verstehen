@@ -1,5 +1,5 @@
 title: Erfunden oder wirklich?
-description: Sachtexte und erzählende Texte unterscheiden, mit Grenzfällen.
+description: Sachtexte und erzählende Texte unterscheiden, auch in schwierigen Fällen.
 competencies: [fiktion-und-wirklichkeit]
 scope: |
   Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt, was eine Figur erlebt, und ist oft
@@ -42,6 +42,9 @@ blocks:
 
           Ein **erzählender Text** erzählt, was eine Figur erlebt. Oft ist das erfunden. Dinge wie ein sprechender
           Igel können darin geschehen.
+      - type: definition
+        term: Sachtext
+        explanation: Ein Text über die wirkliche Welt, dessen Angaben man nachprüfen kann.
       - type: example
         title: Achtung, Falle
         blocks:
@@ -56,6 +59,7 @@ blocks:
         blocks:
           - type: text
             text: |
+              - Eine **Figur** ist ein Mensch, Tier oder Ding, das in einer Geschichte etwas erlebt.
               - Frage: „Kann ich das nachprüfen?“ und „Gibt es diese Figur nur im Text?“
               - Ein echter Ort, ein echter Name oder ein Brief machen einen Text noch nicht zu einem Sachtext.
   - type: section

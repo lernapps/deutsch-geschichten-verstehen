@@ -28,7 +28,7 @@ blocks:
           - Lena läuft los, um die Katze zu holen.
           - Es beginnt zu schütten.
           - Lena steht nass vor ihrem Vater.
-        hint: "„Ich war losgelaufen“ heißt: Das Loslaufen war schon vorher. Erst danach fing es an zu schütten."
+        hint: "Achte auf „war losgelaufen“: So sagt man, dass etwas schon vorher geschehen ist."
         explanation: "Lena erzählt zuerst das Ende. Am Anfang steht der Hund, denn ohne ihn säße die Katze nicht auf dem Dach. „war losgelaufen“ heißt: Das war schon vorher. Lena lief also los, bevor es zu schütten begann."
         links:
           - title: Handlung (Wikipedia)
@@ -47,6 +47,9 @@ blocks:
 
           Ein Schritt ist besonders: der **Höhepunkt**. Dort ist die **Spannung** am größten: Du willst unbedingt wissen,
           wie es weitergeht, denn noch ist offen, wie es ausgeht. Danach löst sich die Spannung. Im Beispiel trägt er einen Rahmen.
+      - type: definition
+        term: Höhepunkt
+        explanation: Der Schritt mit der größten Spannung, an dem noch offen ist, wie es ausgeht.
       - type: vue-component
         id: beispiel
         component: HandlungstreppeAnzeige

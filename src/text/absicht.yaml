@@ -15,7 +15,7 @@ blocks:
 
           **Zettel am Kühlschrank:** „Nimm die Butter heraus. Lass sie eine Stunde liegen. Rühre dann den Zucker unter.“
 
-          **Anfang eines Heftes:** „Als Ben die Butter suchte, saß darauf schon die Katze.“
+          **Anfang eines Heftes:** „Als Finn die Butter suchte, saß darauf schon die Katze.“
       - type: single-choice
         id: will-zettel
         text: Was will der Zettel am Kühlschrank von dir?
@@ -87,12 +87,12 @@ blocks:
       - type: single-choice
         id: brief-absicht
         text: |
-          „Liebe Frau Kaya, der Ausflug beginnt am Freitag um acht Uhr am Schultor.“ Was will der Text vor allem?
+          „Lieber Herr Adler, der Ausflug beginnt am Freitag um acht Uhr am Schultor.“ Was will der Text vor allem?
         options:
           - text: Er will erzählen.
             correct: false
             info: Niemand erlebt etwas. Es wird eine Tatsache mitgeteilt.
-          - text: Er will, dass Frau Kaya etwas weiß.
+          - text: Er will, dass Herr Adler etwas weiß.
             correct: true
             info: Ort und Uhrzeit sind Angaben, die man sich merken und nachprüfen kann.
           - text: Er will überzeugen.

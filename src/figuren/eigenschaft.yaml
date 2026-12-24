@@ -7,17 +7,17 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Was verrät eine Handlung?
+    title: Was verrät, was jemand tut?
     blocks:
       - type: text
         text: |
           Ich kann aus dem Handeln einer Figur auf ihre Eigenschaften und Wünsche schließen.
 
-          „Ben findet auf dem Schulweg einen Geldschein. Er bringt ihn ins Sekretariat, obwohl er selbst gern ein Heft
+          „Noah findet auf dem Schulweg einen Geldschein. Er bringt ihn ins Sekretariat, obwohl er selbst gern ein Heft
           hätte.“
       - type: single-choice
-        id: ben-eigenschaft
-        text: Welches Wort beschreibt Ben nach dieser Stelle?
+        id: noah-eigenschaft
+        text: Welches Wort beschreibt Noah nach dieser Stelle?
         options:
           - text: ehrlich
             correct: true
@@ -37,9 +37,13 @@ blocks:
         text: |
           Frage: **Was tut die Figur? Was würde sie anders machen, wenn sie anders wäre?**
 
-          Ben bringt das Geld zurück, obwohl er es brauchen könnte. Deshalb ist er ehrlich.
+          Noah bringt das Geld zurück, obwohl er es brauchen könnte. Deshalb ist er ehrlich.
 
           Eine **Eigenschaft** bleibt: Sie zeigt sich auch an anderen Tagen. Eine **Lage** geht vorbei: hungrig, müde, nass.
+      - type: text
+        text: |
+          Ein **Gefühl** ist, wie es einer Figur gerade geht: traurig, froh, ängstlich. Man erkennt es oft daran, was der
+          Körper tut.
       - type: note
         title: Merke
         blocks:
@@ -49,6 +53,8 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: Paula und Emil gehen in dieselbe 5. Klasse. Lies, was jede Figur tut.
       - type: vue-component
         id: eigenschaft-waehlen
         component: Figurenkarte
@@ -57,7 +63,7 @@ blocks:
           figuren: { data: figuren }
           auswahl: paula,emil
           texte: &texte
-            aufgabe: "Die Figurenkarte: {name}"
+            aufgabe: "Welches Wort passt zu {name}?"
             haupt: Hauptfigur
             neben: Nebenfigur
             felder:
