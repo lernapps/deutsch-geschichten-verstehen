@@ -1,2 +1,13 @@
 title: Figuren
 pages: [karte, eigenschaft, bewerten]
+selfAssessment:
+  pages:
+    - exercises:
+        - /figuren/karte/#karte-sechs
+        - /figuren/karte/#karte-sechs
+    - exercises:
+        - /figuren/eigenschaft/#eigenschaft-waehlen
+        - /figuren/eigenschaft/#eigenschaft-waehlen
+    - exercises:
+        - /figuren/bewerten/#urteil-sofia
+        - /figuren/bewerten/#urteil-sofia

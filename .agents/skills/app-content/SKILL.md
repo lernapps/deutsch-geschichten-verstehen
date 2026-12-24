@@ -81,7 +81,8 @@ or sentences changed. „informiert“ cards use curated facts only. Spannung is
 1. Add `src/<chapter>/chapter.yaml` and its entry in `src/app.yaml`.
 2. Add pages with competencies and `scope`.
 3. Put data in `src/data/`, texts in `src/texts/`; reuse the patterns above.
-4. End the chapter with an `open-task`; keep nothing stored and ask for no names.
+4. End the chapter with an `open-task`; keep nothing stored and ask for no names. Add 2 bis 3 exercises per page to
+   `selfAssessment` in the chapter's `chapter.yaml` (skill `lernapps-explainer-self-assessment`).
 5. `npx vp check --fix`, tests, `npx --no -- lernapps check`, commit.
 
 ## Rules learned from mistakes

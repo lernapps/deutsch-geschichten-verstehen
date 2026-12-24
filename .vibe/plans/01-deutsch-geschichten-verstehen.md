@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 5 }
 ---
@@ -58,6 +58,9 @@ Einheiten-App `deutsch`. Kapitel 1–5: Strang „Sich mit Texten und anderen Me
 
 ### Umfang
 Drin: die 8 Bausteine oben, deutsch. Nicht drin: Märchen/Fabel/Sage als Gattung, Reim und Metrum, Charakterisierung, Figurenkonstellation, Erzähler, Erzählkurve (andere Explainer). Texte: selbst geschrieben (CC BY 4.0) oder gemeinfrei mit Quelle.
+
+### Prüfungen der ganzen App
+Zwei Unteragenten (Kind Klasse 5-6, Fach Deutsch). Behoben: Reihenfolge in Kapitel 3 (Treppe vor „Ort, Zeit, Figuren“), verraten­der Hinweis beim Einstieg, mehrdeutige Karten und Treppenschritte, Fehler in Textbaukasten und Sätzen, Nela aus dem Kartenpool vor dem Buch genommen, Zeilenumbrüche im Übungsbuch, Tabellen bei 360 px, fehlende Begriffe. Offen (bewusst): Höhepunkt liegt in gebauten Treppen fast immer im oberen Teil; einige Einstiegsfragen lösen sich ohne die Seite. Ungeprüft: Regelwerk nicht abgerufen; Jahr 1905 bei Morgenstern.
 
 ### Quellen und offen
 Lernlandkarte Deutsch (lernapps.net/apps/map/deutsch.json, gelesen: iCan, requires, Stufe). Issue, Regeln, K-05, K-16 (Spiegel auf konzepte/deutsch). Noch nicht geprüft: Fachbegriffe (Epik, Lyrik, Dramatik, Höhepunkt, Haupt- und Nebenfigur) an Primärquelle; gemeinfreie Texte je Fundstelle.
@@ -217,8 +220,8 @@ page, which a link. -->
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -230,7 +233,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.

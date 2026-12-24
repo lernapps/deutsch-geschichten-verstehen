@@ -1,2 +1,10 @@
 title: Was für ein Text ist das?
 pages: [erfunden, absicht]
+selfAssessment:
+  pages:
+    - exercises:
+        - /text/erfunden/#sortieren-fiktion
+        - /text/erfunden/#brief
+    - exercises:
+        - /text/absicht/#sortieren-funktionen
+        - /text/absicht/#brief-absicht
