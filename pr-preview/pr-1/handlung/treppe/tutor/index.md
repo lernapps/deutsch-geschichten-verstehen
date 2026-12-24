@@ -107,7 +107,7 @@ Nun ohne Kärtchen. Lies die Geschichte.
 - Aufgabe: In welcher Reihenfolge ist alles geschehen? Lena erzählt anders.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Ein Hund jagt die Katze auf das Dach., 2. Lena läuft los, um die Katze zu holen., 3. Es beginnt zu schütten., 4. Lena steht nass vor ihrem Vater.
-- Erklärung: Lena erzählt zuerst das Ende. Die Ereignisse selbst beginnen mit dem Hund, denn ohne ihn säße die Katze nicht auf dem Dach.
+- Erklärung: Lena erzählt zuerst das Ende. Am Anfang steht der Hund, denn ohne ihn säße die Katze nicht auf dem Dach. „war losgelaufen“ heißt: Das war schon vorher. Lena lief also los, bevor es zu schütten begann.
 - Tipp der App: „Ich war losgelaufen“ heißt: Das Loslaufen war schon vorher. Erst danach fing es an zu schütten.
 - Link: [../?via=tutor#zuerst](../?via=tutor#zuerst)
 
@@ -136,8 +136,7 @@ Nun ohne Kärtchen. Lies die Geschichte.
   - Nr. 13: Ordne die Geschichte „Der Drachen in der Eiche“ auf der Treppe. - Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter. - Der Drachen von Mika verfängt sich beim Steigen hoch oben in der alten Eiche auf der Wiese. - Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. → Lösung: 1. Der Drachen von Mika verfängt sich beim Steigen hoch oben in der alten Eiche auf der Wiese. 2. Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. 3. Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter.
   - Nr. 14: Ordne die Geschichte „Der Drachen in der Eiche“ auf der Treppe. - Der Drachen von Mika verfängt sich beim Steigen hoch oben in der alten Eiche auf der Wiese. - Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter. - Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. → Lösung: 1. Der Drachen von Mika verfängt sich beim Steigen hoch oben in der alten Eiche auf der Wiese. 2. Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. 3. Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter.
   - Nr. 15: Ordne die Geschichte „Berta und der Sprungturm“ auf der Treppe. - Berta springt, klatscht ins Wasser und taucht stolz wieder auf. - Am Freitag will die Schnecke Berta im Freibad zum ersten Mal vom Sprungturm springen. - Berta schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an. → Lösung: 1. Am Freitag will die Schnecke Berta im Freibad zum ersten Mal vom Sprungturm springen. 2. Berta schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an. 3. Berta springt, klatscht ins Wasser und taucht stolz wieder auf.
-  - Nr. 16: Ordne die Geschichte „Der Drachen in der Eiche“ auf der Treppe. - Mit einem letzten Zug holt Opa Heinz den Drachen heil herunter. - Opa Heinz eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. - Der Drachen von Mika verfängt sich beim Steigen hoch oben in der alten Eiche auf der Wiese. → Lösung: 1. Der Drachen von Mika verfängt sich beim Steigen hoch oben in der alten Eiche auf der Wiese. 2. Opa Heinz eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. 3. Mit einem letzten Zug holt Opa Heinz den Drachen heil herunter.
-- Hier stehen die Nummern 1 bis 16 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 15 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe treppe-fuenf
 

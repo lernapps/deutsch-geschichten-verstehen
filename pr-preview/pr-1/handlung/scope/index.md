@@ -1,5 +1,10 @@
 # Die Handlung
 
+## Ort, Zeit und Figuren
+
+Zur Handlung gehören Ort, Zeit und Figuren. Sie stehen oft nicht wörtlich da und werden aus Hinweisen erschlossen. Die
+Hauptfigur erlebt das Wichtige; um sie dreht sich die Geschichte. Nebenfiguren sind daneben.
+
 ## Die Handlungstreppe
 
 Die Handlung einer Erzählung wird als Treppe aus Schritten dargestellt: unten Ort, Zeit und Figuren, darüber die
