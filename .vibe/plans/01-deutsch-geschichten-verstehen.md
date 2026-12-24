@@ -201,16 +201,17 @@ page, which a link. -->
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite Kapitel 3 „Die Handlungstreppe“: Handlungstreppe samt Zufall von E15 kopieren, Geschichtenbaukasten als Datenquelle, Erklärung, Übungen leicht bis schwer.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 3, Seite „Ort, Zeit, Figuren“ und offene Aufgabe.
-- [ ] Kapitel 4: Figurenkarte (felder, eigenschaft, neuer Modus urteil), Markierübung Gefühle und Wünsche, offene Aufgabe.
-- [ ] Kapitel 1: Sortieren von E10, Textbaukasten, Fiktion/Wirklichkeit und Textfunktionen.
-- [ ] Kapitel 2: Erzählung, Gedicht, Theaterstück mit Sortieren und gemeinfreien Gedichten.
-- [ ] Kapitel 5: Übungsbuch in sechs Kapiteln, Treppe und Karten, Buchblatt.
-- [ ] Kapitel 6: Wiederholung Kernaussagen, Lesetagebuch-Rubriken, Einträge prüfen und schreiben.
+      Creator: Orchestrator (an Stelle des Creators, zur Musterseite): Ja, bau die anderen Seiten nach diesem Muster. Die Rückmeldung muss das Signal „war losgelaufen“ nennen; prüf auf den anderen Seiten, ob die Reihenfolge an einem Signal ablesbar ist.
+- [x] Kapitel 3, Seite „Ort, Zeit, Figuren“ und offene Aufgabe.
+- [x] Kapitel 4: Figurenkarte (felder, eigenschaft, neuer Modus urteil), Markierübung Gefühle und Wünsche, offene Aufgabe.
+- [x] Kapitel 1: Sortieren von E10, Textbaukasten, Fiktion/Wirklichkeit und Textfunktionen.
+- [x] Kapitel 2: Erzählung, Gedicht, Theaterstück mit Sortieren und gemeinfreien Gedichten.
+- [x] Kapitel 5: Übungsbuch in sechs Kapiteln, Treppe und Karten, Buchblatt.
+- [x] Kapitel 6: Wiederholung Kernaussagen, Lesetagebuch-Rubriken, Einträge prüfen und schreiben.
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
