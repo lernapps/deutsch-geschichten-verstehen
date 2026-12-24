@@ -57,7 +57,7 @@ blocks:
         text: Jedem Eintrag fehlt vor allem eines. Ordne zu.
         pairs:
           - {
-              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ (So steht es fast genau im Buch.)",
+              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ (Im Buch steht: ‚Herr Brandt bat Nela in die Küche und machte Kakao.‘)",
               right: eigene Worte,
             }
           - { left: "„Nela findet die Dose und versteckt sie. Ich finde das falsch.“", right: die Angabe der Stelle }

@@ -207,7 +207,7 @@
   stellen:
     - {
         id: a,
-        text: "grüßt nie und schimpft über jeden Ball",
+        text: "ist mürrisch und schnell verärgert",
         feld: eigenschaften,
         grund: "So verhält er sich immer wieder: mürrisch.",
       }
@@ -248,7 +248,7 @@
   stellen:
     - {
         id: b1,
-        text: "schimpft über jeden Ball im Hof",
+        text: "ist oft mürrisch und schnell verärgert",
         feld: eigenschaften,
         grund: "So verhält er sich immer wieder: mürrisch.",
       }

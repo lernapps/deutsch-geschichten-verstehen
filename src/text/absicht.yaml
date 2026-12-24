@@ -71,19 +71,19 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                e3: erzaehlt
-                g3-1: ueberzeugt
+                a1: anleitet
                 i4: informiert
-                g0-1: anleitet
-                b2: beschreibt
+                e3: erzaehlt
+                b1: beschreibt
+                u2: ueberzeugt
           rejected:
             - seed: 1
               answer:
-                e3: ueberzeugt
-                g3-1: ueberzeugt
+                a1: informiert
                 i4: informiert
-                g0-1: anleitet
-                b2: beschreibt
+                e3: erzaehlt
+                b1: beschreibt
+                u2: ueberzeugt
       - type: single-choice
         id: brief-absicht
         text: |

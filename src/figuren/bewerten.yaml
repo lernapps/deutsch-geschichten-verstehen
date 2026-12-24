@@ -118,8 +118,8 @@ blocks:
             urteilFrage: Dein Urteil
             belegFrage: Die Stelle, die es belegt
             falschBeleg:
-              "Deine Meinung zählt. Aber welche Stelle im Text stützt das Urteil „{urteil}“? Suche eine, die genau davon
-              handelt."
+              "Deine Meinung zählt. Aber welche Stelle im Text stützt das Urteil „{urteil}“? Suche eine, die zeigt, was
+              Sofia tut und wovon das Urteil spricht."
             unbeantwortet: Wähle ein Urteil und eine Stelle. Dann kannst du prüfen.
         examples:
           accepted:

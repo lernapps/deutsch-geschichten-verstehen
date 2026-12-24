@@ -76,9 +76,11 @@ blocks:
             feld: "Feld {feld}, {n} Kärtchen"
             gelegt: "„{karte}“ liegt jetzt in {ziel}"
             zurueck: "„{karte}“ liegt wieder oben"
-            falschFeld: "„{stelle}“ liegt noch nicht richtig. {grund}"
+            falschFeld:
+              "„{stelle}“ liegt noch nicht richtig. Geh die vier Fragen der Felder durch: Welche beantwortet diese Stelle
+              vor allem?"
             falschEigenschaft: "„{wort}“ passt nicht zu der Handlung. {grund}"
-            unbeantwortet: Lege jede Textstelle in ein Feld, oder wähle ein Wort. Dann kannst du prüfen.
+            unbeantwortet: Wähle ein Wort. Dann kannst du prüfen.
         examples:
           accepted:
             - seed: 1

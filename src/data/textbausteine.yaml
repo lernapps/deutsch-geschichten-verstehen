@@ -23,10 +23,17 @@
   hinweis: "Passiert einer Figur nacheinander etwas?"
 - runde: funktionen
   fach: beschreibt
-  saetze: ["Das Fahrrad ist {a}, hat {b} und eine kleine Klingel.", "Der Rucksack ist {a}. Er hat {b}."]
+  saetze: ["Das Fahrrad ist {a}, hat {b} und eine kleine Klingel."]
   woerter:
     a: [knallrot, dunkelgrün, silbern]
-    b: [breite Reifen, ein großes Vorderfach, zwei weiße Streifen]
+    b: [breite Reifen, einen großen Korb, zwei weiße Streifen]
+  hinweis: "Kannst du dir ein Bild von einem Ding machen? Passiert dabei etwas?"
+- runde: funktionen
+  fach: beschreibt
+  saetze: ["Der Rucksack ist {a}. Er hat {b}."]
+  woerter:
+    a: [knallrot, dunkelgrün, silbern]
+    b: [ein großes Vorderfach, zwei weiße Streifen, breite Gurte]
   hinweis: "Kannst du dir ein Bild von einem Ding machen? Passiert dabei etwas?"
 - runde: funktionen
   fach: ueberzeugt

@@ -321,17 +321,21 @@ function waehlenWort(w: string): void {
   }
 }
 
+/* E14: Der Rahmen umschließt das ganze Feld, damit gelegte Kärtchen sichtbar darin liegen. */
 .figur-feld {
   display: grid;
   gap: 0.4rem;
   align-content: start;
+  border: 2px dashed var(--page-border);
+  border-radius: 0.5rem;
+  padding: 0.25rem;
 }
 
 .figur-ziel {
   display: flex;
   flex-direction: column;
   width: 100%;
-  border-style: dashed;
+  border-color: transparent;
 }
 
 .figur-ziel:disabled {
