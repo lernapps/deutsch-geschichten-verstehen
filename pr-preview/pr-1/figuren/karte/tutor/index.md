@@ -204,7 +204,7 @@ Jetzt schwerer: Die Stellen sagen nicht direkt, in welches Feld sie gehören. Fr
 
 ### Aufgabe eigene-karte
 
-- Aufgabe: Lege eine Figurenkarte zu einer Figur aus einem Buch oder Film an, das du kennst. Schreibe zu jedem der vier Felder mindestens einen Satz.
+- Aufgabe: Lege eine Figurenkarte zu einer Figur aus einem Buch oder Film an, das du kennst. Schreibe zu jedem der vier Felder mindestens einen Satz. Schreibe auch dazu, ob sie Haupt- oder Nebenfigur ist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Jedes Feld hat mindestens einen Satz. Quelle: [/figuren/karte/#erklaerung](../../../figuren/karte/#erklaerung)
