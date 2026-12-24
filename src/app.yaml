@@ -1,10 +1,14 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Geschichten verstehen
+intro: Du verstehst eine Geschichte, indem du ihre Handlung als Treppe aus Schritten legst und für jede Figur eine Karte anlegst. So lernst du, wie Geschichten gebaut sind.
 languages: [de]
-chapters: [thema]
+chapters: [handlung]
+scope:
+  text: Erzählende Texte verstehen, Gedicht und Theaterstück erkennen, Handlung und Figuren untersuchen, ein Buch lesen und ein Lesetagebuch führen.
+  out:
+    - Märchen, Fabel und Sage als eigene Gattungen
+    - Reim und Versmaß
+    - Erzähler und Erzählperspektive
+    - Charakterisierungen und Inhaltsangaben schreiben
