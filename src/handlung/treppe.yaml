@@ -14,7 +14,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ich kann in einer Erzählung die Handlungsschritte ordnen und den Höhepunkt finden.
+          Ich kann die Ereignisse einer Geschichte in die Reihenfolge bringen, in der sie geschehen, und die spannendste
+          Stelle finden.
 
           Lena erzählt ihrem Vater: „Ich bin nass bis auf die Haut! Vorhin hat es angefangen zu schütten. Ich war
           nämlich losgelaufen, um unsere Katze vom Dach zu holen. Und die Katze saß dort, weil ein Hund sie
@@ -27,6 +28,7 @@ blocks:
           - Lena läuft los, um die Katze zu holen.
           - Es beginnt zu schütten.
           - Lena steht nass vor ihrem Vater.
+        hint: "„Ich war losgelaufen“ heißt: Das Loslaufen war schon vorher. Erst danach fing es an zu schütten."
         explanation: Lena erzählt zuerst das Ende. Die Ereignisse selbst beginnen mit dem Hund, denn ohne ihn säße die Katze nicht auf dem Dach.
         links:
           - title: Handlung (Wikipedia)
@@ -40,8 +42,11 @@ blocks:
           Die Handlung einer Geschichte sind die Schritte, die nacheinander geschehen. Die Schritte hängen zusammen:
           Oft wäre der nächste ohne den vorigen nicht möglich. Wir legen sie auf eine **Handlungstreppe**: Unten ist der erste Schritt, oben der letzte.
 
-          Ein Schritt ist besonders: der **Höhepunkt**. Dort ist die Spannung am größten, denn noch ist offen, wie es
-          ausgeht. Danach löst sich die Spannung. Im Beispiel trägt er einen Rahmen.
+          Ein Schritt ist etwas, das passiert oder das eine Figur tut. Wetter oder Aussehen zu beschreiben, ist kein
+          Schritt.
+
+          Ein Schritt ist besonders: der **Höhepunkt**. Dort ist die **Spannung** am größten: Du willst unbedingt wissen,
+          wie es weitergeht, denn noch ist offen, wie es ausgeht. Danach löst sich die Spannung. Im Beispiel trägt er einen Rahmen.
       - type: vue-component
         id: beispiel
         component: HandlungstreppeAnzeige
@@ -56,11 +61,11 @@ blocks:
                   text: "Oben rutscht Lena aus und kann sich gerade noch an der Regenrinne festhalten.",
                   hoehepunkt: true,
                 }
-              - { text: "Sie zieht sich hoch, greift die Katze und klettert sicher hinunter." }
+              - { text: "Lena zieht sich hoch, greift die Katze und klettert sicher hinunter." }
         nojs: |
           Die Treppe von unten nach oben: 1. Ein Hund jagt die Katze auf das Dach. 2. Lena stellt eine Leiter an die
           Wand, weil die Katze nicht allein herunterkommt. 3. Höhepunkt: Oben rutscht Lena aus und kann sich gerade noch
-          festhalten. 4. Sie zieht sich hoch, greift die Katze und klettert sicher hinunter.
+          festhalten. 4. Lena zieht sich hoch, greift die Katze und klettert sicher hinunter.
       - type: note
         title: Merke
         blocks:
@@ -75,7 +80,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Tippe ein Kärtchen an und dann eine Stufe. Mit „hoch“ und „runter“ verschiebst du es. Beginne mit drei Stufen.
+          Tippe ein Kärtchen an und dann eine Stufe. Mit „hoch“ und „runter“ verschiebst du es. Tippst du ein liegendes Kärtchen an, geht es zurück. Beginne mit drei Stufen.
       - type: vue-component
         id: treppe-drei
         component: Handlungstreppe
@@ -107,7 +112,7 @@ blocks:
             falschHoehepunkt: "Dieser Schritt ist nicht der Höhepunkt: {schritt} {grund}"
             falschFuss: "Schau noch einmal nach: {was}"
             falschLehre: "{lehre} {grund}"
-            unbeantwortet: Leg jeden Schritt auf eine Stufe. Dann kannst du prüfen.
+            unbeantwortet: Leg jeden Schritt auf eine Stufe und markiere, wenn es einen Knopf dafür gibt, den Höhepunkt. Dann kannst du prüfen.
         examples:
           accepted:
             - seed: 1
@@ -173,7 +178,7 @@ blocks:
             info: Das tut Ben, und daraus folgt das Weitere.
           - text: Ben muss noch zum Training.
             correct: false
-            info: Das erklärt, warum es eilt, aber es geschieht dabei nichts Neues. Es gehört zur Lage am Anfang.
+            info: Das erklärt nur, warum es eilt. Dabei passiert nichts.
           - text: Die Birne rollt Richtung Gully.
             correct: true
             info: Die Birne rutscht weg. Darauf muss Ben reagieren.
@@ -209,7 +214,7 @@ blocks:
             url: "https://de.wikipedia.org/wiki/Spannungskurve"
       - type: open-task
         id: eigene-treppe
-        task: Schreibe eine eigene kurze Geschichte als Treppe mit fünf Schritten. Schreibe jeden Schritt als einen Satz und markiere den Höhepunkt.
+        task: Schreibe eine eigene kurze Geschichte als Treppe mit fünf Schritten. Schreibe jeden Schritt als einen Satz. Vor den Höhepunkt schreibst du „Höhepunkt:“.
         points:
           - { text: "Fünf Schritte in der Reihenfolge, in der sie geschehen.", source: /handlung/treppe/#erklaerung }
           - { text: "Die Schritte hängen zusammen: Keiner steht ohne Grund da.", source: /handlung/treppe/#erklaerung }
