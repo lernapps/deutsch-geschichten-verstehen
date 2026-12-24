@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-geschichten-verstehen, first version

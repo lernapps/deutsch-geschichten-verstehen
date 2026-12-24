@@ -62,6 +62,7 @@ const props = defineProps<{
     }[];
     /** @verbatim */
     hoehepunkt: string;
+    hoehepunktFrage: string;
   }[];
   /** Zahl der Stufen einer gebauten Geschichte. */
   groesse?: number;

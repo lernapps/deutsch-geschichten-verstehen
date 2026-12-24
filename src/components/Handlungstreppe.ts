@@ -56,6 +56,8 @@ export interface Geschichte {
   vertauschbar?: string[][] | undefined;
   /** Die id des Höhepunkts, wenn er markiert werden soll. @verbatim */
   hoehepunkt?: string | undefined;
+  /** Erweiterung E14: die Rückmeldung zum Höhepunkt, die ihn nicht nennt; ohne sie der `grund` des Schritts. */
+  hoehepunktFrage?: string | undefined;
   ort?: Wahl | undefined;
   zeit?: Wahl | undefined;
   figuren?: Figur[] | undefined;
@@ -280,7 +282,10 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (task.hoehepunkt !== undefined && answer.hoehepunkt !== task.hoehepunkt) {
     const s = schritt(answer.hoehepunkt ?? "");
     const richtig = schritt(task.hoehepunkt);
-    return fuellen(props.texte.falschHoehepunkt, { schritt: s?.text ?? "", grund: richtig?.grund ?? "" });
+    return fuellen(props.texte.falschHoehepunkt, {
+      schritt: s?.text ?? "",
+      grund: g.hoehepunktFrage ?? richtig?.grund ?? "",
+    });
   }
   if (task.ort !== undefined && answer.ort !== task.ort.richtig)
     return fuellen(props.texte.falschFuss, { was: props.texte.ort });

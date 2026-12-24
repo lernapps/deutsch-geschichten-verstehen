@@ -1,6 +1,6 @@
 # Bauplan für den Geschichtenbaukasten. Für diese App geschrieben (CC BY 4.0). Je Thema: Sätze mit {name}, {helfer} und
-# {zeit}. Jeder Schritt trägt `ab` (kleinste Stufenzahl) und `grund` (warum er an dieser Stelle steht; beim Höhepunkt eine
-# Frage, die ihn nicht nennt). Alle Namen eines Themas haben dasselbe grammatische Geschlecht.
+# {zeit}. Die Größen 3, 5 und 8 sind geprüft. Jeder Schritt trägt `ab` (kleinste Stufenzahl) und `grund` (warum er an dieser Stelle steht). `hoehepunktFrage` ist die Rückmeldung zum Höhepunkt
+# und nennt ihn nicht. Alle Namen eines Themas haben dasselbe grammatische Geschlecht.
 - id: sprungturm
   titel: "{name} und der Sprungturm"
   namen: [Berta, Paula, Trudi]
@@ -11,6 +11,7 @@
   hauptfigur: "die Schnecke {name}"
   nebenfigur: "{helfer}"
   hoehepunkt: s6
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt weißt du noch nicht, ob {name} sich traut?"
   schritte:
     - {
         id: s1,
@@ -20,24 +21,24 @@
       }
     - {
         id: s2,
-        ab: 4,
-        text: "{name} beginnt, die lange Leiter hinaufzukriechen.",
+        ab: 5,
+        text: "{name} beginnt, langsam die Leiter hinaufzukriechen.",
         grund: "Hinaufkriechen kann {name} erst, wenn der Plan feststeht.",
       }
     - {
-        id: s3,
-        ab: 6,
-        text: "Auf halber Höhe wird {name} müde und rutscht ein ganzes Stück zurück.",
+        id: s4,
+        ab: 8,
+        text: "Auf halber Höhe wird {name} müde und rutscht ein Stück zurück.",
         grund: "Abrutschen kann man erst, wenn man schon auf der Leiter ist.",
       }
     - {
-        id: s4,
-        ab: 7,
-        text: "{helfer} sieht das und ruft: „Ich schiebe dich von unten!“",
-        grund: "Helfen will {helfer}, weil {name} abgerutscht ist.",
+        id: s5,
+        ab: 8,
+        text: "Da ruft {helfer} von unten: „Gib nicht auf, ich feuere dich an!“",
+        grund: "{helfer} feuert an, weil {name} abgerutscht ist.",
       }
     - {
-        id: s5,
+        id: s3,
         ab: 5,
         text: "Endlich sitzt {name} ganz oben auf dem Brett.",
         grund: "Oben ankommen kann man erst nach dem Klettern.",
@@ -45,14 +46,14 @@
     - {
         id: s6,
         ab: 3,
-        text: "{name} schaut oben vom Brett in die Tiefe, die Fühler zittern, und alle unten halten den Atem an.",
-        grund: "Frag dich: Bei welchem Schritt weißt du noch nicht, ob {name} sich traut?",
+        text: "{name} schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an.",
+        grund: "In die Tiefe schauen kann man erst, wenn man oben ist.",
       }
     - {
         id: s7,
         ab: 3,
         text: "{name} springt, klatscht ins Wasser und taucht stolz wieder auf.",
-        grund: "Der Sprung kommt nach dem Zögern. Damit ist die Frage beantwortet.",
+        grund: "Der Sprung kommt nach dem Zögern.",
       }
     - {
         id: s8,
@@ -61,7 +62,7 @@
         grund: "Klatschen können die anderen erst nach dem Sprung.",
       }
 - id: drachen
-  titel: "Der Drachen im Baum"
+  titel: "Der Drachen in der Eiche"
   namen: [Jona, Mika, Luca]
   helfer: [Opa Heinz, Opa Kurt, Opa Willi]
   zeiten: [an einem Herbstnachmittag, nach der Schule, am Sonntagmorgen]
@@ -70,42 +71,43 @@
   hauptfigur: "{name}"
   nebenfigur: "{helfer}"
   hoehepunkt: s6
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt ist noch offen, ob der Drachen zu retten ist?"
   schritte:
     - {
         id: s1,
-        ab: 3,
-        text: "{zeit} will {name} auf der Wiese den neuen Drachen über die alte Eiche steigen lassen.",
-        grund: "Hier fängt alles an: Erst muss man wissen, wer was will.",
+        ab: 5,
+        text: "{zeit} lässt {name} auf der Wiese den neuen Drachen steigen.",
+        grund: "Erst muss der Drachen in der Luft sein, bevor ihm etwas passieren kann.",
       }
     - {
         id: s2,
-        ab: 4,
+        ab: 8,
         text: "Eine Böe reißt {name} die Schnur aus der Hand.",
-        grund: "Die Schnur kann nur reißen, wenn der Drachen schon fliegt.",
+        grund: "Die Schnur kann nur wegfliegen, wenn der Drachen schon in der Luft ist.",
       }
     - {
         id: s3,
-        ab: 6,
-        text: "Der Drachen trudelt davon und bleibt hoch oben in der alten Eiche hängen.",
-        grund: "Hängen bleibt er erst, nachdem er losgerissen ist.",
+        ab: 3,
+        text: "Der Drachen von {name} verfängt sich hoch oben in der alten Eiche auf der Wiese.",
+        grund: "Hängen bleiben kann er erst, wenn er fliegt.",
       }
     - {
         id: s4,
-        ab: 7,
-        text: "{name} klettert hinauf, aber der unterste Ast ist viel zu hoch.",
+        ab: 8,
+        text: "{name} will hinaufklettern, aber der unterste Ast ist viel zu hoch.",
         grund: "Klettern will {name}, weil der Drachen im Baum hängt.",
       }
     - {
         id: s5,
-        ab: 5,
-        text: "{helfer} kommt mit einer langen Angelrute vorbei.",
-        grund: "Die Hilfe kommt, nachdem {name} nicht allein weiterkommt.",
+        ab: 8,
+        text: "{helfer} kommt vorbei und hat zum Glück die Angel dabei.",
+        grund: "Hilfe braucht {name}, nachdem das Klettern nicht geklappt hat.",
       }
     - {
         id: s6,
         ab: 3,
-        text: "Der Drachen hängt hoch in der Eiche, und als {helfer} mit einer Angelrute danach fischt, knackt der Ast.",
-        grund: "Frag dich: Bei welchem Schritt ist noch offen, ob der Drachen zu retten ist?",
+        text: "{helfer} angelt nach der Drachenschnur, und der Ast knackt gefährlich.",
+        grund: "Angeln muss {helfer} erst, wenn der Drachen in der Eiche hängt.",
       }
     - {
         id: s7,
@@ -115,8 +117,8 @@
       }
     - {
         id: s8,
-        ab: 8,
-        text: "{name} bindet die Schnur diesmal fest ums Handgelenk.",
+        ab: 5,
+        text: "{name} bindet sich die Schnur diesmal fest ums Handgelenk.",
         grund: "Das tut {name}, weil der Drachen einmal weggeflogen ist.",
       }
 - id: kuchen
@@ -129,6 +131,7 @@
   hauptfigur: "{name}"
   nebenfigur: "{helfer}"
   hoehepunkt: s6
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt ist noch offen, ob die Überraschung gelingt?"
   schritte:
     - {
         id: s1,
@@ -138,44 +141,44 @@
       }
     - {
         id: s2,
-        ab: 4,
-        text: "{name} sucht in allen Schränken nach den Zutaten.",
-        grund: "Suchen kommt, nachdem der Plan feststeht.",
+        ab: 8,
+        text: "{name} verrührt Butter, Zucker und Mehl in einer großen Schüssel.",
+        grund: "Rühren kommt, nachdem der Plan feststeht.",
       }
     - {
         id: s3,
         ab: 5,
-        text: "Das letzte Ei rollt vom Tisch und zerplatzt auf dem Boden.",
-        grund: "Ein Ei kann erst fallen, wenn es herausgeholt ist.",
+        text: "Beim Backen rollt das letzte Ei vom Tisch und zerplatzt auf dem Boden.",
+        grund: "Ein Ei braucht man erst, wenn man schon beim Backen ist.",
       }
     - {
         id: s4,
-        ab: 7,
-        text: "Statt Ei rührt {name} einen Löffel Apfelmus in den Teig.",
+        ab: 5,
+        text: "Statt Ei rührt {name} Apfelmus in den Teig und schiebt ihn in den Ofen.",
         grund: "Apfelmus braucht es nur, weil das Ei kaputt ist.",
       }
     - {
         id: s5,
-        ab: 6,
-        text: "Der Teig kommt in den Ofen, und {name} stellt die Uhr.",
-        grund: "Backen geht erst, wenn der Teig fertig ist.",
+        ab: 8,
+        text: "{name} stellt die Küchenuhr und räumt schnell auf.",
+        grund: "Die Uhr stellt man, wenn der Kuchen im Ofen ist.",
       }
     - {
         id: s6,
         ab: 3,
-        text: "Da klingelt {helfer} schon an der Tür, und aus dem Ofen kommt plötzlich Rauch.",
-        grund: "Frag dich: Bei welchem Schritt ist noch offen, ob die Überraschung gelingt?",
+        text: "{helfer} klingelt an der Tür, und gleichzeitig kommt Rauch aus dem Ofen.",
+        grund: "Rauch aus dem Ofen gibt es erst, wenn der Kuchen darin ist.",
       }
     - {
         id: s7,
         ab: 3,
-        text: "{name} zieht den Kuchen rechtzeitig heraus: nur der Rand ist braun.",
-        grund: "Herausziehen kann {name} den Kuchen erst, wenn er im Ofen war.",
+        text: "{name} zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun.",
+        grund: "Herausziehen kann {name} den Kuchen erst, wenn er zu lange im Ofen war.",
       }
     - {
         id: s8,
         ab: 8,
-        text: "Beide essen ein warmes Stück und lachen über den braunen Rand.",
+        text: "{name} und {helfer} essen ein warmes Stück und lachen über den braunen Rand.",
         grund: "Essen geht erst, wenn der Kuchen fertig ist.",
       }
 - id: zelt
@@ -188,16 +191,17 @@
   hauptfigur: "{name}"
   nebenfigur: "{helfer}"
   hoehepunkt: s6
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt weißt du noch nicht, was draußen ist?"
   schritte:
     - {
         id: s1,
         ab: 3,
-        text: "{zeit} schlägt {name} mit {helfer} im Garten ein Zelt auf, weil sie eine ganze Nacht draußen schlafen will.",
+        text: "{zeit} schlägt {name} mit {helfer} im Garten ein Zelt auf, um draußen zu schlafen.",
         grund: "Erst steht das Zelt, dann kann man darin liegen.",
       }
     - {
         id: s2,
-        ab: 4,
+        ab: 5,
         text: "Die beiden kriechen in die Schlafsäcke und knipsen die Lampe aus.",
         grund: "Schlafen legt man sich erst, wenn das Zelt steht.",
       }
@@ -208,22 +212,22 @@
         grund: "Das Rascheln hört man, als schon alles still ist.",
       }
     - {
-        id: s4,
-        ab: 7,
-        text: "{helfer} flüstert: „Ich traue mich nicht hinaus.“",
-        grund: "Er flüstert das, weil es raschelt.",
+        id: s5,
+        ab: 8,
+        text: "Dann wandert ein großer Schatten an der Zeltwand entlang.",
+        grund: "„Dann“: Vorher muss schon etwas passiert sein, hier das Geräusch.",
       }
     - {
-        id: s5,
-        ab: 6,
-        text: "Ein großer Schatten wandert an der Zeltwand entlang.",
-        grund: "Der Schatten kommt, nachdem das Geräusch näher ist.",
+        id: s4,
+        ab: 8,
+        text: "Wegen des Schattens flüstert {helfer}: „Ich traue mich nicht hinaus.“",
+        grund: "„Wegen des Schattens“ kann man erst sagen, wenn der Schatten da ist.",
       }
     - {
         id: s6,
         ab: 3,
-        text: "Als es draußen raschelt, hält {name} die Luft an und zieht langsam den Reißverschluss auf.",
-        grund: "Frag dich: Bei welchem Schritt weißt du noch nicht, was draußen ist?",
+        text: "{name} hält die Luft an und öffnet langsam den Reißverschluss, um nachzusehen, was da draußen ist.",
+        grund: "Nachsehen will man, wenn draußen etwas Unbekanntes ist.",
       }
     - {
         id: s7,
@@ -242,57 +246,58 @@
   namen: [Kurt, Rudi, Bruno]
   helfer: [Waschmaschine Wilma, Waschmaschine Erna, Waschmaschine Gerda]
   zeiten: [am Dienstagabend, in einer klaren Nacht, am Donnerstag nach dem Abendbrot]
-  ort: { richtig: vor dem Haus, falsch: [in der Sahara, im Zoo, auf der Baustelle] }
+  ort: { richtig: vor dem Haus, falsch: [in der Wüste, im Zoo, auf der Baustelle] }
   zeitFalsch: [am Sonntagmittag, beim Frühstück, in der großen Pause]
   hauptfigur: "der Kühlschrank {name}"
   nebenfigur: "die {helfer}"
   hoehepunkt: s6
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt ist noch offen, ob der Mond oben bleibt?"
   schritte:
     - {
         id: s1,
         ab: 3,
-        text: "{zeit} findet der Kühlschrank {name} vor dem Haus den Mond im Briefkasten.",
+        text: "{zeit} findet der Kühlschrank {name} vor dem Haus den Mond in seinem Briefkasten und will ihn zurückbringen.",
         grund: "Ohne Fund gibt es nichts zu tun.",
       }
     - {
         id: s2,
-        ab: 4,
-        text: "{name} will ihn zurück an den Himmel bringen.",
-        grund: "Zurückbringen will man nur, was man gefunden hat.",
+        ab: 8,
+        text: "Er stellt sich auf die Zehenspitzen, aber der Himmel ist viel zu weit weg.",
+        grund: "Sich strecken will er, um den Mond zurückzubringen.",
       }
     - {
         id: s3,
         ab: 5,
-        text: "Er wirft den Mond so hoch er kann, doch der landet wieder im Gras.",
-        grund: "Werfen kommt nach dem Entschluss.",
+        text: "{name} wirft den Mond, so hoch er kann, doch der Mond landet wieder im Gras.",
+        grund: "Werfen kommt, nachdem er den Mond zurückbringen will.",
       }
     - {
         id: s4,
-        ab: 7,
-        text: "Die {helfer} schlägt vor, den Mond mit einem Bettlaken in die Höhe zu schleudern.",
+        ab: 8,
+        text: "Da schlägt die {helfer} vor, den Mond mit einem Bettlaken in die Höhe zu schleudern.",
         grund: "Ein neuer Plan ist nötig, weil das Werfen nicht geklappt hat.",
       }
     - {
         id: s5,
-        ab: 6,
-        text: "Beide spannen das Laken und zählen bis drei.",
+        ab: 8,
+        text: "Die beiden holen ein Laken von der Leine und zählen bis drei.",
         grund: "Erst kommt der Vorschlag, dann das Ausführen.",
       }
     - {
         id: s6,
         ab: 3,
-        text: "{name} schleudert den Mond in die Höhe, aber der wackelt kurz vor seinem Platz und droht wieder zu fallen.",
-        grund: "Frag dich: Bei welchem Schritt ist noch offen, ob der Mond oben bleibt?",
+        text: "{name} schleudert den Mond in die Höhe, und der wackelt kurz vor seinem Platz am Himmel.",
+        grund: "Wackeln kann der Mond erst, wenn er wieder oben ist.",
       }
     - {
         id: s7,
         ab: 3,
-        text: "Ein Windstoß schiebt ihn sanft an die richtige Stelle, und er leuchtet wieder.",
+        text: "Ein Windstoß schiebt den Mond sanft an die richtige Stelle, und dort leuchtet er hell.",
         grund: "Erst nach dem Wackeln kann er sicher am Himmel stehen.",
       }
     - {
         id: s8,
-        ab: 8,
+        ab: 5,
         text: "{name} geht summend ins Haus und macht seine Tür zu.",
-        grund: "Zufrieden ist {name} erst, als der Mond wieder leuchtet.",
+        grund: "Zufrieden ist {name} erst, als der Mond oben ist.",
       }

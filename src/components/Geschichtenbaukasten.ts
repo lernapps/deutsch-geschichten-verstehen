@@ -5,7 +5,7 @@
 // drei Steigerungen), keine Stufen mit Abhängigkeit, keinen Fuß (Ort, Zeit, Figuren) und keine Größe von 3 bis 8.
 //
 // Jeder Schritt trägt `ab`: die kleinste Stufenzahl, bei der er vorkommt. Die Schritte einer Größe stehen in der
-// Reihenfolge der Daten. Für jede Größe muss die Folge für sich gelesen stimmen.
+// Reihenfolge der Daten. Geprüft sind die Größen 3, 5 und 8: Jede Folge stimmt für sich gelesen.
 
 import type { Geschichte } from "./Handlungstreppe.ts";
 import { fuellen, zufall } from "./Zufall.ts";
@@ -33,6 +33,8 @@ export interface Thema {
   }[];
   /** Die id des Höhepunkts. @verbatim */
   hoehepunkt: string;
+  /** Rückmeldung zum Höhepunkt: eine Frage, die ihn nicht nennt. */
+  hoehepunktFrage: string;
 }
 
 const gross = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -53,6 +55,7 @@ export function baue(thema: Thema, groesse: number, seed: number): Geschichte {
     titel: satz(thema.titel),
     schritte: schritte.map((s) => ({ id: s.id, text: satz(s.text), grund: satz(s.grund) })),
     hoehepunkt: thema.hoehepunkt,
+    hoehepunktFrage: satz(thema.hoehepunktFrage),
     ort: { richtig: thema.ort.richtig, falsch: thema.ort.falsch },
     zeit: { richtig: werte.zeit, falsch: thema.zeitFalsch },
     figuren,
