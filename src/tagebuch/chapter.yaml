@@ -1,0 +1,8 @@
+title: Ein Lesetagebuch führen
+pages: [kernaussagen, rubriken, eintraege]
+selfAssessment:
+  pages:
+    - exercises:
+        - /tagebuch/rubriken/#sortieren-rubriken
+        - /tagebuch/eintraege/#was-fehlt
+        - /tagebuch/eintraege/#guter-eintrag

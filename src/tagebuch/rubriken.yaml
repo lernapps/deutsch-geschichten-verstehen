@@ -1,0 +1,111 @@
+title: Was gehört ins Lesetagebuch?
+description: Einträge zu den Teilen Was passiert, Was denke ich, Frage und Lieblingsstelle ordnen.
+competencies: [lesetagebuch]
+scope: |
+  Ein Lesetagebuch hält beim Lesen fest, was passiert, was man selbst denkt, welche Fragen man hat und eine Lieblingsstelle
+  mit Kapitel oder Seite. Eigene Gedanken und der Inhalt des Buches werden getrennt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sätze, zwei Fächer
+    blocks:
+      - type: text
+        text: |
+          Ich kann meine Einträge nach Rubriken ordnen.
+
+          „Nela klingelt bei Herrn Brandt.“ — „Ich finde Nela mutig.“
+      - type: single-choice
+        id: wer-meint
+        text: Welcher Satz ist deine eigene Meinung?
+        options:
+          - text: Ich finde Nela mutig.
+            correct: true
+            info: "„Ich finde“ zeigt, dass du selbst urteilst."
+          - text: Nela klingelt bei Herrn Brandt.
+            correct: false
+            info: Das steht so im Buch. Es berichtet, was geschieht.
+          - text: Beide sind meine Meinung.
+            correct: false
+            info: Der erste Satz berichtet nur, was geschieht.
+        explanation: Trenne, was im Buch geschieht, von dem, was du darüber denkst.
+  - type: section
+    id: erklaerung
+    title: Vier Rubriken
+    blocks:
+      - type: table
+        caption: Welche Rubrik passt?
+        header: [Rubrik, Was schreibst du?]
+        rows:
+          - [Was passiert?, "das Ereignis in eigenen Worten"]
+          - [Was denke ich?, "deine Meinung oder dein Gefühl, mit „Ich …“"]
+          - [Welche Frage habe ich?, "etwas, das du noch wissen willst"]
+          - [Lieblingsstelle, "ein Satz wörtlich, mit Kapitel oder Seite"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text:
+              Eine Lieblingsstelle schreibst du genau ab und gibst an, wo sie steht. Alles andere schreibst du in eigenen
+              Worten.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: sortieren-rubriken
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: rubriken
+          anzahl: 5
+          texte:
+            karte: Wohin gehört jeder Eintrag?
+            falsch: "Dieser Eintrag liegt nicht richtig: „{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Wähle zu jedem Eintrag eine Rubrik. Dann kannst du prüfen.
+            grenzfall: Schwierige Fälle
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                l1: lieblings
+                d1: denke
+                l2: lieblings
+                f1: frage
+                p3: passiert
+          rejected:
+            - seed: 1
+              answer:
+                l1: denke
+                d1: denke
+                l2: lieblings
+                f1: frage
+                p3: passiert
+      - type: multiple-choice
+        id: eigene-worte
+        text: Welche Einträge sind in eigenen Worten geschrieben? Wähle alle.
+        options:
+          - text: "„Er nahm den Schlüssel, und seine Hand zitterte.“"
+            correct: false
+            info: Das ist der Wortlaut aus Kapitel 4. Als Zitat gehört er in „Lieblingsstelle“.
+          - text: Herr Brandt ist aufgeregt, als er den Schlüssel nimmt.
+            correct: true
+            info: Der Satz sagt das Ereignis mit anderen Wörtern.
+          - text: Die drei säen im April die Samen.
+            correct: true
+            info: Der Satz fasst zusammen, ohne den Text abzuschreiben.
+          - text: "„Die Dose gehörte nicht ihr.“"
+            correct: false
+            info: Das ist ein Satz aus Kapitel 3, wörtlich abgeschrieben.
+        explanation: Anführungszeichen und gleicher Wortlaut zeigen, dass etwas abgeschrieben ist.
+      - type: open-task
+        id: eigener-gedanke
+        task: Schreibe zu Kapitel 2 eine eigene Frage und einen eigenen Gedanken.
+        points:
+          - { text: "Die Frage lässt sich noch nicht sicher beantworten.", source: /tagebuch/rubriken/#erklaerung }
+          - {
+              text: "Der Gedanke beginnt mit „Ich“ und sagt, was du selbst meinst.",
+              source: /tagebuch/rubriken/#erklaerung,
+            }
+          - { text: "Beide sind ganze Sätze.", kind: form }
+        solution: |
+          Zum Beispiel: Frage: „Wofür steht das H?“ Gedanke: „Ich finde, Ilyas hat recht.“

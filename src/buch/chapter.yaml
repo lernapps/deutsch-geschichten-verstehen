@@ -1,0 +1,7 @@
+title: Ein ganzes Buch
+pages: [kapitel-eins-drei, kapitel-vier-sechs, ueberblick]
+selfAssessment:
+  pages:
+    - exercises:
+        - /buch/ueberblick/#treppe-buch-ganz
+        - /buch/ueberblick/#karte-buch

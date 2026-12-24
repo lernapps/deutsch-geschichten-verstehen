@@ -1,0 +1,134 @@
+title: Was will der Text?
+description: Erkennen, ob ein Text erzählt, beschreibt, informiert, anleitet oder überzeugen will.
+competencies: [textfunktionen]
+scope: |
+  Texte wollen Verschiedenes: erzählen, beschreiben, informieren, anleiten, überzeugen. Die Form (Brief, Zettel) sagt die
+  Absicht nicht. Viele Texte haben eine Hauptabsicht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Zettel und eine Geschichte
+    blocks:
+      - type: text
+        text: |
+          Ich kann sagen, was ein Text von mir will.
+
+          **Zettel am Kühlschrank:** „Nimm die Butter heraus. Lass sie eine Stunde liegen. Rühre dann den Zucker unter.“
+
+          **Anfang eines Heftes:** „Als Finn die Butter suchte, saß darauf schon die Katze.“
+      - type: single-choice
+        id: will-zettel
+        text: Was will der Zettel am Kühlschrank von dir?
+        options:
+          - text: Dass du mit jemandem mitfieberst.
+            correct: false
+            info: Zum Mitfiebern braucht es eine Figur, die etwas erlebt. Im Zettel erlebt niemand etwas.
+          - text: Dass du etwas tust.
+            correct: true
+            info: Die Sätze beginnen mit Aufforderungen. Du sollst selbst handeln.
+          - text: Dass du etwas vor dir siehst.
+            correct: false
+            info: Der Zettel beschreibt kein Bild eines Dings. Er sagt, was du machen sollst.
+        explanation: Wer anleitet, will, dass du Schritt für Schritt etwas tust.
+  - type: section
+    id: erklaerung
+    title: Fünf Absichten
+    blocks:
+      - type: text
+        text: |
+          Frage: **Was will der Text von mir?**
+
+          - **erzählen:** Du sollst mit jemandem mitfiebern. Eine Figur erlebt etwas nacheinander.
+          - **beschreiben:** Du sollst etwas vor dir sehen. Farbe, Form und Größe eines bestimmten Dings oder Tiers, keine Ereignisse.
+          - **informieren:** Du sollst etwas wissen. Aussagen, die man nachprüfen kann.
+          - **anleiten:** Du sollst etwas tun. „Nimm …“, „Zuerst …, dann …“.
+          - **überzeugen:** Du sollst etwas glauben oder mitmachen. Eine Meinung mit „weil“ oder „unbedingt“, oder eine Einladung mit Lob („spannend!“), auch wenn sie mit „Komm!“ beginnt.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Beschreiben malt aus, wie etwas aussieht („Unser Hund Balu hat ein braunes Fell.“). Informieren teilt mit, was man wissen soll („Die Turnhalle ist ab Montag geschlossen.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
+              etwas?“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: sortieren-funktionen
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          bausteine: { data: textbausteine }
+          auswahl: funktionen
+          anzahl: 5
+          texte: &sortieren
+            karte: Wohin gehört jede Karte?
+            falsch: "Diese Karte liegt nicht richtig: „{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Wähle zu jeder Karte ein Fach. Dann kannst du prüfen.
+            grenzfall: Schwierige Fälle
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                a1: anleitet
+                i4: informiert
+                e3: erzaehlt
+                b1: beschreibt
+                u2: ueberzeugt
+          rejected:
+            - seed: 1
+              answer:
+                a1: informiert
+                i4: informiert
+                e3: erzaehlt
+                b1: beschreibt
+                u2: ueberzeugt
+      - type: single-choice
+        id: brief-absicht
+        text: |
+          „Lieber Herr Adler, die Bücherei hat ab Mai auch am Dienstag geöffnet.“ Was will der Text vor allem?
+        options:
+          - text: Er will, dass Herr Adler mit jemandem mitfiebert.
+            correct: false
+            info: Niemand erlebt etwas. Es wird eine Tatsache mitgeteilt.
+          - text: Er will, dass Herr Adler etwas weiß.
+            correct: true
+            info: Tag und Monat sind Angaben, die man sich merken und nachprüfen kann.
+          - text: Er will, dass Herr Adler eine Meinung glaubt.
+            correct: false
+            info: Es steht keine Meinung darin, die jemand glauben soll.
+        explanation: Die Briefform sagt nur, an wen der Text geht, nicht, was er will.
+      - type: single-choice
+        id: zwei-absichten
+        text: |
+          „Komm mit ins Museum! Dort kannst du echte Dinosaurierknochen sehen, und das ist wirklich spannend.“ Was will der
+          Text vor allem?
+        options:
+          - text: Er will, dass du etwas vor dir siehst.
+            correct: false
+            info: Die Knochen werden nur genannt, nicht in Farbe und Form beschrieben.
+          - text: Er will, dass du etwas weißt.
+            correct: false
+            info: Du erfährst zwar, was es dort gibt. Aber dafür bräuchte der Satz nicht „Komm mit!“.
+          - text: Er will dich dazu bringen mitzukommen.
+            correct: true
+            info: "„Komm mit!“ und „wirklich spannend“ sollen dich überzeugen."
+        explanation: Ein Text kann Nebenabsichten haben. Gefragt ist, was er vor allem erreichen will.
+      - type: open-task
+        id: andere-absicht
+        task: |
+          Schreibe zum selben Ding, zum Beispiel zu einem Fahrrad, zwei kurze Texte mit verschiedenen Absichten. Schreibe über
+          jeden Text, was er will.
+        points:
+          - { text: "Die beiden Texte haben verschiedene Absichten.", source: /text/absicht/#erklaerung }
+          - {
+              text: "Zu jeder Absicht passt mindestens ein erkennbares Zeichen aus der Liste.",
+              source: /text/absicht/#erklaerung,
+            }
+          - { text: "Die Sätze sind vollständig.", kind: form }
+        solution: |
+          Zum Beispiel:
+
+          - **Beschreiben:** Das Rad ist rot, hat breite Reifen und eine silberne Klingel.
+          - **Überzeugen:** Fahrt mehr mit dem Rad, denn das ist gesund und macht Spaß!

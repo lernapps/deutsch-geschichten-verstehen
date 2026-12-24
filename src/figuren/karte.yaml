@@ -1,0 +1,173 @@
+title: Die Figurenkarte
+description: Textstellen über eine Figur in Aussehen, Eigenschaften, Wünsche und Beziehungen ordnen.
+competencies: [figuren-untersuchen]
+scope: |
+  Eine Figurenkarte hält fest, was der Text über eine Figur sagt: Aussehen (was man sehen kann), Eigenschaften (wie die
+  Figur ist), Wünsche (was sie will) und Beziehungen (wie sie zu anderen steht). Haupt- und Nebenfigur werden markiert.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was weißt du über Mia?
+    blocks:
+      - type: text
+        text: |
+          Ich kann zu einer Figur sammeln, was der Text über sie sagt.
+
+          „Mia zog ihre gelben Gummistiefel an. Sie wollte unbedingt den Frosch im Teich sehen. Ihrem Nachbarn Herrn Koch
+          half sie jeden Sonntag beim Gießen.“
+      - type: single-choice
+        id: was-ist-wunsch
+        text: Welche Stelle sagt, was Mia will?
+        options:
+          - text: Mia zog ihre gelben Gummistiefel an.
+            correct: false
+            info: Das kann man sehen. Es gehört zum Aussehen.
+          - text: Ihrem Nachbarn Herrn Koch half sie jeden Sonntag beim Gießen.
+            correct: false
+            info: Das zeigt vor allem, wie sie zu Herrn Koch steht.
+          - text: Sie wollte unbedingt den Frosch im Teich sehen.
+            correct: true
+            info: "„wollte unbedingt“ zeigt einen Wunsch."
+        explanation: Wünsche erkennst du an Wörtern wie „will“, „möchte“, „hofft“.
+  - type: section
+    id: erklaerung
+    title: Die vier Felder
+    blocks:
+      - type: text
+        text: |
+          Jede Stelle über eine Figur gehört in eines von vier Feldern:
+
+          - **Aussehen:** Was kann man sehen? „trägt gelbe Stiefel“
+          - **Eigenschaften:** Wie ist die Figur? „hilft gern, ist geduldig“
+          - **Wünsche:** Was will sie? „möchte den Frosch sehen“
+          - **Beziehungen:** Wie steht sie zu anderen? „ist mit Herrn Koch befreundet“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Manche Stelle zeigt mehr als eine Sache. Wähle, was sie vor allem zeigt. Und: Aussehen ist nicht dasselbe wie Eigenschaft: „hat rote Haare“ sieht man, „ist mutig“ zeigt sich erst im Handeln.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Paula und Emil gehen in dieselbe Klasse und sind befreundet. Paula schwimmt gern und trainiert für das
+          Schwimmfest. Emil bastelt am liebsten Maschinen. Tippe eine Textstelle an und dann ein Feld. Beginne mit fünf
+          Stellen.
+      - type: vue-component
+        id: karte-vier
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          auswahl: paula,emil
+          anzahl: 5
+          texte: &texte
+            aufgabe: "Die Figurenkarte: {name}"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt in {ziel}"
+            zurueck: "„{karte}“ liegt wieder oben"
+            falschFeld:
+              "„{stelle}“ liegt noch nicht richtig. Geh die vier Fragen der Felder durch: Welche beantwortet diese Stelle
+              vor allem?"
+            falschEigenschaft: "„{wort}“ passt nicht zu der Handlung. {grund}"
+            unbeantwortet: Lege jede Textstelle in ein Feld. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                m5: aussehen
+                m6: eigenschaften
+                m2: eigenschaften
+                m3: wuensche
+                m4: beziehungen
+          rejected:
+            - seed: 1
+              answer:
+                m5: eigenschaften
+                m6: eigenschaften
+                m2: eigenschaften
+                m3: wuensche
+                m4: beziehungen
+      - type: text
+        text: "Jetzt schwerer: Die Stellen sagen nicht direkt, in welches Feld sie gehören. Frage, was sie zeigen."
+      - type: vue-component
+        id: karte-sechs
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          auswahl: paula-text,emil-text
+          anzahl: 6
+          texte: *texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                e: beziehungen
+                f: aussehen
+                a: wuensche
+                d: eigenschaften
+                c: aussehen
+                b: beziehungen
+          rejected:
+            - seed: 1
+              answer:
+                e: aussehen
+                f: aussehen
+                a: wuensche
+                d: eigenschaften
+                c: aussehen
+                b: beziehungen
+      - type: quote
+        text: |
+          Kemal stand am Zaun und sah den anderen beim Fußball zu. Er hatte seine neuen Schuhe an, weiß mit blauen
+          Streifen. Als der Ball über den Zaun flog, holte er ihn und warf ihn zurück. „Spielst du mit?“, fragte Lina. Kemal
+          nickte so heftig, dass seine Brille verrutschte.
+        origin: { author: Für diese App geschrieben, work: Am Zaun, year: 2026 }
+        source: Für diese App geschrieben
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: kemal-wunsch
+        text: Was will Kemal wahrscheinlich?
+        options:
+          - text: neue Schuhe kaufen
+            correct: false
+            info: Die Schuhe hat er schon an.
+          - text: mitspielen
+            correct: true
+            info: Er sieht lange zu und nickt heftig, als Lina fragt.
+          - text: nach Hause gehen
+            correct: false
+            info: Er holt sogar den Ball zurück und bleibt.
+        explanation: Den Wunsch erschließt du aus dem, was Kemal tut.
+      - type: open-task
+        id: eigene-karte
+        task:
+          Lege eine Figurenkarte zu einer Figur aus einem Buch oder Film an, das du kennst. Schreibe zu jedem der vier
+          Felder mindestens einen Satz. Schreibe auch dazu, ob sie Haupt- oder Nebenfigur ist.
+        points:
+          - { text: "Jedes Feld hat mindestens einen Satz.", source: /figuren/karte/#erklaerung }
+          - { text: "Bei Aussehen steht nur Sichtbares.", source: /figuren/karte/#erklaerung }
+          - {
+              text: "Die Figur ist als Haupt- oder Nebenfigur bezeichnet.",
+              source: /handlung/ort-zeit-figuren/#erklaerung,
+            }
+          - { text: "Die Sätze sind vollständig.", kind: form }
+        solution: |
+          Beispiel zu Paula aus den Übungen (Hauptfigur):
+
+          - **Aussehen:** Sie trägt eine grüne Jacke mit Flicken.
+          - **Eigenschaften:** Sie ist hilfsbereit.
+          - **Wünsche:** Sie möchte beim Schwimmfest dabei sein.
+          - **Beziehungen:** Sie ist mit Emil befreundet.

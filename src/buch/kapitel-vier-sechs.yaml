@@ -1,0 +1,270 @@
+title: "Übungsbuch: Kapitel 4 bis 6"
+description: Die Geschichte zu Ende lesen, den Höhepunkt finden und die Treppe vollenden.
+competencies: [jugendbuch-lesen]
+scope: |
+  Die zweite Hälfte des Übungsbuchs: Höhepunkt und Auflösung. Der Höhepunkt ist der Moment mit der größten Spannung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie geht es weiter?
+    blocks:
+      - type: text
+        text: |
+          Ich kann erkennen, wo eine lange Geschichte am spannendsten ist und wie sie sich löst.
+
+          Du weißt jetzt: Die Dose gehört Herrn Brandt.
+      - type: single-choice
+        id: erinnern
+        text: Warum fällt es Nela schwer, die Dose zurückzubringen?
+        options:
+          - text: Sie mag den Schlüssel so gern.
+            correct: false
+            info: Davon steht nichts da. Schau im Übungsbuch in Kapitel 2 nach.
+          - text: Sie weiß nicht, wo Herr Brandt wohnt.
+            correct: false
+            info: Er wohnt im Erdgeschoss, das weiß sie.
+          - text: Sie hat die Dose ohne Erlaubnis genommen, und Herr Brandt gilt als unfreundlich.
+            correct: true
+            info: Beides macht den Gang zu ihm schwer.
+        explanation: Die Gründe stehen in den ersten drei Kapiteln.
+  - type: section
+    id: erklaerung
+    title: Höhepunkt und Auflösung
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Der **Höhepunkt** ist der Moment, in dem noch offen ist, wie es ausgeht. Danach kommt die **Auflösung**: Die
+              Fragen werden beantwortet.
+  - type: section
+    id: lesen
+    title: Lesen
+    blocks:
+      - type: vue-component
+        id: lesen-kapitel-4
+        component: TextReader
+        props:
+          id: kapitel-4
+          name: "Kapitel 4: Das Gewitter"
+          categories:
+            - { id: figur, name: Figur }
+            - { id: ort, name: Ort }
+            - { id: zeit, name: Zeit }
+            - { id: gefuehl, name: Gefühl }
+          text: { file: kapitel-4 }
+          credit: { file: kapitel-4, as: credit }
+        nojs: { file: kapitel-4 }
+      - type: single-choice
+        id: frage-4
+        text: "Warum öffnet Herr Brandt die Tür zuerst nicht ganz?"
+        options:
+          - text: "Herr Brandt weiß noch nicht, ob er Nela hereinlassen will."
+            correct: true
+            info: "Er sieht lange auf die Dose: Er ist überrascht und zögert."
+          - text: "Die Tür klemmt wegen des Gewitters."
+            correct: false
+            info: "Davon steht nichts da. Lies Kapitel 4 noch einmal."
+          - text: "Er will die Dose nicht sehen."
+            correct: false
+            info: "Er sieht sie lange an."
+        explanation: "Was eine Figur tut, zeigt, was in ihr vorgeht."
+      - type: vue-component
+        id: karte-brandt
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          auswahl: brandt-k4
+          anzahl: 4
+          texte:
+            aufgabe: "Die Figurenkarte: {name}"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt in {ziel}"
+            zurueck: "„{karte}“ liegt wieder oben"
+            falschFeld:
+              "„{stelle}“ liegt noch nicht richtig. Geh die vier Fragen der Felder durch: Welche beantwortet diese Stelle
+              vor allem?"
+            falschEigenschaft: "„{wort}“ passt nicht zu der Handlung. {grund}"
+            unbeantwortet: Lege jede Textstelle in ein Feld. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                d: beziehungen
+                a: eigenschaften
+                c: aussehen
+                b: beziehungen
+          rejected:
+            - seed: 1
+              answer:
+                d: aussehen
+                a: eigenschaften
+                c: aussehen
+                b: beziehungen
+      - type: vue-component
+        id: lesen-kapitel-5
+        component: TextReader
+        props:
+          id: kapitel-5
+          name: "Kapitel 5: Hanna"
+          categories:
+            - { id: figur, name: Figur }
+            - { id: ort, name: Ort }
+            - { id: zeit, name: Zeit }
+            - { id: gefuehl, name: Gefühl }
+          text: { file: kapitel-5 }
+          credit: { file: kapitel-5, as: credit }
+        nojs: { file: kapitel-5 }
+      - type: single-choice
+        id: frage-5
+        text: "Warum steht Herr Brandt wohl nachts am Apfelbaum? Denke an das, was du jetzt weißt."
+        options:
+          - text: "Er passt auf, dass niemand Äpfel stiehlt."
+            correct: false
+            info: "Von Äpfeln ist nicht die Rede."
+          - text: "Der Baum erinnert ihn an seine Frau Hanna."
+            correct: true
+            info: "Die beiden haben ihn zusammen gepflanzt."
+          - text: "Er kann wegen des Lärms nicht schlafen."
+            correct: false
+            info: "Von Lärm steht im Text nichts."
+        explanation: "Du verbindest, was in Kapitel 3 und 5 steht."
+      - type: vue-component
+        id: lesen-kapitel-6
+        component: TextReader
+        props:
+          id: kapitel-6
+          name: "Kapitel 6: Im Frühling"
+          categories:
+            - { id: figur, name: Figur }
+            - { id: ort, name: Ort }
+            - { id: zeit, name: Zeit }
+            - { id: gefuehl, name: Gefühl }
+          text: { file: kapitel-6 }
+          credit: { file: kapitel-6, as: credit }
+        nojs: { file: kapitel-6 }
+      - type: single-choice
+        id: frage-6
+        text: "Welcher Satz gehört für Kapitel 6 auf die Treppe?"
+        options:
+          - text: "Herr Brandt hält eine kleine Schaufel in der Hand."
+            correct: false
+            info: "Das ist eine Einzelheit."
+          - text: "Die drei pflanzen zusammen die Samen."
+            correct: true
+            info: "Damit erfüllt sich Hannas Wunsch."
+          - text: "Es ist April."
+            correct: false
+            info: "Das ist die Zeit, kein Ereignis."
+        explanation: "Zum letzten Kapitel gehört das Ereignis, das die Geschichte abschließt."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Lege die Kapitel 4 bis 6 auf die Treppe und markiere den Höhepunkt.
+      - type: vue-component
+        id: treppe-buch-2
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten:
+            - id: treppe-buch-2
+              titel: "Die blaue Dose, Kapitel 4 bis 6"
+              schritte:
+                - {
+                    id: s1,
+                    text: "Nela klingelt im Gewitter bei Herrn Brandt und gibt ihm die Dose.",
+                    grund: "Erst weil sie weiß, wem die Dose gehört, geht sie hin.",
+                  }
+                - {
+                    id: s2,
+                    text: "Herr Brandt erzählt von Hanna und öffnet mit dem Schlüssel die Holzkiste.",
+                    grund: "Den Schlüssel hat er erst, seit Nela ihm die Dose gebracht hat.",
+                  }
+                - {
+                    id: s3,
+                    text: "Im Frühling pflanzen die drei die Samen.",
+                    grund: "Der Wunsch dazu steht im Brief aus der Kiste.",
+                  }
+              hoehepunkt: s1
+              hoehepunktFrage: "Frage dich: Bei welchem Schritt weißt du noch nicht, wie es ausgeht?"
+          hoehepunktMarkieren: true
+          texte:
+            aufgabe: "Ordne die Geschichte „{titel}“ auf der Treppe."
+            stufe: "Stufe {n} von {von}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Fuß der Treppe
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: "Liegt jetzt auf {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Schritten: {karte}"
+            falschFolge: "Dieser Schritt steht noch nicht an der richtigen Stelle: {schritt} {grund}"
+            falschHoehepunkt: "Dieser Schritt ist nicht der Höhepunkt: {schritt} {grund}"
+            falschFuss: "Schau noch einmal nach: {was}"
+            falschLehre: "{lehre} {grund}"
+            unbeantwortet:
+              Leg jeden Schritt auf eine Stufe und markiere, wenn es einen Knopf dafür gibt, den Höhepunkt. Dann kannst
+              du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                folge:
+                  - s1
+                  - s2
+                  - s3
+                hoehepunkt: s1
+          rejected:
+            - seed: 1
+              answer:
+                folge:
+                  - s2
+                  - s1
+                  - s3
+                hoehepunkt: s1
+      - type: single-choice
+        id: aufloesung
+        text: Was ist nach dem Höhepunkt geklärt?
+        options:
+          - text: Wie Herr Brandt wirklich ist und wozu der Schlüssel gehört.
+            correct: true
+            info: Kapitel 5 beantwortet die offenen Fragen.
+          - text: Warum Nela gern gräbt.
+            correct: false
+            info: Das war keine offene Frage der Geschichte.
+          - text: Wo Ilyas zur Schule geht.
+            correct: false
+            info: Davon erzählt das Buch nichts.
+        explanation: Die Auflösung beantwortet, was bis zum Höhepunkt offen war.
+      - type: open-task
+        id: brief-deutung
+        task:
+          "Erkläre in zwei bis drei Sätzen, was Hanna mit „Pflanz sie im Frühling, und nicht allein“ wohl gemeint hat. Nenne
+          eine Stelle aus der Geschichte, die deine Erklärung stützt."
+        points:
+          - { text: "Die Erklärung passt zu Herrn Brandts Alleinsein.", source: /buch/kapitel-vier-sechs/#lesen }
+          - { text: "Eine Stelle aus der Geschichte wird genannt.", source: /buch/kapitel-vier-sechs/#lesen }
+          - { text: "Die Sätze sind vollständig.", kind: form }
+        solution: |
+          Zum Beispiel: Hanna wollte, dass ihr Mann nicht einsam bleibt. Er soll die Samen mit anderen pflanzen. In Kapitel 6
+          holt er Nela und Ilyas dazu.

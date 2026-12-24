@@ -1,0 +1,303 @@
+# Bauplan für den Geschichtenbaukasten. Für diese App geschrieben (CC BY 4.0). Je Thema: Sätze mit {name}, {helfer} und
+# {zeit}. Die Größen 3, 5 und 8 sind geprüft. Jeder Schritt trägt `ab` (kleinste Stufenzahl) und `grund` (warum er an dieser Stelle steht). `hoehepunktFrage` ist die Rückmeldung zum Höhepunkt
+# und nennt ihn nicht. Alle Namen eines Themas haben dasselbe grammatische Geschlecht.
+- id: sprungturm
+  titel: "{name} und der Sprungturm"
+  namen: ["Berta", "Paula", "Trudi"]
+  helfer: ["Frosch Fred", "Frosch Kalle", "Frosch Otto"]
+  zeiten: ["am Montag", "am Freitag", "am Samstag"]
+  ort: { "richtig": "im Freibad", "falsch": ["im Wald", "in der Schule", "auf dem Bahnhof"] }
+  zeitFalsch: ["am Sonntag", "am Dienstag", "mitten in der Nacht"]
+  hauptfigur: "die Schnecke {name}"
+  nebenfigur: "{helfer}"
+  hoehepunkt: "s6"
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt weißt du noch nicht, ob {name} sich traut?"
+  schritte:
+    - {
+        "id": "s1",
+        "ab": 3,
+        "text": "{zeit} will die Schnecke {name} im Freibad zum ersten Mal vom Sprungturm springen.",
+        "grund": "Hier fängt alles an: Erst muss man wissen, wer was will.",
+      }
+    - {
+        "id": "s2",
+        "ab": 5,
+        "text": "{name} beginnt, langsam die Leiter hinaufzukriechen.",
+        "grund": "Hinaufkriechen kann {name} erst, wenn der Plan feststeht.",
+      }
+    - {
+        "id": "s4",
+        "ab": 8,
+        "text": "Auf halber Höhe wird {name} müde und rutscht ein Stück zurück.",
+        "grund": "Abrutschen kann man erst, wenn man schon auf der Leiter ist.",
+      }
+    - {
+        "id": "s3",
+        "ab": 5,
+        "text": "Endlich sitzt {name} ganz oben auf dem Brett.",
+        "grund": "Oben ankommen kann man erst nach dem Klettern.",
+      }
+    - {
+        "id": "s6",
+        "ab": 3,
+        "text": "{name} schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an.",
+        "grund": "In die Tiefe schauen kann man erst, wenn man oben ist.",
+      }
+    - {
+        "id": "s7",
+        "ab": 3,
+        "text": "{name} springt, klatscht ins Wasser und taucht stolz wieder auf.",
+        "grund": "Der Sprung kommt nach dem Zögern.",
+      }
+    - {
+        "id": "s8",
+        "ab": 8,
+        "text": "Am Beckenrand klatschen alle, und {name} will gleich noch einmal.",
+        "grund": "Klatschen können die anderen erst nach dem Sprung.",
+      }
+    - {
+        "id": "s9",
+        "ab": 8,
+        "text": "Am Abend erzählt {name} dem {helfer} noch einmal ganz genau, wie es war.",
+        "grund": "Am Abend erzählen kann man erst, was schon geschehen ist.",
+      }
+- id: drachen
+  titel: "Der Drachen in der Eiche"
+  namen: ["Jona", "Mika", "Luca"]
+  helfer: ["Opa Heinz", "Opa Kurt", "Opa Willi"]
+  zeiten: ["an einem Herbstnachmittag", "nach der Schule", "am Sonntagmorgen"]
+  ort: { "richtig": "auf der Wiese", "falsch": ["am Strand", "im Keller", "auf dem Marktplatz"] }
+  zeitFalsch: ["in den Sommerferien", "an Silvester", "spät in der Nacht"]
+  hauptfigur: "{name}"
+  nebenfigur: "{helfer}"
+  hoehepunkt: "s6"
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt ist noch offen, ob der Drachen zu retten ist?"
+  schritte:
+    - {
+        "id": "s1",
+        "ab": 5,
+        "text": "{zeit} lässt {name} auf der Wiese den neuen Drachen steigen.",
+        "grund": "Erst muss der Drachen in der Luft sein, bevor ihm etwas passieren kann.",
+      }
+    - {
+        "id": "s2",
+        "ab": 8,
+        "text": "Eine Böe reißt {name} die Schnur aus der Hand, und der Drachen treibt davon.",
+        "grund": "Die Schnur kann nur wegfliegen, wenn der Drachen schon in der Luft ist.",
+      }
+    - {
+        "id": "s3",
+        "ab": 3,
+        "text": "Der Drachen von {name} verfängt sich hoch oben in der alten Eiche auf der Wiese.",
+        "grund": "Hängen bleiben kann er erst, wenn er fliegt.",
+      }
+    - {
+        "id": "s4",
+        "ab": 8,
+        "text": "{name} will hinaufklettern, aber der unterste Ast ist viel zu hoch.",
+        "grund": "Klettern will {name}, weil der Drachen im Baum hängt.",
+      }
+    - {
+        "id": "s5",
+        "ab": 8,
+        "text": "{name} ruft laut um Hilfe.",
+        "grund": "Um Hilfe ruft {name}, nachdem das Klettern nicht geklappt hat.",
+      }
+    - {
+        "id": "s6",
+        "ab": 3,
+        "text": "{helfer} eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich.",
+        "grund": "Fischen muss {helfer} erst, wenn der Drachen in der Eiche hängt.",
+      }
+    - {
+        "id": "s7",
+        "ab": 3,
+        "text": "Mit einem letzten Zug holt {helfer} den Drachen heil herunter.",
+        "grund": "Erst nach dem Angeln kann der Drachen unten sein.",
+      }
+    - {
+        "id": "s8",
+        "ab": 5,
+        "text": "{name} wickelt die Schnur auf und läuft mit dem Drachen froh nach Hause.",
+        "grund": "Nach Hause geht {name} erst, wenn der Drachen wieder unten ist.",
+      }
+- id: kuchen
+  titel: "Der Kuchen für die Nachbarin"
+  namen: ["Ali", "Emil", "Paul"]
+  helfer: ["Frau Sommer", "Frau Kaya", "Frau Nowak"]
+  zeiten: ["am Sonntagvormittag", "am Mittwoch nach dem Essen", "am Freitagabend"]
+  ort: { "richtig": "in der Küche", "falsch": ["auf dem Schiff", "im Garten", "in der Turnhalle"] }
+  zeitFalsch: ["an Weihnachten", "am Montagmorgen", "um Mitternacht"]
+  hauptfigur: "{name}"
+  nebenfigur: "{helfer}"
+  hoehepunkt: "s6"
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt ist noch offen, ob die Überraschung gelingt?"
+  schritte:
+    - {
+        "id": "s1",
+        "ab": 3,
+        "text": "{zeit} will {name} in der Küche heimlich einen Kuchen für {helfer} backen.",
+        "grund": "Erst kommt der Wunsch, dann das Backen.",
+      }
+    - {
+        "id": "s2",
+        "ab": 8,
+        "text": "{name} verrührt Butter, Zucker und Mehl zu einem Teig.",
+        "grund": "Rühren kommt, nachdem der Plan feststeht.",
+      }
+    - {
+        "id": "s3",
+        "ab": 5,
+        "text": "Als {name} das letzte Ei in den Teig schlagen will, rollt es vom Tisch und zerplatzt.",
+        "grund": "In den Teig schlagen kann man ein Ei erst, wenn es den Teig gibt.",
+      }
+    - {
+        "id": "s4",
+        "ab": 5,
+        "text": "Statt Ei rührt {name} Apfelmus in den Teig und schiebt ihn in den Ofen.",
+        "grund": "Apfelmus braucht es nur, weil das Ei kaputt ist.",
+      }
+    - {
+        "id": "s6",
+        "ab": 3,
+        "text": "Der Kuchen ist noch im Ofen, da klingelt {helfer} an der Tür, und gleichzeitig steigt Rauch auf.",
+        "grund": "Rauch aus dem Ofen gibt es erst, wenn der Kuchen darin ist.",
+      }
+    - {
+        "id": "s7",
+        "ab": 3,
+        "text": "{name} zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun.",
+        "grund": "Herausziehen kann {name} den Kuchen erst, wenn er zu lange im Ofen war.",
+      }
+    - {
+        "id": "s8",
+        "ab": 8,
+        "text": "{name} und {helfer} essen ein warmes Stück und lachen über den braunen Rand.",
+        "grund": "Essen geht erst, wenn der Kuchen fertig ist.",
+      }
+    - {
+        "id": "s9",
+        "ab": 8,
+        "text": "Am Ende spülen die beiden gemeinsam die Schüssel.",
+        "grund": "Spülen kann man, wenn der Kuchen gebacken und gegessen ist.",
+      }
+- id: zelt
+  titel: "Die Nacht im Zelt"
+  namen: ["Mia", "Nele", "Ida"]
+  helfer: ["Bruder Tom", "Bruder Jan", "Bruder Finn"]
+  zeiten: ["in der ersten Ferienwoche", "an einem warmen Juliabend", "am Samstagabend"]
+  ort: { "richtig": "im Garten", "falsch": ["im Wohnzimmer", "auf dem Berg", "am Meer"] }
+  zeitFalsch: ["an einem Wintermorgen", "in der Mittagspause", "am Ostersonntag"]
+  hauptfigur: "{name}"
+  nebenfigur: "{helfer}"
+  hoehepunkt: "s6"
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt weißt du noch nicht, was draußen ist?"
+  schritte:
+    - {
+        "id": "s1",
+        "ab": 3,
+        "text": "{zeit} schlägt {name} mit {helfer} im Garten ein Zelt auf, um draußen zu schlafen.",
+        "grund": "Erst steht das Zelt, dann kann man darin liegen.",
+      }
+    - {
+        "id": "s2",
+        "ab": 5,
+        "text": "Die beiden kriechen in die Schlafsäcke und knipsen die Lampe aus.",
+        "grund": "Schlafen legt man sich erst, wenn das Zelt steht.",
+      }
+    - {
+        "id": "s3",
+        "ab": 5,
+        "text": "Mitten in der Nacht raschelt es draußen laut.",
+        "grund": "Das Rascheln hört man, als schon alles still ist.",
+      }
+    - {
+        "id": "s5",
+        "ab": 8,
+        "text": "Dann wandert ein großer Schatten an der Zeltwand entlang.",
+        "grund": "„Dann“: Vorher muss schon etwas passiert sein, hier das Geräusch.",
+      }
+    - {
+        "id": "s4",
+        "ab": 8,
+        "text": "Wegen des Schattens flüstert {helfer}: „Ich traue mich nicht hinaus.“",
+        "grund": "„Wegen des Schattens“ kann man erst sagen, wenn der Schatten da ist.",
+      }
+    - {
+        "id": "s6",
+        "ab": 3,
+        "text": "{name} hält die Luft an und öffnet langsam den Reißverschluss, um nachzusehen, was da draußen ist.",
+        "grund": "Nachsehen will man, wenn draußen etwas Unbekanntes ist.",
+      }
+    - {
+        "id": "s7",
+        "ab": 3,
+        "text": "Draußen sitzt nur ein kleiner Igel und schnüffelt an einer Keksdose.",
+        "grund": "Erst wenn das Zelt offen ist, sieht man, wer es war.",
+      }
+    - {
+        "id": "s8",
+        "ab": 8,
+        "text": "Die Geschwister lachen und schlafen bis zum Morgen.",
+        "grund": "Lachen können sie erst, als klar ist, dass es nur ein Igel war.",
+      }
+- id: mond
+  titel: "Der Mond im Briefkasten"
+  namen: ["Kurt", "Rudi", "Bruno"]
+  helfer: ["Waschmaschine Wilma", "Waschmaschine Erna", "Waschmaschine Gerda"]
+  zeiten: ["am Dienstagabend", "in einer klaren Nacht", "am Donnerstag nach dem Abendbrot"]
+  ort: { "richtig": "vor dem Haus", "falsch": ["in der Wüste", "im Zoo", "auf der Baustelle"] }
+  zeitFalsch: ["am Sonntagmittag", "beim Frühstück", "in der großen Pause"]
+  hauptfigur: "der Kühlschrank {name}"
+  nebenfigur: "die {helfer}"
+  hoehepunkt: "s6"
+  hoehepunktFrage: "Frag dich: Bei welchem Schritt ist noch offen, ob der Mond oben bleibt?"
+  schritte:
+    - {
+        "id": "s1",
+        "ab": 3,
+        "text": "{zeit} findet der Kühlschrank {name} vor dem Haus den Mond in seinem Briefkasten und will ihn zurückbringen.",
+        "grund": "Ohne Fund gibt es nichts zu tun.",
+      }
+    - {
+        "id": "s3",
+        "ab": 5,
+        "text": "{name} wirft den Mond, so hoch er kann, doch der Mond landet wieder im Gras.",
+        "grund": "Werfen kommt, nachdem er den Mond zurückbringen will.",
+      }
+    - {
+        "id": "s4",
+        "ab": 8,
+        "text": "Da schlägt die {helfer} vor, den Mond mit einem Bettlaken in die Höhe zu schleudern.",
+        "grund": "Ein neuer Plan ist nötig, weil das Werfen nicht geklappt hat.",
+      }
+    - {
+        "id": "s5",
+        "ab": 8,
+        "text": "Die beiden holen ein Laken von der Leine und zählen bis drei.",
+        "grund": "Erst kommt der Vorschlag, dann das Ausführen.",
+      }
+    - {
+        "id": "s6",
+        "ab": 3,
+        "text": "Endlich fliegt der Mond bis an seinen Platz am Himmel, aber dort wackelt er gefährlich.",
+        "grund": "Erst muss der Mond gefunden sein. „Endlich“ zeigt: Er kommt nicht sofort hinauf.",
+      }
+    - {
+        "id": "s7",
+        "ab": 3,
+        "text": "Ein Windstoß schiebt den Mond sanft an die richtige Stelle, und dort leuchtet er hell.",
+        "grund": "Erst nach dem Wackeln kann er sicher am Himmel stehen.",
+      }
+    - {
+        "id": "s8",
+        "ab": 5,
+        "text": "{name} geht summend ins Haus und macht seine Tür zu.",
+        "grund": "Zufrieden ist {name} erst, als der Mond oben ist.",
+      }
+    - {
+        "id": "s9",
+        "ab": 8,
+        "text": "Am nächsten Morgen ist der Briefkasten leer, und {name} brummt zufrieden.",
+        "grund": "Leer ist der Briefkasten, weil der Mond wieder am Himmel hängt.",
+      }
