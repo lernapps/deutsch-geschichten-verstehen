@@ -91,8 +91,7 @@ Und jetzt die ganze Treppe mit acht Stufen.
 
 Nun ohne Kärtchen. Lies die Geschichte.
 
-> Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Am Morgen hatte er noch fröhlich damit geklingelt und war
-> gegen die Mülltonne gerollt. Jetzt musste er zum Training. Draußen wurde es schon dunkel, und ein kalter Wind
+> Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Am Morgen hatte er noch fröhlich geklingelt und war mit dem Rad gegen die Mülltonne gerollt. Jetzt musste er zum Training. Draußen wurde es schon dunkel, und ein kalter Wind
 > pfiff durch die Straße. Er durchsuchte die Werkzeugkiste nach einer neuen Birne. Schließlich fand er sie. Aber
 > als er sie einsetzen wollte, rutschte sie ihm aus den Fingern und rollte Richtung Gully. Die Laternen gingen an.
 > Im letzten Moment erwischte Ben sie. Dann schraubte er sie fest, das Licht ging an, und er fuhr los.
@@ -200,7 +199,7 @@ Nun ohne Kärtchen. Lies die Geschichte.
 - Aufgabe: In welcher Reihenfolge ist alles geschehen? Achte darauf, was schon vorher war.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Ben rollt gegen die Mülltonne., 2. Ben sieht, dass das Licht kaputt ist., 3. Ben sucht in der Werkzeugkiste eine Birne., 4. Die Birne rollt Richtung Gully., 5. Ben schraubt die Birne fest und fährt los.
-- Erklärung: Die Geschichte beginnt am Abend, aber die Mülltonne war schon am Morgen. „hatte … geklingelt“ zeigt das.
+- Erklärung: Die Geschichte beginnt am Abend, aber gegen die Mülltonne rollte Ben schon am Morgen. „hatte … geklingelt“ zeigt das.
 - Tipp der App: „Am Morgen hatte er noch …“: Diese Form sagt, dass etwas schon vorher geschehen ist.
 - Link: [../?via=tutor#ben-reihenfolge](../?via=tutor#ben-reihenfolge)
 

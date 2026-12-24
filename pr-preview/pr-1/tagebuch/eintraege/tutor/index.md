@@ -98,14 +98,14 @@ Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
 
 ### Aufgabe guter-eintrag
 
-- Aufgabe: „Die drei pflanzen die Samen. Das war eine schöne Sache.“ Welche Prüffragen beantwortet dieser Eintrag mit Nein? Wähle alle.
+- Aufgabe: „Die drei pflanzen die Samen.“ Welche Prüffragen beantwortet dieser Eintrag mit Nein? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Steht drin, was passiert? – Doch, die drei pflanzen die Samen.
   - ✓ Ist die Stelle angegeben? – Weder Kapitel noch Seite stehen da.
-  - ✓ Steht ein eigener Gedanke mit „Ich“ dabei? – „Das war eine schöne Sache“ sagt nicht, was du selbst denkst oder fühlst.
+  - ✓ Steht ein eigener Gedanke dabei? – Der Eintrag sagt nicht, was du denkst oder fühlst.
   - ✗ Sind es eigene Worte? – Kein Satz ist aus dem Buch abgeschrieben.
-- Lösung: Ist die Stelle angegeben?; Steht ein eigener Gedanke mit „Ich“ dabei?
+- Lösung: Ist die Stelle angegeben?; Steht ein eigener Gedanke dabei?
 - Erklärung: Dem Eintrag fehlen die Stelle und ein eigener Gedanke.
 - Link: [../?via=tutor#guter-eintrag](../?via=tutor#guter-eintrag)
 

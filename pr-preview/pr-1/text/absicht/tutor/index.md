@@ -65,7 +65,7 @@ Frage: **Was will der Text von mir?**
 
 **Merke: Merke**
 
-Beschreiben meint ein bestimmtes Ding („Unser Hund Balu hat ein braunes Fell.“), informieren etwas Allgemeines („Hunde haben vier Beine.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
+Beschreiben malt aus, wie etwas aussieht („Unser Hund Balu hat ein braunes Fell.“). Informieren teilt mit, was man wissen soll („Die Turnhalle ist ab Montag geschlossen.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
 etwas?“
 
 ### Übung
@@ -173,8 +173,8 @@ etwas?“
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er will, dass du etwas vor dir siehst. – Die Knochen werden nur genannt, nicht in Farbe und Form beschrieben.
   - ✗ Er will, dass du etwas weißt. – Du erfährst zwar, was es dort gibt. Aber dafür bräuchte der Satz nicht „Komm mit!“.
-  - ✓ Er will, dass du mitkommst, weil du es spannend findest. – „Komm mit!“ und „wirklich spannend“ sollen dich überzeugen.
-- Lösung: Er will, dass du mitkommst, weil du es spannend findest.
+  - ✓ Er will dich dazu bringen mitzukommen. – „Komm mit!“ und „wirklich spannend“ sollen dich überzeugen.
+- Lösung: Er will dich dazu bringen mitzukommen.
 - Erklärung: Ein Text kann Nebenabsichten haben. Gefragt ist, was er vor allem erreichen will.
 - Link: [../?via=tutor#zwei-absichten](../?via=tutor#zwei-absichten)
 

@@ -49,7 +49,7 @@ Ich kann ein Urteil über das Verhalten einer Figur fällen und mit dem Text beg
 
 **Das geliehene Buch**
 
-Jonas hatte Aylins Buch geliehen. Beim Lesen lief ihm Saft über die Seiten. Er legte das Buch in den Ranzen,
+Jonas hatte sich Aylins Buch ausgeliehen. Beim Lesen lief ihm Saft über die Seiten. Er legte das Buch in den Ranzen,
 ohne etwas zu sagen. Am nächsten Tag fragte Aylin danach. Jonas sagte: „Ich habe es noch nicht fertig.“
 
 - Aufgabe `welche-stelle` (unten)
@@ -101,7 +101,7 @@ Hund. Lina schimpfte mit dem Hund. Malik sah zu Boden.
 - Aufgabe: Ein Kind sagt „Ich finde Jonas’ Verhalten falsch.“ Welche Stelle stützt dieses Urteil am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jonas hatte Aylins Buch geliehen. – Leihen ist nichts Falsches.
+  - ✗ Jonas hatte sich Aylins Buch ausgeliehen. – Leihen ist nichts Falsches.
   - ✓ Jonas sagte: „Ich habe es noch nicht fertig.“ – Damit weicht er aus und verschweigt den Schaden.
   - ✗ Am nächsten Tag fragte Aylin danach. – Das tut Aylin, nicht Jonas.
 - Lösung: Jonas sagte: „Ich habe es noch nicht fertig.“
