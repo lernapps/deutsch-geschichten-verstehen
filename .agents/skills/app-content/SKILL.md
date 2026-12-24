@@ -15,6 +15,9 @@ lernapps/apps#488. Chapters 1–5: strand „Sich mit Texten und anderen Medien 
 
 Ids are bare in page front matter (`deutsch` unit app).
 
+- Pages per chapter: text `erfunden`, `absicht`; formen `drei-formen`; handlung `ort-zeit-figuren`, `treppe`;
+  figuren `karte`, `eigenschaft`, `bewerten`; buch `kapitel-eins-drei`, `kapitel-vier-sechs`, `ueberblick`; tagebuch
+  `kernaussagen`, `rubriken`, `eintraege`.
 - Text (`src/text/`): „Ich kann erfundene und wirkliche Geschichten unterscheiden.“ `fiktion-und-wirklichkeit`;
   „Ich kann erkennen, was ein Text will.“ `textfunktionen`.
 - Formen (`src/formen/`): „Ich kann Erzählung, Gedicht und Theaterstück unterscheiden.“ `epik-lyrik-dramatik`.
@@ -54,7 +57,13 @@ folder.
 - Markierübung (`MarkingExercise` over `AnnotatedTextExercise`): texts in `src/texts/`.
 - single-choice / multiple-choice: distractors from the same text, equal number of options, correct option not
   always in the same position (the runtime shuffles deterministically).
-- open-task: checklist plus model answer; nothing is sent.
+- open-task: checklist plus model answer; nothing is sent. Quote point texts that contain a comma.
+- Practice book „Die blaue Dose“: `src/texts/kapitel-1.md` … `kapitel-6.md`, read with `TextReader` (ids
+  `kapitel-N`), one question per chapter whose wrong answers name the chapter. `Buchblatt` is the print template for the
+  learner's own book: no storage, no name field.
+- Figure pool: `src/data/figuren.yaml` (Paula, Emil, Nela, Herr Brandt); fixed judging story inline on
+  `figuren/bewerten`.
+- Exercise component blocks need `examples` with an accepted and a rejected answer for seed 1.
 
 ## Figures
 
