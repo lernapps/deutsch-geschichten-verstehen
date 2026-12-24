@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?treppe-buch-2=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?karte-brandt=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/buch/kapitel-vier-sechs/?treppe-buch-2=12&via=tutor#treppe-buch-2`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/buch/kapitel-vier-sechs/?karte-brandt=12&via=tutor#karte-brandt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -64,6 +64,8 @@ Interaktiv: Am Abend zog ein Gewitter auf. Nela nahm die Dose, lief die Treppe h
 
 - Aufgabe `frage-4` (unten)
 
+- Aufgabe `karte-brandt` (unten)
+
 Interaktiv: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen, erzählte er, und sie sei vor drei Jahren gestorben. Den Schlüssel habe sie gut versteckt, damit er ihn nicht zu früh finde. Er holte eine kleine Holzkiste aus dem Schrank. Der Schlüssel passte. In der Kiste lag ein Brief. Herr Brandt las ihn leise, und dann las er ihn Nela noch einmal laut vor. „Die Samen sind von unserem Apfelbaum“, stand darin.
 
 - Aufgabe `frage-5` (unten)
@@ -96,38 +98,73 @@ Lege die Kapitel 4 bis 6 auf die Treppe und markiere den Höhepunkt.
 
 ### Aufgabe frage-4
 
-- Aufgabe: Woran merkt man, dass die Dose Herrn Brandt sehr bewegt?
+- Aufgabe: Warum bleibt die Tür zuerst halb offen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er brummt, als er öffnet. – Das tut er, bevor er die Dose sieht. Lies Kapitel 4 noch einmal.
-  - ✗ Er macht die Tür nur einen Spalt auf. – Auch das ist vor dem Anblick der Dose. Lies Kapitel 4 noch einmal.
-  - ✓ Er sieht lange darauf, und seine Hand zittert. – Er zeigt sein Gefühl, ohne es zu sagen.
-- Lösung: Er sieht lange darauf, und seine Hand zittert.
-- Erklärung: Gefühle erkennt man oft am Verhalten.
+  - ✓ Herr Brandt weiß noch nicht, ob er Nela hereinlassen will. – Er sieht lange auf die Dose: Er ist überrascht und zögert.
+  - ✗ Die Tür klemmt wegen des Gewitters. – Davon steht nichts da. Lies Kapitel 4 noch einmal.
+  - ✗ Er will die Dose nicht sehen. – Er sieht sie lange an.
+- Lösung: Herr Brandt weiß noch nicht, ob er Nela hereinlassen will.
+- Erklärung: Was eine Figur tut, zeigt, was in ihr vorgeht.
 - Link: [../?via=tutor#frage-4](../?via=tutor#frage-4)
+
+### Aufgabe karte-brandt
+
+- Was zu tun ist: Figurenkarte: Im Modus „Felder“ legt das Kind Textstellen über eine Figur in die Felder Aussehen, Eigenschaften, Wünsche und Beziehungen (Kärtchen antippen, dann Feld). Im Modus „Eigenschaft“ liest es eine Handlung der Figur und wählt das Eigenschaftswort, das sie zeigt. Im Modus „Urteil“ wählt es ein Urteil über das Verhalten der Figur und die Textstelle, die es belegt. Dann drückt es „Prüfen“.
+- Antwortformat: Felder: je Textstelle das Feld. Eigenschaft: ein Eigenschaftswort. Urteil: ein Urteil und eine Textstelle.
+- Was als richtig zählt: Felder: jede Stelle im Feld des Bauplans. Eigenschaft: jedes Wort, das zur Handlung passt. Urteil: jede Meinung zählt, die gewählte Stelle muss das Urteil stützen.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Aussehen und Eigenschaft verwechselt: Was man sehen kann, als Eigenschaft gelegt.
+  - F2: Ein Eigenschaftswort gewählt, das zur Lage passt, aber nicht zur Figur, etwa „hungrig“ statt „listig“.
+- Link zu Nummer n: `../?karte-brandt=n&via=tutor#karte-brandt`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Die Figurenkarte: Herr Brandt - „lebt allein im Erdgeschoss“ - „grüßt nie und schimpft über jeden Ball“ - „ist auf dem Foto viel jünger“ - „steht nachts allein am Apfelbaum“ → Lösung: - „lebt allein im Erdgeschoss“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „ist auf dem Foto viel jünger“ → Aussehen - „steht nachts allein am Apfelbaum“ → Beziehungen
+  - Nr. 2: Die Figurenkarte: Herr Brandt - „lebt allein im Erdgeschoss“ - „ist auf dem Foto viel jünger“ - „grüßt nie und schimpft über jeden Ball“ - „steht nachts allein am Apfelbaum“ → Lösung: - „lebt allein im Erdgeschoss“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „steht nachts allein am Apfelbaum“ → Beziehungen
+  - Nr. 3: Die Figurenkarte: Herr Brandt - „lebt allein im Erdgeschoss“ - „steht nachts allein am Apfelbaum“ - „grüßt nie und schimpft über jeden Ball“ - „ist auf dem Foto viel jünger“ → Lösung: - „lebt allein im Erdgeschoss“ → Beziehungen - „steht nachts allein am Apfelbaum“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „ist auf dem Foto viel jünger“ → Aussehen
+  - Nr. 4: Die Figurenkarte: Herr Brandt - „grüßt nie und schimpft über jeden Ball“ - „steht nachts allein am Apfelbaum“ - „ist auf dem Foto viel jünger“ - „lebt allein im Erdgeschoss“ → Lösung: - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „steht nachts allein am Apfelbaum“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „lebt allein im Erdgeschoss“ → Beziehungen
+  - Nr. 5: Die Figurenkarte: Herr Brandt - „steht nachts allein am Apfelbaum“ - „ist auf dem Foto viel jünger“ - „grüßt nie und schimpft über jeden Ball“ - „lebt allein im Erdgeschoss“ → Lösung: - „steht nachts allein am Apfelbaum“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „lebt allein im Erdgeschoss“ → Beziehungen
+  - Nr. 6: Die Figurenkarte: Herr Brandt - „ist auf dem Foto viel jünger“ - „steht nachts allein am Apfelbaum“ - „grüßt nie und schimpft über jeden Ball“ - „lebt allein im Erdgeschoss“ → Lösung: - „ist auf dem Foto viel jünger“ → Aussehen - „steht nachts allein am Apfelbaum“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „lebt allein im Erdgeschoss“ → Beziehungen
+  - Nr. 7: Die Figurenkarte: Herr Brandt - „grüßt nie und schimpft über jeden Ball“ - „ist auf dem Foto viel jünger“ - „lebt allein im Erdgeschoss“ - „steht nachts allein am Apfelbaum“ → Lösung: - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „ist auf dem Foto viel jünger“ → Aussehen - „lebt allein im Erdgeschoss“ → Beziehungen - „steht nachts allein am Apfelbaum“ → Beziehungen
+  - Nr. 8: Die Figurenkarte: Herr Brandt - „steht nachts allein am Apfelbaum“ - „ist auf dem Foto viel jünger“ - „lebt allein im Erdgeschoss“ - „grüßt nie und schimpft über jeden Ball“ → Lösung: - „steht nachts allein am Apfelbaum“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „lebt allein im Erdgeschoss“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften
+  - Nr. 9: Die Figurenkarte: Herr Brandt - „lebt allein im Erdgeschoss“ - „grüßt nie und schimpft über jeden Ball“ - „steht nachts allein am Apfelbaum“ - „ist auf dem Foto viel jünger“ → Lösung: - „lebt allein im Erdgeschoss“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „steht nachts allein am Apfelbaum“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen
+  - Nr. 10: Die Figurenkarte: Herr Brandt - „grüßt nie und schimpft über jeden Ball“ - „lebt allein im Erdgeschoss“ - „steht nachts allein am Apfelbaum“ - „ist auf dem Foto viel jünger“ → Lösung: - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „lebt allein im Erdgeschoss“ → Beziehungen - „steht nachts allein am Apfelbaum“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen
+  - Nr. 11: Die Figurenkarte: Herr Brandt - „steht nachts allein am Apfelbaum“ - „lebt allein im Erdgeschoss“ - „grüßt nie und schimpft über jeden Ball“ - „ist auf dem Foto viel jünger“ → Lösung: - „steht nachts allein am Apfelbaum“ → Beziehungen - „lebt allein im Erdgeschoss“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „ist auf dem Foto viel jünger“ → Aussehen
+  - Nr. 12: Die Figurenkarte: Herr Brandt - „steht nachts allein am Apfelbaum“ - „lebt allein im Erdgeschoss“ - „ist auf dem Foto viel jünger“ - „grüßt nie und schimpft über jeden Ball“ → Lösung: - „steht nachts allein am Apfelbaum“ → Beziehungen - „lebt allein im Erdgeschoss“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften
+  - Nr. 13: Die Figurenkarte: Herr Brandt - „grüßt nie und schimpft über jeden Ball“ - „steht nachts allein am Apfelbaum“ - „lebt allein im Erdgeschoss“ - „ist auf dem Foto viel jünger“ → Lösung: - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „steht nachts allein am Apfelbaum“ → Beziehungen - „lebt allein im Erdgeschoss“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen
+  - Nr. 14: Die Figurenkarte: Herr Brandt - „ist auf dem Foto viel jünger“ - „lebt allein im Erdgeschoss“ - „grüßt nie und schimpft über jeden Ball“ - „steht nachts allein am Apfelbaum“ → Lösung: - „ist auf dem Foto viel jünger“ → Aussehen - „lebt allein im Erdgeschoss“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „steht nachts allein am Apfelbaum“ → Beziehungen
+  - Nr. 15: Die Figurenkarte: Herr Brandt - „lebt allein im Erdgeschoss“ - „steht nachts allein am Apfelbaum“ - „ist auf dem Foto viel jünger“ - „grüßt nie und schimpft über jeden Ball“ → Lösung: - „lebt allein im Erdgeschoss“ → Beziehungen - „steht nachts allein am Apfelbaum“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften
+  - Nr. 16: Die Figurenkarte: Herr Brandt - „ist auf dem Foto viel jünger“ - „steht nachts allein am Apfelbaum“ - „lebt allein im Erdgeschoss“ - „grüßt nie und schimpft über jeden Ball“ → Lösung: - „ist auf dem Foto viel jünger“ → Aussehen - „steht nachts allein am Apfelbaum“ → Beziehungen - „lebt allein im Erdgeschoss“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften
+  - Nr. 17: Die Figurenkarte: Herr Brandt - „lebt allein im Erdgeschoss“ - „ist auf dem Foto viel jünger“ - „steht nachts allein am Apfelbaum“ - „grüßt nie und schimpft über jeden Ball“ → Lösung: - „lebt allein im Erdgeschoss“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „steht nachts allein am Apfelbaum“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften
+  - Nr. 18: Die Figurenkarte: Herr Brandt - „grüßt nie und schimpft über jeden Ball“ - „lebt allein im Erdgeschoss“ - „ist auf dem Foto viel jünger“ - „steht nachts allein am Apfelbaum“ → Lösung: - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „lebt allein im Erdgeschoss“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen - „steht nachts allein am Apfelbaum“ → Beziehungen
+  - Nr. 19: Die Figurenkarte: Herr Brandt - „ist auf dem Foto viel jünger“ - „grüßt nie und schimpft über jeden Ball“ - „steht nachts allein am Apfelbaum“ - „lebt allein im Erdgeschoss“ → Lösung: - „ist auf dem Foto viel jünger“ → Aussehen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „steht nachts allein am Apfelbaum“ → Beziehungen - „lebt allein im Erdgeschoss“ → Beziehungen
+  - Nr. 20: Die Figurenkarte: Herr Brandt - „ist auf dem Foto viel jünger“ - „lebt allein im Erdgeschoss“ - „steht nachts allein am Apfelbaum“ - „grüßt nie und schimpft über jeden Ball“ → Lösung: - „ist auf dem Foto viel jünger“ → Aussehen - „lebt allein im Erdgeschoss“ → Beziehungen - „steht nachts allein am Apfelbaum“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften
+  - Nr. 21: Die Figurenkarte: Herr Brandt - „steht nachts allein am Apfelbaum“ - „grüßt nie und schimpft über jeden Ball“ - „lebt allein im Erdgeschoss“ - „ist auf dem Foto viel jünger“ → Lösung: - „steht nachts allein am Apfelbaum“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „lebt allein im Erdgeschoss“ → Beziehungen - „ist auf dem Foto viel jünger“ → Aussehen
+  - Nr. 22: Die Figurenkarte: Herr Brandt - „ist auf dem Foto viel jünger“ - „grüßt nie und schimpft über jeden Ball“ - „lebt allein im Erdgeschoss“ - „steht nachts allein am Apfelbaum“ → Lösung: - „ist auf dem Foto viel jünger“ → Aussehen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „lebt allein im Erdgeschoss“ → Beziehungen - „steht nachts allein am Apfelbaum“ → Beziehungen
+  - Nr. 23: Die Figurenkarte: Herr Brandt - „steht nachts allein am Apfelbaum“ - „grüßt nie und schimpft über jeden Ball“ - „ist auf dem Foto viel jünger“ - „lebt allein im Erdgeschoss“ → Lösung: - „steht nachts allein am Apfelbaum“ → Beziehungen - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „ist auf dem Foto viel jünger“ → Aussehen - „lebt allein im Erdgeschoss“ → Beziehungen
+  - Nr. 24: Die Figurenkarte: Herr Brandt - „grüßt nie und schimpft über jeden Ball“ - „ist auf dem Foto viel jünger“ - „steht nachts allein am Apfelbaum“ - „lebt allein im Erdgeschoss“ → Lösung: - „grüßt nie und schimpft über jeden Ball“ → Eigenschaften - „ist auf dem Foto viel jünger“ → Aussehen - „steht nachts allein am Apfelbaum“ → Beziehungen - „lebt allein im Erdgeschoss“ → Beziehungen
 
 ### Aufgabe frage-5
 
-- Aufgabe: Wer war Hanna?
+- Aufgabe: Warum steht Herr Brandt wohl nachts am Apfelbaum? Denke an das, was du jetzt weißt.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ die Frau von Herrn Brandt – Sie ist gestorben. Er vermisst sie.
-  - ✗ eine Nachbarin aus dem zweiten Stock – Im zweiten Stock wohnt Ilyas. Lies Kapitel 5 noch einmal.
-  - ✗ Nelas Mutter – Davon steht nichts in der Geschichte. Lies Kapitel 5 noch einmal.
-- Lösung: die Frau von Herrn Brandt
-- Erklärung: Jetzt wird klar, warum ihm die Dose so viel bedeutet.
+  - ✗ Er passt auf, dass niemand Äpfel stiehlt. – Von Äpfeln ist nicht die Rede.
+  - ✓ Der Baum erinnert ihn an seine Frau Hanna. – Die beiden haben ihn zusammen gepflanzt.
+  - ✗ Er kann wegen des Lärms nicht schlafen. – Die Nacht war still, davon steht nichts da.
+- Lösung: Der Baum erinnert ihn an seine Frau Hanna.
+- Erklärung: Du verbindest, was in Kapitel 3 und 5 steht.
 - Link: [../?via=tutor#frage-5](../?via=tutor#frage-5)
 
 ### Aufgabe frage-6
 
-- Aufgabe: Warum ist es Herrn Brandt wichtig, dass Nela und Ilyas dabei sind?
+- Aufgabe: Welcher Satz gehört für Kapitel 6 auf die Treppe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er kann die Schaufel nicht allein halten. – Davon steht nichts da. Lies Kapitel 6 noch einmal.
-  - ✓ Hanna hatte geschrieben, er solle die Samen nicht allein pflanzen. – Er erfüllt ihren Wunsch und ist nicht mehr allein.
-  - ✗ Die Kinder wollten dafür Geld haben. – Geld kommt nicht vor. Lies Kapitel 6 noch einmal.
-- Lösung: Hanna hatte geschrieben, er solle die Samen nicht allein pflanzen.
-- Erklärung: Der Satz aus dem Brief erklärt sein Handeln.
+  - ✗ Herr Brandt hält eine kleine Schaufel in der Hand. – Das ist eine Einzelheit.
+  - ✓ Die drei pflanzen zusammen die Samen. – Damit erfüllt sich Hannas Wunsch.
+  - ✗ Es ist April. – Das ist die Zeit, kein Ereignis.
+- Lösung: Die drei pflanzen zusammen die Samen.
+- Erklärung: Zum letzten Kapitel gehört das Ereignis, das die Geschichte abschließt.
 - Link: [../?via=tutor#frage-6](../?via=tutor#frage-6)
 
 ### Aufgabe treppe-buch-2

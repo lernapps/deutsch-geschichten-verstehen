@@ -65,7 +65,7 @@ Frage: **Was will der Text von mir?**
 
 **Merke: Merke**
 
-Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
+Beschreiben meint ein bestimmtes Ding („Unser Hund Balu hat ein braunes Fell.“), informieren etwas Allgemeines („Hunde haben vier Beine.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
 etwas?“
 
 ### Übung
@@ -156,12 +156,12 @@ etwas?“
 
 ### Aufgabe brief-absicht
 
-- Aufgabe: „Lieber Herr Adler, der Ausflug beginnt am Freitag um acht Uhr am Schultor.“ Was will der Text vor allem?
+- Aufgabe: „Lieber Herr Adler, die Bücherei hat ab Mai auch am Dienstag geöffnet.“ Was will der Text vor allem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er will erzählen. – Niemand erlebt etwas. Es wird eine Tatsache mitgeteilt.
-  - ✓ Er will, dass Herr Adler etwas weiß. – Ort und Uhrzeit sind Angaben, die man sich merken und nachprüfen kann.
-  - ✗ Er will überzeugen. – Es steht keine Meinung darin, die jemand glauben soll.
+  - ✗ Er will, dass Herr Adler mit jemandem mitfiebert. – Niemand erlebt etwas. Es wird eine Tatsache mitgeteilt.
+  - ✓ Er will, dass Herr Adler etwas weiß. – Tag und Monat sind Angaben, die man sich merken und nachprüfen kann.
+  - ✗ Er will, dass Herr Adler eine Meinung glaubt. – Es steht keine Meinung darin, die jemand glauben soll.
 - Lösung: Er will, dass Herr Adler etwas weiß.
 - Erklärung: Die Briefform sagt nur, an wen der Text geht, nicht, was er will.
 - Link: [../?via=tutor#brief-absicht](../?via=tutor#brief-absicht)

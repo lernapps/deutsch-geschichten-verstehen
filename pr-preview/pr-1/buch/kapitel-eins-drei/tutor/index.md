@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?treppe-buch-1=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?karte-nela=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/buch/kapitel-eins-drei/?treppe-buch-1=12&via=tutor#treppe-buch-1`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/buch/kapitel-eins-drei/?karte-nela=12&via=tutor#karte-nela`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -60,13 +60,15 @@ habe ich? Du kannst beim Lesen Stellen markieren.
 
 ### Lesen
 
-Interaktiv: Die zehnjährige Nela wohnte in einem großen Haus mit einem kleinen Hof. In der Mitte stand ein alter Apfelbaum, und unter dem Baum durfte niemand graben. Das sagte jedenfalls Herr Brandt aus dem Erdgeschoss. An einem Samstag im Herbst suchte Nela in ihrer gelben Jacke dort ihre Murmel. Sie schob die Blätter weg und stieß mit den Fingern auf etwas Hartes. Es war eine blaue Dose aus Blech. Darin lagen ein kleiner Schlüssel, eine Tüte mit Samen und ein Zettel. Auf dem Zettel stand: „Für später. H.“
+Interaktiv: Die zehnjährige Nela wohnte in einem großen Haus mit einem kleinen Hof. In der Mitte stand ein alter Apfelbaum, und unter dem Baum durfte niemand graben. Das sagte jedenfalls Herr Brandt aus dem Erdgeschoss. An einem Samstag im Herbst suchte Nela in ihrer gelben Jacke dort ihre Murmel. Sie grub ein wenig und stieß mit den Fingern auf etwas Hartes. Es war eine blaue Dose aus Blech. Darin lagen ein kleiner Schlüssel, eine Tüte mit Samen und ein Zettel. Auf dem Zettel stand: „Für später. H.“
 
 - Aufgabe `frage-1` (unten)
 
 Interaktiv: Nela lief zu Ilyas, der im zweiten Stock wohnte. „Gib die Dose Herrn Brandt“, sagte Ilyas. „Sie lag unter seinem Baum.“ Nela schüttelte den Kopf. Alle im Haus hielten Herrn Brandt für unfreundlich. Er grüßte nie und schimpfte über jeden Ball. „Wer weiß, ob er sie nicht wegwirft“, sagte sie. Sie versteckte die Dose unter ihrem Bett. Am Abend konnte sie lange nicht einschlafen. Immer wieder dachte sie an den Zettel und an das H.
 
 - Aufgabe `frage-2` (unten)
+
+- Aufgabe `karte-nela` (unten)
 
 Interaktiv: In der Nacht schaute Nela aus dem Fenster. Unten stand Herr Brandt am Apfelbaum und rührte sich nicht. Am nächsten Morgen holte sie die Dose hervor. Unter der Samentüte klebte ein altes Foto, das sie übersehen hatte. Ein Mann und eine Frau pflanzten lachend einen jungen Baum. Der Mann war Herr Brandt, nur viel jünger. Auf der Rückseite stand: „Hanna und ich, unser Apfelbaum.“ Nela wurde heiß im Gesicht. Die Dose gehörte nicht ihr.
 
@@ -86,7 +88,7 @@ Lege die Kapitel 1 bis 3 auf die Treppe.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nach jedem Kapitel kurz festhalten, was passiert ist. – So verlierst du den Faden nicht und kannst später nachschlagen.
-  - ✗ Die Seiten so schnell wie möglich durchblättern. – Beim Blättern verpasst du Ereignisse, die später wichtig werden.
+  - ✗ Alle Namen und Gegenstände eines Kapitels abschreiben. – Abschreiben dauert lang, und du erkennst nicht, was wichtig ist.
   - ✗ Erst am Ende überlegen, worum es ging. – Am Ende hast du viele Einzelheiten vergessen.
 - Lösung: Nach jedem Kapitel kurz festhalten, was passiert ist.
 - Erklärung: Kapitel für Kapitel festhalten hilft bei jedem langen Buch.
@@ -94,38 +96,73 @@ Lege die Kapitel 1 bis 3 auf die Treppe.
 
 ### Aufgabe frage-1
 
-- Aufgabe: Was findet Nela unter dem Apfelbaum?
+- Aufgabe: Welcher Satz gehört für Kapitel 1 auf die Treppe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ einen Ball – Über Bälle schimpft Herr Brandt, gefunden hat Nela etwas anderes. Lies Kapitel 1 noch einmal.
-  - ✓ eine Dose aus Blech – Darin liegen Schlüssel, Samen und ein Zettel.
-  - ✗ ihre Murmel – Die Murmel sucht sie, findet aber etwas anderes. Lies Kapitel 1 noch einmal.
-- Lösung: eine Dose aus Blech
-- Erklärung: Mit dem Fund beginnt das Rätsel.
+  - ✗ Nela trägt beim Suchen eine gelbe Jacke. – Das ist eine Einzelheit. Sie bringt die Geschichte nicht weiter.
+  - ✓ Nela findet unter dem Apfelbaum eine Dose. – Mit dem Fund beginnt alles Weitere.
+  - ✗ Herr Brandt verbietet, unter dem Baum zu graben. – Das war schon vorher so. Es ist der Hintergrund, nicht das Ereignis des Kapitels.
+- Lösung: Nela findet unter dem Apfelbaum eine Dose.
+- Erklärung: Auf die Treppe kommt das, was sich verändert.
 - Link: [../?via=tutor#frage-1](../?via=tutor#frage-1)
 
 ### Aufgabe frage-2
 
-- Aufgabe: Warum gibt Nela die Dose nicht gleich Herrn Brandt?
+- Aufgabe: Welcher Satz gehört für Kapitel 2 auf die Treppe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie hat den Weg zu seiner Wohnung vergessen. – Er wohnt im Erdgeschoss desselben Hauses. Lies Kapitel 2 noch einmal.
-  - ✗ Ilyas rät ihr, sie zu behalten. – Ilyas rät das Gegenteil. Lies Kapitel 2 noch einmal.
-  - ✓ Sie fürchtet, dass er sie wegwirft. – Alle halten ihn für unfreundlich, deshalb traut sie ihm nicht.
-- Lösung: Sie fürchtet, dass er sie wegwirft.
-- Erklärung: Nela misstraut ihm, weil er als unfreundlich gilt.
+  - ✓ Nela versteckt die Dose unter ihrem Bett. – Diese Entscheidung hat Folgen für alles, was kommt.
+  - ✗ Ilyas wohnt im zweiten Stock. – Das ist eine Angabe, kein Ereignis.
+  - ✗ Herr Brandt grüßt nie. – Das beschreibt ihn, es passiert dabei nichts.
+- Lösung: Nela versteckt die Dose unter ihrem Bett.
+- Erklärung: Gesucht ist, was eine Figur entscheidet oder tut.
 - Link: [../?via=tutor#frage-2](../?via=tutor#frage-2)
+
+### Aufgabe karte-nela
+
+- Was zu tun ist: Figurenkarte: Im Modus „Felder“ legt das Kind Textstellen über eine Figur in die Felder Aussehen, Eigenschaften, Wünsche und Beziehungen (Kärtchen antippen, dann Feld). Im Modus „Eigenschaft“ liest es eine Handlung der Figur und wählt das Eigenschaftswort, das sie zeigt. Im Modus „Urteil“ wählt es ein Urteil über das Verhalten der Figur und die Textstelle, die es belegt. Dann drückt es „Prüfen“.
+- Antwortformat: Felder: je Textstelle das Feld. Eigenschaft: ein Eigenschaftswort. Urteil: ein Urteil und eine Textstelle.
+- Was als richtig zählt: Felder: jede Stelle im Feld des Bauplans. Eigenschaft: jedes Wort, das zur Handlung passt. Urteil: jede Meinung zählt, die gewählte Stelle muss das Urteil stützen.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Aussehen und Eigenschaft verwechselt: Was man sehen kann, als Eigenschaft gelegt.
+  - F2: Ein Eigenschaftswort gewählt, das zur Lage passt, aber nicht zur Figur, etwa „hungrig“ statt „listig“.
+- Link zu Nummer n: `../?karte-nela=n&via=tutor#karte-nela`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Die Figurenkarte: Nela - „will, dass Herr Brandt die Dose nicht wegwirft“ - „kann vor lauter Nachdenken nicht einschlafen“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „läuft mit ihrem Fund zuerst zu Ilyas“ → Lösung: - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen
+  - Nr. 2: Die Figurenkarte: Nela - „will, dass Herr Brandt die Dose nicht wegwirft“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „kann vor lauter Nachdenken nicht einschlafen“ - „läuft mit ihrem Fund zuerst zu Ilyas“ → Lösung: - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen
+  - Nr. 3: Die Figurenkarte: Nela - „will, dass Herr Brandt die Dose nicht wegwirft“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „kann vor lauter Nachdenken nicht einschlafen“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Lösung: - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen
+  - Nr. 4: Die Figurenkarte: Nela - „läuft mit ihrem Fund zuerst zu Ilyas“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „kann vor lauter Nachdenken nicht einschlafen“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Lösung: - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen
+  - Nr. 5: Die Figurenkarte: Nela - „kann vor lauter Nachdenken nicht einschlafen“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „will, dass Herr Brandt die Dose nicht wegwirft“ → Lösung: - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche
+  - Nr. 6: Die Figurenkarte: Nela - „läuft mit ihrem Fund zuerst zu Ilyas“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „kann vor lauter Nachdenken nicht einschlafen“ - „will, dass Herr Brandt die Dose nicht wegwirft“ → Lösung: - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche
+  - Nr. 7: Die Figurenkarte: Nela - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „kann vor lauter Nachdenken nicht einschlafen“ - „will, dass Herr Brandt die Dose nicht wegwirft“ → Lösung: - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche
+  - Nr. 8: Die Figurenkarte: Nela - „kann vor lauter Nachdenken nicht einschlafen“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „will, dass Herr Brandt die Dose nicht wegwirft“ → Lösung: - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche
+  - Nr. 9: Die Figurenkarte: Nela - „will, dass Herr Brandt die Dose nicht wegwirft“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „kann vor lauter Nachdenken nicht einschlafen“ → Lösung: - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften
+  - Nr. 10: Die Figurenkarte: Nela - „will, dass Herr Brandt die Dose nicht wegwirft“ - „kann vor lauter Nachdenken nicht einschlafen“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Lösung: - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen
+  - Nr. 11: Die Figurenkarte: Nela - „kann vor lauter Nachdenken nicht einschlafen“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Lösung: - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen
+  - Nr. 12: Die Figurenkarte: Nela - „will, dass Herr Brandt die Dose nicht wegwirft“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „kann vor lauter Nachdenken nicht einschlafen“ → Lösung: - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften
+  - Nr. 13: Die Figurenkarte: Nela - „kann vor lauter Nachdenken nicht einschlafen“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Lösung: - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen
+  - Nr. 14: Die Figurenkarte: Nela - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „kann vor lauter Nachdenken nicht einschlafen“ - „läuft mit ihrem Fund zuerst zu Ilyas“ → Lösung: - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen
+  - Nr. 15: Die Figurenkarte: Nela - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „kann vor lauter Nachdenken nicht einschlafen“ → Lösung: - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften
+  - Nr. 16: Die Figurenkarte: Nela - „läuft mit ihrem Fund zuerst zu Ilyas“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „kann vor lauter Nachdenken nicht einschlafen“ → Lösung: - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften
+  - Nr. 17: Die Figurenkarte: Nela - „läuft mit ihrem Fund zuerst zu Ilyas“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „kann vor lauter Nachdenken nicht einschlafen“ → Lösung: - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften
+  - Nr. 18: Die Figurenkarte: Nela - „kann vor lauter Nachdenken nicht einschlafen“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „läuft mit ihrem Fund zuerst zu Ilyas“ → Lösung: - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen
+  - Nr. 19: Die Figurenkarte: Nela - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „kann vor lauter Nachdenken nicht einschlafen“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „läuft mit ihrem Fund zuerst zu Ilyas“ → Lösung: - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen
+  - Nr. 20: Die Figurenkarte: Nela - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „kann vor lauter Nachdenken nicht einschlafen“ → Lösung: - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften
+  - Nr. 21: Die Figurenkarte: Nela - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „kann vor lauter Nachdenken nicht einschlafen“ - „läuft mit ihrem Fund zuerst zu Ilyas“ - „will, dass Herr Brandt die Dose nicht wegwirft“ → Lösung: - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche
+  - Nr. 22: Die Figurenkarte: Nela - „kann vor lauter Nachdenken nicht einschlafen“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „läuft mit ihrem Fund zuerst zu Ilyas“ → Lösung: - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen
+  - Nr. 23: Die Figurenkarte: Nela - „läuft mit ihrem Fund zuerst zu Ilyas“ - „kann vor lauter Nachdenken nicht einschlafen“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ - „will, dass Herr Brandt die Dose nicht wegwirft“ → Lösung: - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche
+  - Nr. 24: Die Figurenkarte: Nela - „läuft mit ihrem Fund zuerst zu Ilyas“ - „kann vor lauter Nachdenken nicht einschlafen“ - „will, dass Herr Brandt die Dose nicht wegwirft“ - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Lösung: - „läuft mit ihrem Fund zuerst zu Ilyas“ → Beziehungen - „kann vor lauter Nachdenken nicht einschlafen“ → Eigenschaften - „will, dass Herr Brandt die Dose nicht wegwirft“ → Wünsche - „ist zehn Jahre alt und trägt eine gelbe Jacke“ → Aussehen
 
 ### Aufgabe frage-3
 
-- Aufgabe: Was zeigt das alte Foto?
+- Aufgabe: Warum wird Nela „heiß im Gesicht“, als sie das Foto sieht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Herrn Brandt und eine Frau beim Pflanzen eines jungen Baums – Auf der Rückseite steht „unser Apfelbaum“.
-  - ✗ Nela mit ihrer Murmel unter dem Baum – Das Foto ist alt. Nela ist nicht darauf. Lies Kapitel 3 noch einmal.
-  - ✗ das Haus, bevor der Hof gebaut wurde – Vom Haus ist nicht die Rede. Lies Kapitel 3 noch einmal.
-- Lösung: Herrn Brandt und eine Frau beim Pflanzen eines jungen Baums
-- Erklärung: Erst das Foto verrät Nela, wem die Dose gehört.
+  - ✗ Weil es in der Wohnung sehr warm ist. – Von der Wärme steht nichts da. Lies Kapitel 3 noch einmal.
+  - ✓ Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört. – Sie schämt sich, ohne dass das Wort dasteht.
+  - ✗ Weil sie sich über das schöne Foto freut. – Der nächste Satz sagt etwas anderes: Die Dose gehörte nicht ihr.
+- Lösung: Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört.
+- Erklärung: Gefühle stehen oft zwischen den Zeilen.
 - Link: [../?via=tutor#frage-3](../?via=tutor#frage-3)
 
 ### Aufgabe treppe-buch-1

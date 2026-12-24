@@ -69,7 +69,7 @@ Sag bei jedem Eigenschaftswort dazu, **welche Handlung** es zeigt.
 
 ### Übung
 
-Paula und Emil gehen in dieselbe 5. Klasse. Lies, was jede Figur tut.
+Paula und Emil gehen in dieselbe Klasse. Lies, was jede Figur tut.
 
 - Aufgabe `eigenschaft-waehlen` (unten)
 
@@ -110,73 +110,73 @@ Gefühle und Wünsche stehen oft zwischen den Zeilen. Markiere in „Am Fenster�
   - F2: Ein Eigenschaftswort gewählt, das zur Lage passt, aber nicht zur Figur, etwa „hungrig“ statt „listig“.
 - Link zu Nummer n: `../?eigenschaft-waehlen=n&via=tutor#eigenschaft-waehlen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - geduldig - gleichgültig - faul → Lösung: geduldig
-  - Nr. 2: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - ungeduldig - ausdauernd → Lösung: geduldig oder ausdauernd
-  - Nr. 3: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geizig - ungeduldig - geduldig - ausdauernd → Lösung: geduldig oder ausdauernd
-  - Nr. 4: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - ausdauernd - gleichgültig - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 5: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - feige - aufrichtig - geizig → Lösung: ehrlich oder aufrichtig
-  - Nr. 6: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - gleichgültig - geizig - geduldig → Lösung: geduldig
-  - Nr. 7: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - geizig - hilfsbereit - ängstlich → Lösung: hilfsbereit
-  - Nr. 8: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - tapfer - mutig - faul → Lösung: mutig oder tapfer
-  - Nr. 9: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - mutig - faul - tapfer → Lösung: mutig oder tapfer
-  - Nr. 10: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - gleichgültig - unehrlich - feige - ehrlich → Lösung: ehrlich
-  - Nr. 11: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - feige - unehrlich - ehrlich → Lösung: ehrlich
-  - Nr. 12: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - gleichgültig - geizig - faul → Lösung: hilfsbereit
-  - Nr. 13: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ungeduldig - ausdauernd - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 14: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - ängstlich - hilfsbereit - faul → Lösung: hilfsbereit
-  - Nr. 15: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - mitfühlend - faul - hilfsbereit - ängstlich → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 16: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - faul - geduldig - gleichgültig - geizig → Lösung: geduldig
-  - Nr. 17: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - geduldig - geizig - gleichgültig → Lösung: geduldig
-  - Nr. 18: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - gleichgültig - mutig - geizig → Lösung: mutig
-  - Nr. 19: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - gleichgültig - mitfühlend - geizig → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 20: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - geduldig - geizig - faul → Lösung: geduldig
-  - Nr. 21: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - hilfsbereit - mitfühlend - faul → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 22: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - gleichgültig - geizig - ausdauernd → Lösung: geduldig oder ausdauernd
-  - Nr. 23: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - gleichgültig - faul → Lösung: hilfsbereit
-  - Nr. 24: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - gleichgültig - unehrlich - tapfer → Lösung: mutig oder tapfer
-  - Nr. 25: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - ehrlich - unehrlich - feige → Lösung: ehrlich
-  - Nr. 26: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - geizig - feige - gleichgültig → Lösung: ehrlich
-  - Nr. 27: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - ängstlich - geizig - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 28: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - faul - mutig - geizig → Lösung: mutig
-  - Nr. 29: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - ängstlich - faul - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 30: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - feige - aufrichtig - gleichgültig → Lösung: ehrlich oder aufrichtig
-  - Nr. 31: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - gleichgültig - geizig - ehrlich → Lösung: ehrlich
-  - Nr. 32: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - faul - gleichgültig - tapfer - mutig → Lösung: mutig oder tapfer
-  - Nr. 33: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - gleichgültig - feige - geizig → Lösung: ehrlich
-  - Nr. 34: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - ehrlich - gleichgültig - aufrichtig → Lösung: ehrlich oder aufrichtig
-  - Nr. 35: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - geizig - faul - gleichgültig → Lösung: mutig
-  - Nr. 36: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - aufrichtig - feige - geizig → Lösung: ehrlich oder aufrichtig
-  - Nr. 37: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - aufrichtig - geizig - ehrlich → Lösung: ehrlich oder aufrichtig
-  - Nr. 38: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - unehrlich - ehrlich - aufrichtig → Lösung: ehrlich oder aufrichtig
-  - Nr. 39: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - unehrlich - gleichgültig - mutig → Lösung: mutig
-  - Nr. 40: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - aufrichtig - geizig - ehrlich - unehrlich → Lösung: ehrlich oder aufrichtig
-  - Nr. 41: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - unehrlich - ehrlich - feige - geizig → Lösung: ehrlich
-  - Nr. 42: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - ungeduldig - faul - geizig → Lösung: geduldig
-  - Nr. 43: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - ausdauernd - gleichgültig → Lösung: geduldig oder ausdauernd
-  - Nr. 44: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - gleichgültig - faul - mutig → Lösung: mutig
-  - Nr. 45: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - gleichgültig - tapfer - mutig - geizig → Lösung: mutig oder tapfer
-  - Nr. 46: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geizig - geduldig - ausdauernd - faul → Lösung: geduldig oder ausdauernd
-  - Nr. 47: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - gleichgültig - geizig - aufrichtig - ehrlich → Lösung: ehrlich oder aufrichtig
-  - Nr. 48: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - mutig - unehrlich - gleichgültig → Lösung: mutig
-  - Nr. 49: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ausdauernd - ungeduldig - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 50: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - geizig - faul - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 51: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - mitfühlend - faul - hilfsbereit → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 52: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - tapfer - gleichgültig - mutig → Lösung: mutig oder tapfer
-  - Nr. 53: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - tapfer - unehrlich - gleichgültig → Lösung: mutig oder tapfer
-  - Nr. 54: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - faul - geizig - mutig - unehrlich → Lösung: mutig
-  - Nr. 55: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - faul - gleichgültig - ängstlich → Lösung: hilfsbereit
-  - Nr. 56: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - faul - geizig - ausdauernd - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 57: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - gleichgültig - unehrlich - geizig → Lösung: mutig
-  - Nr. 58: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - gleichgültig - geizig - mutig - tapfer → Lösung: mutig oder tapfer
-  - Nr. 59: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - mitfühlend - gleichgültig - ängstlich → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 60: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - ausdauernd - geizig - gleichgültig → Lösung: geduldig oder ausdauernd
-  - Nr. 61: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - faul - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 62: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - geizig - faul - gleichgültig → Lösung: geduldig
-  - Nr. 63: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - gleichgültig - geizig → Lösung: hilfsbereit
-  - Nr. 64: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - mitfühlend - ängstlich - hilfsbereit → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 65: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - gleichgültig - geizig → Lösung: geduldig
-  - Nr. 66: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - geizig - faul - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 67: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ungeduldig - geduldig - faul → Lösung: geduldig
+  - Nr. 1: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ehrgeizlos - ausdauernd - unzufrieden - ungeduldig → Lösung: ausdauernd
+  - Nr. 2: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - unvorsichtig - stolz - ängstlich → Lösung: ehrlich
+  - Nr. 3: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - unzufrieden - müde - ausdauernd - ehrgeizlos → Lösung: ausdauernd
+  - Nr. 4: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - stolz - höflich - unvorsichtig - ehrlich → Lösung: ehrlich
+  - Nr. 5: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - hilfsbereit - pingelig - stolz - müde → Lösung: hilfsbereit
+  - Nr. 6: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ehrgeizlos - unzufrieden - müde - ausdauernd → Lösung: ausdauernd
+  - Nr. 7: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - neugierig - leichtsinnig - hilfsbereit - geizig → Lösung: hilfsbereit
+  - Nr. 8: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - neugierig - vergesslich - aufmerksam - stolz → Lösung: aufmerksam
+  - Nr. 9: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - stolz - wissbegierig - besserwisserisch - ungeduldig → Lösung: wissbegierig
+  - Nr. 10: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - gehorsam - pingelig - müde - hilfsbereit → Lösung: hilfsbereit
+  - Nr. 11: Welches Wort passt zu Emil? Emil hört der neuen Mitschülerin lange zu, bevor er ihr die Schule zeigt. - gleichgültig - neugierig - schüchtern - rücksichtsvoll → Lösung: rücksichtsvoll
+  - Nr. 12: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - neugierig - leichtsinnig - erschrocken → Lösung: hilfsbereit
+  - Nr. 13: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - leichtsinnig - faul - mutig - ehrgeizig → Lösung: mutig
+  - Nr. 14: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - ehrgeizig - faul - mutig - leichtsinnig → Lösung: mutig
+  - Nr. 15: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - ausdauernd - unzufrieden - müde → Lösung: ausdauernd
+  - Nr. 16: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ehrgeizlos - ausdauernd - müde - unzufrieden → Lösung: ausdauernd
+  - Nr. 17: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - vergesslich - ehrgeizig - aufmerksam - stolz → Lösung: aufmerksam
+  - Nr. 18: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - ehrgeizig - ängstlich - leichtsinnig → Lösung: mutig
+  - Nr. 19: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - höflich - ehrlich - stolz - ängstlich → Lösung: ehrlich
+  - Nr. 20: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - ehrgeizig - mutig - leichtsinnig - faul → Lösung: mutig
+  - Nr. 21: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ausdauernd - ehrgeizlos - unzufrieden - müde → Lösung: ausdauernd
+  - Nr. 22: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - geizig - neugierig - erschrocken → Lösung: hilfsbereit
+  - Nr. 23: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - wissbegierig - gleichgültig - besserwisserisch - stolz → Lösung: wissbegierig
+  - Nr. 24: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - stolz - hilfsbereit - pingelig - müde → Lösung: hilfsbereit
+  - Nr. 25: Welches Wort passt zu Emil? Emil hört der neuen Mitschülerin lange zu, bevor er ihr die Schule zeigt. - rücksichtsvoll - gleichgültig - neugierig - langsam → Lösung: rücksichtsvoll
+  - Nr. 26: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - erschrocken - geizig - hilfsbereit - leichtsinnig → Lösung: hilfsbereit
+  - Nr. 27: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - vergesslich - neugierig - aufmerksam - stolz → Lösung: aufmerksam
+  - Nr. 28: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - leichtsinnig - geizig - hilfsbereit - erschrocken → Lösung: hilfsbereit
+  - Nr. 29: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - hilfsbereit - gehorsam - müde - stolz → Lösung: hilfsbereit
+  - Nr. 30: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - müde - gehorsam - stolz - hilfsbereit → Lösung: hilfsbereit
+  - Nr. 31: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - besserwisserisch - ungeduldig - stolz - wissbegierig → Lösung: wissbegierig
+  - Nr. 32: Welches Wort passt zu Emil? Emil hört der neuen Mitschülerin lange zu, bevor er ihr die Schule zeigt. - rücksichtsvoll - langsam - neugierig - gleichgültig → Lösung: rücksichtsvoll
+  - Nr. 33: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - pingelig - hilfsbereit - stolz - gehorsam → Lösung: hilfsbereit
+  - Nr. 34: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - aufmerksam - stolz - neugierig - ehrgeizig → Lösung: aufmerksam
+  - Nr. 35: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - hilfsbereit - stolz - gehorsam - müde → Lösung: hilfsbereit
+  - Nr. 36: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - pingelig - stolz - müde - hilfsbereit → Lösung: hilfsbereit
+  - Nr. 37: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - pingelig - gehorsam - hilfsbereit - müde → Lösung: hilfsbereit
+  - Nr. 38: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - besserwisserisch - gleichgültig - stolz - wissbegierig → Lösung: wissbegierig
+  - Nr. 39: Welches Wort passt zu Emil? Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen. - pingelig - müde - hilfsbereit - stolz → Lösung: hilfsbereit
+  - Nr. 40: Welches Wort passt zu Emil? Emil hört der neuen Mitschülerin lange zu, bevor er ihr die Schule zeigt. - schüchtern - rücksichtsvoll - neugierig - gleichgültig → Lösung: rücksichtsvoll
+  - Nr. 41: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - unvorsichtig - ängstlich - stolz → Lösung: ehrlich
+  - Nr. 42: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - unvorsichtig - höflich - stolz - ehrlich → Lösung: ehrlich
+  - Nr. 43: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ausdauernd - ehrgeizlos - unzufrieden - ungeduldig → Lösung: ausdauernd
+  - Nr. 44: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - gleichgültig - stolz - ungeduldig - wissbegierig → Lösung: wissbegierig
+  - Nr. 45: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - ungeduldig - besserwisserisch - wissbegierig - stolz → Lösung: wissbegierig
+  - Nr. 46: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ehrgeizlos - ausdauernd - ungeduldig - müde → Lösung: ausdauernd
+  - Nr. 47: Welches Wort passt zu Emil? Emil hört der neuen Mitschülerin lange zu, bevor er ihr die Schule zeigt. - neugierig - langsam - gleichgültig - rücksichtsvoll → Lösung: rücksichtsvoll
+  - Nr. 48: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - stolz - aufmerksam - vergesslich - ehrgeizig → Lösung: aufmerksam
+  - Nr. 49: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - erschrocken - neugierig - leichtsinnig - hilfsbereit → Lösung: hilfsbereit
+  - Nr. 50: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - ungeduldig - stolz - besserwisserisch - wissbegierig → Lösung: wissbegierig
+  - Nr. 51: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - aufmerksam - ehrgeizig - neugierig - vergesslich → Lösung: aufmerksam
+  - Nr. 52: Welches Wort passt zu Paula? Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft. - ungeduldig - besserwisserisch - wissbegierig - gleichgültig → Lösung: wissbegierig
+  - Nr. 53: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - ehrgeizig - leichtsinnig - faul → Lösung: mutig
+  - Nr. 54: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - müde - ehrgeizlos - ungeduldig - ausdauernd → Lösung: ausdauernd
+  - Nr. 55: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - aufmerksam - ehrgeizig - vergesslich - stolz → Lösung: aufmerksam
+  - Nr. 56: Welches Wort passt zu Paula? Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit. - stolz - vergesslich - aufmerksam - ehrgeizig → Lösung: aufmerksam
+  - Nr. 57: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - neugierig - geizig - leichtsinnig → Lösung: hilfsbereit
+  - Nr. 58: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ausdauernd - müde - unzufrieden - ungeduldig → Lösung: ausdauernd
+  - Nr. 59: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - erschrocken - leichtsinnig - geizig → Lösung: hilfsbereit
+  - Nr. 60: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - stolz - ängstlich - höflich → Lösung: ehrlich
+  - Nr. 61: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - faul - leichtsinnig - ängstlich → Lösung: mutig
+  - Nr. 62: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - geizig - neugierig - leichtsinnig - hilfsbereit → Lösung: hilfsbereit
+  - Nr. 63: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - ängstlich - höflich - stolz → Lösung: ehrlich
+  - Nr. 64: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - leichtsinnig - ängstlich - ehrgeizig → Lösung: mutig
+  - Nr. 65: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - höflich - unvorsichtig - ehrlich - ängstlich → Lösung: ehrlich
+  - Nr. 66: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - höflich - ängstlich - stolz - ehrlich → Lösung: ehrlich
+  - Nr. 67: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - leichtsinnig - erschrocken - geizig → Lösung: hilfsbereit
 
 ### Aufgabe sahin-eigenschaften
 
@@ -218,12 +218,12 @@ Gefühle und Wünsche stehen oft zwischen den Zeilen. Markiere in „Am Fenster�
 
 ### Aufgabe wunsch-worte
 
-- Aufgabe: Beschreibe mit eigenen Worten, was Frau Sahin wichtig ist. Nenne eine Stelle aus der Geschichte, die das zeigt.
+- Aufgabe: Lies noch einmal „Am Fenster“. Was wünscht sich Tarek, und wie ist Ayse? Nenne zu beidem die Stelle und erkläre mit eigenen Worten.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Wunsch passt zu dem, was Frau Sahin tut. Quelle: [/figuren/eigenschaft/#erklaerung](../../../figuren/eigenschaft/#erklaerung)
-  - P2 (Inhalt) Eine Handlung aus der Geschichte wird als Beleg genannt. Quelle: [/figuren/eigenschaft/#erklaerung](../../../figuren/eigenschaft/#erklaerung)
+  - P1 (Inhalt) Ein Wunsch von Tarek steht da, mit passender Stelle. Quelle: [/figuren/eigenschaft/#erklaerung](../../../figuren/eigenschaft/#erklaerung)
+  - P2 (Inhalt) Eine Eigenschaft von Ayse steht da, mit der Handlung, die sie zeigt. Quelle: [/figuren/eigenschaft/#erklaerung](../../../figuren/eigenschaft/#erklaerung)
   - P3 (Form) Es sind eigene Worte, kein Abschreiben.
-- Musterantwort: Zum Beispiel: Frau Sahin will, dass es den Vögeln gut geht. Das sieht man daran, dass sie jeden Morgen Wasser hinstellt, sogar im Regen.
+- Musterantwort: Zum Beispiel: Tarek will wieder mitspielen. Er sagt: „Nächste Woche bin ich wieder dabei.“ Ayse ist eine aufmerksame Freundin, denn sie kommt mit einem Kartenspiel, weil er nicht hinaus kann.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#wunsch-worte](../?via=tutor#wunsch-worte)
