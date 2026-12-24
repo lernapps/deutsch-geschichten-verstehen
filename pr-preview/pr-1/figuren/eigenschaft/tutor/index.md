@@ -43,28 +43,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus dem Handeln einer Figur schließen, wie sie ist und was sie will.
 
-### Was verrät eine Handlung?
+### Was verrät, was jemand tut?
 
 Ich kann aus dem Handeln einer Figur auf ihre Eigenschaften und Wünsche schließen.
 
-„Ben findet auf dem Schulweg einen Geldschein. Er bringt ihn ins Sekretariat, obwohl er selbst gern ein Heft
+„Noah findet auf dem Schulweg einen Geldschein. Er bringt ihn ins Sekretariat, obwohl er selbst gern ein Heft
 hätte.“
 
-- Aufgabe `ben-eigenschaft` (unten)
+- Aufgabe `noah-eigenschaft` (unten)
 
 ### So schließt du
 
 Frage: **Was tut die Figur? Was würde sie anders machen, wenn sie anders wäre?**
 
-Ben bringt das Geld zurück, obwohl er es brauchen könnte. Deshalb ist er ehrlich.
+Noah bringt das Geld zurück, obwohl er es brauchen könnte. Deshalb ist er ehrlich.
 
 Eine **Eigenschaft** bleibt: Sie zeigt sich auch an anderen Tagen. Eine **Lage** geht vorbei: hungrig, müde, nass.
+
+Ein **Gefühl** ist, wie es einer Figur gerade geht: traurig, froh, ängstlich. Man erkennt es oft daran, was der
+Körper tut.
 
 **Merke: Merke**
 
 Sag bei jedem Eigenschaftswort dazu, **welche Handlung** es zeigt.
 
 ### Übung
+
+Paula und Emil gehen in dieselbe 5. Klasse. Lies, was jede Figur tut.
 
 - Aufgabe `eigenschaft-waehlen` (unten)
 
@@ -83,9 +88,9 @@ Gefühle und Wünsche stehen oft zwischen den Zeilen. Markiere in „Am Fenster�
 
 - Aufgabe `wunsch-worte` (unten)
 
-### Aufgabe ben-eigenschaft
+### Aufgabe noah-eigenschaft
 
-- Aufgabe: Welches Wort beschreibt Ben nach dieser Stelle?
+- Aufgabe: Welches Wort beschreibt Noah nach dieser Stelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ ehrlich – Er behält nicht, was ihm nicht gehört.
@@ -93,7 +98,7 @@ Gefühle und Wünsche stehen oft zwischen den Zeilen. Markiere in „Am Fenster�
   - ✗ neugierig – Er fragt und forscht hier nichts.
 - Lösung: ehrlich
 - Erklärung: Die Handlung zeigt die Eigenschaft, ohne dass das Wort dasteht.
-- Link: [../?via=tutor#ben-eigenschaft](../?via=tutor#ben-eigenschaft)
+- Link: [../?via=tutor#noah-eigenschaft](../?via=tutor#noah-eigenschaft)
 
 ### Aufgabe eigenschaft-waehlen
 
@@ -105,73 +110,73 @@ Gefühle und Wünsche stehen oft zwischen den Zeilen. Markiere in „Am Fenster�
   - F2: Ein Eigenschaftswort gewählt, das zur Lage passt, aber nicht zur Figur, etwa „hungrig“ statt „listig“.
 - Link zu Nummer n: `../?eigenschaft-waehlen=n&via=tutor#eigenschaft-waehlen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - geduldig - gleichgültig - faul → Lösung: geduldig
-  - Nr. 2: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - ungeduldig - ausdauernd → Lösung: geduldig oder ausdauernd
-  - Nr. 3: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geizig - ungeduldig - geduldig - ausdauernd → Lösung: geduldig oder ausdauernd
-  - Nr. 4: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - ausdauernd - gleichgültig - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 5: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - feige - aufrichtig - geizig → Lösung: ehrlich oder aufrichtig
-  - Nr. 6: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - gleichgültig - geizig - geduldig → Lösung: geduldig
-  - Nr. 7: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - geizig - hilfsbereit - ängstlich → Lösung: hilfsbereit
-  - Nr. 8: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - tapfer - mutig - faul → Lösung: mutig oder tapfer
-  - Nr. 9: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - mutig - faul - tapfer → Lösung: mutig oder tapfer
-  - Nr. 10: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - gleichgültig - unehrlich - feige - ehrlich → Lösung: ehrlich
-  - Nr. 11: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - feige - unehrlich - ehrlich → Lösung: ehrlich
-  - Nr. 12: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - gleichgültig - geizig - faul → Lösung: hilfsbereit
-  - Nr. 13: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ungeduldig - ausdauernd - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 14: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - ängstlich - hilfsbereit - faul → Lösung: hilfsbereit
-  - Nr. 15: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - mitfühlend - faul - hilfsbereit - ängstlich → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 16: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - faul - geduldig - gleichgültig - geizig → Lösung: geduldig
-  - Nr. 17: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - geduldig - geizig - gleichgültig → Lösung: geduldig
-  - Nr. 18: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - gleichgültig - mutig - geizig → Lösung: mutig
-  - Nr. 19: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - gleichgültig - mitfühlend - geizig → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 20: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - geduldig - geizig - faul → Lösung: geduldig
-  - Nr. 21: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - hilfsbereit - mitfühlend - faul → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 22: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - gleichgültig - geizig - ausdauernd → Lösung: geduldig oder ausdauernd
-  - Nr. 23: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - gleichgültig - faul → Lösung: hilfsbereit
-  - Nr. 24: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - gleichgültig - unehrlich - tapfer → Lösung: mutig oder tapfer
-  - Nr. 25: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - ehrlich - unehrlich - feige → Lösung: ehrlich
-  - Nr. 26: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - geizig - feige - gleichgültig → Lösung: ehrlich
-  - Nr. 27: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - ängstlich - geizig - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 28: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - faul - mutig - geizig → Lösung: mutig
-  - Nr. 29: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - ängstlich - faul - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 30: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - feige - aufrichtig - gleichgültig → Lösung: ehrlich oder aufrichtig
-  - Nr. 31: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - gleichgültig - geizig - ehrlich → Lösung: ehrlich
-  - Nr. 32: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - faul - gleichgültig - tapfer - mutig → Lösung: mutig oder tapfer
-  - Nr. 33: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - gleichgültig - feige - geizig → Lösung: ehrlich
-  - Nr. 34: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - ehrlich - gleichgültig - aufrichtig → Lösung: ehrlich oder aufrichtig
-  - Nr. 35: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - geizig - faul - gleichgültig → Lösung: mutig
-  - Nr. 36: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - aufrichtig - feige - geizig → Lösung: ehrlich oder aufrichtig
-  - Nr. 37: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - aufrichtig - geizig - ehrlich → Lösung: ehrlich oder aufrichtig
-  - Nr. 38: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - unehrlich - ehrlich - aufrichtig → Lösung: ehrlich oder aufrichtig
-  - Nr. 39: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - unehrlich - gleichgültig - mutig → Lösung: mutig
-  - Nr. 40: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - aufrichtig - geizig - ehrlich - unehrlich → Lösung: ehrlich oder aufrichtig
-  - Nr. 41: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - unehrlich - ehrlich - feige - geizig → Lösung: ehrlich
-  - Nr. 42: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - ungeduldig - faul - geizig → Lösung: geduldig
-  - Nr. 43: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - ausdauernd - gleichgültig → Lösung: geduldig oder ausdauernd
-  - Nr. 44: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - gleichgültig - faul - mutig → Lösung: mutig
-  - Nr. 45: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - gleichgültig - tapfer - mutig - geizig → Lösung: mutig oder tapfer
-  - Nr. 46: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geizig - geduldig - ausdauernd - faul → Lösung: geduldig oder ausdauernd
-  - Nr. 47: Die Figurenkarte: Emil Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - gleichgültig - geizig - aufrichtig - ehrlich → Lösung: ehrlich oder aufrichtig
-  - Nr. 48: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - mutig - unehrlich - gleichgültig → Lösung: mutig
-  - Nr. 49: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ausdauernd - ungeduldig - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 50: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - geizig - faul - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 51: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - mitfühlend - faul - hilfsbereit → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 52: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - tapfer - gleichgültig - mutig → Lösung: mutig oder tapfer
-  - Nr. 53: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - tapfer - unehrlich - gleichgültig → Lösung: mutig oder tapfer
-  - Nr. 54: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - faul - geizig - mutig - unehrlich → Lösung: mutig
-  - Nr. 55: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - faul - gleichgültig - ängstlich → Lösung: hilfsbereit
-  - Nr. 56: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - faul - geizig - ausdauernd - geduldig → Lösung: geduldig oder ausdauernd
-  - Nr. 57: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - gleichgültig - unehrlich - geizig → Lösung: mutig
-  - Nr. 58: Die Figurenkarte: Paula Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - gleichgültig - geizig - mutig - tapfer → Lösung: mutig oder tapfer
-  - Nr. 59: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - mitfühlend - gleichgültig - ängstlich → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 60: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - ausdauernd - geizig - gleichgültig → Lösung: geduldig oder ausdauernd
-  - Nr. 61: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - faul - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 62: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - geizig - faul - gleichgültig → Lösung: geduldig
-  - Nr. 63: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - gleichgültig - geizig → Lösung: hilfsbereit
-  - Nr. 64: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - mitfühlend - ängstlich - hilfsbereit → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 65: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - gleichgültig - geizig → Lösung: geduldig
-  - Nr. 66: Die Figurenkarte: Paula Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - geizig - faul - mitfühlend → Lösung: hilfsbereit oder mitfühlend
-  - Nr. 67: Die Figurenkarte: Emil Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ungeduldig - geduldig - faul → Lösung: geduldig
+  - Nr. 1: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - geduldig - gleichgültig - faul → Lösung: geduldig
+  - Nr. 2: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - ungeduldig - ausdauernd → Lösung: geduldig oder ausdauernd
+  - Nr. 3: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geizig - ungeduldig - geduldig - ausdauernd → Lösung: geduldig oder ausdauernd
+  - Nr. 4: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - ausdauernd - gleichgültig - geduldig → Lösung: geduldig oder ausdauernd
+  - Nr. 5: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - feige - aufrichtig - geizig → Lösung: ehrlich oder aufrichtig
+  - Nr. 6: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - gleichgültig - geizig - geduldig → Lösung: geduldig
+  - Nr. 7: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - geizig - hilfsbereit - ängstlich → Lösung: hilfsbereit
+  - Nr. 8: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - tapfer - mutig - faul → Lösung: mutig oder tapfer
+  - Nr. 9: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - mutig - faul - tapfer → Lösung: mutig oder tapfer
+  - Nr. 10: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - gleichgültig - unehrlich - feige - ehrlich → Lösung: ehrlich
+  - Nr. 11: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - feige - unehrlich - ehrlich → Lösung: ehrlich
+  - Nr. 12: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - gleichgültig - geizig - faul → Lösung: hilfsbereit
+  - Nr. 13: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ungeduldig - ausdauernd - geduldig → Lösung: geduldig oder ausdauernd
+  - Nr. 14: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - ängstlich - hilfsbereit - faul → Lösung: hilfsbereit
+  - Nr. 15: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - mitfühlend - faul - hilfsbereit - ängstlich → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 16: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - faul - geduldig - gleichgültig - geizig → Lösung: geduldig
+  - Nr. 17: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - ungeduldig - geduldig - geizig - gleichgültig → Lösung: geduldig
+  - Nr. 18: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - gleichgültig - mutig - geizig → Lösung: mutig
+  - Nr. 19: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - gleichgültig - mitfühlend - geizig → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 20: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - geduldig - geizig - faul → Lösung: geduldig
+  - Nr. 21: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - hilfsbereit - mitfühlend - faul → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 22: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - gleichgültig - geizig - ausdauernd → Lösung: geduldig oder ausdauernd
+  - Nr. 23: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - gleichgültig - faul → Lösung: hilfsbereit
+  - Nr. 24: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - gleichgültig - unehrlich - tapfer → Lösung: mutig oder tapfer
+  - Nr. 25: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - ehrlich - unehrlich - feige → Lösung: ehrlich
+  - Nr. 26: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - geizig - feige - gleichgültig → Lösung: ehrlich
+  - Nr. 27: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - ängstlich - geizig - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 28: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - faul - mutig - geizig → Lösung: mutig
+  - Nr. 29: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - ängstlich - faul - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 30: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - feige - aufrichtig - gleichgültig → Lösung: ehrlich oder aufrichtig
+  - Nr. 31: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - gleichgültig - geizig - ehrlich → Lösung: ehrlich
+  - Nr. 32: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - faul - gleichgültig - tapfer - mutig → Lösung: mutig oder tapfer
+  - Nr. 33: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - gleichgültig - feige - geizig → Lösung: ehrlich
+  - Nr. 34: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - geizig - ehrlich - gleichgültig - aufrichtig → Lösung: ehrlich oder aufrichtig
+  - Nr. 35: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - geizig - faul - gleichgültig → Lösung: mutig
+  - Nr. 36: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - ehrlich - aufrichtig - feige - geizig → Lösung: ehrlich oder aufrichtig
+  - Nr. 37: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - aufrichtig - geizig - ehrlich → Lösung: ehrlich oder aufrichtig
+  - Nr. 38: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - feige - unehrlich - ehrlich - aufrichtig → Lösung: ehrlich oder aufrichtig
+  - Nr. 39: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - unehrlich - gleichgültig - mutig → Lösung: mutig
+  - Nr. 40: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - aufrichtig - geizig - ehrlich - unehrlich → Lösung: ehrlich oder aufrichtig
+  - Nr. 41: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - unehrlich - ehrlich - feige - geizig → Lösung: ehrlich
+  - Nr. 42: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - ungeduldig - faul - geizig → Lösung: geduldig
+  - Nr. 43: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - ausdauernd - gleichgültig → Lösung: geduldig oder ausdauernd
+  - Nr. 44: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - unehrlich - gleichgültig - faul - mutig → Lösung: mutig
+  - Nr. 45: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - gleichgültig - tapfer - mutig - geizig → Lösung: mutig oder tapfer
+  - Nr. 46: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geizig - geduldig - ausdauernd - faul → Lösung: geduldig oder ausdauernd
+  - Nr. 47: Welches Wort passt zu Emil? Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat. - gleichgültig - geizig - aufrichtig - ehrlich → Lösung: ehrlich oder aufrichtig
+  - Nr. 48: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - mutig - unehrlich - gleichgültig → Lösung: mutig
+  - Nr. 49: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ausdauernd - ungeduldig - geduldig → Lösung: geduldig oder ausdauernd
+  - Nr. 50: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - geizig - faul - hilfsbereit - mitfühlend → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 51: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - mitfühlend - faul - hilfsbereit → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 52: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - geizig - tapfer - gleichgültig - mutig → Lösung: mutig oder tapfer
+  - Nr. 53: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - tapfer - unehrlich - gleichgültig → Lösung: mutig oder tapfer
+  - Nr. 54: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - faul - geizig - mutig - unehrlich → Lösung: mutig
+  - Nr. 55: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - faul - gleichgültig - ängstlich → Lösung: hilfsbereit
+  - Nr. 56: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - faul - geizig - ausdauernd - geduldig → Lösung: geduldig oder ausdauernd
+  - Nr. 57: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - mutig - gleichgültig - unehrlich - geizig → Lösung: mutig
+  - Nr. 58: Welches Wort passt zu Paula? Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern. - gleichgültig - geizig - mutig - tapfer → Lösung: mutig oder tapfer
+  - Nr. 59: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - mitfühlend - gleichgültig - ängstlich → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 60: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - ausdauernd - geizig - gleichgültig → Lösung: geduldig oder ausdauernd
+  - Nr. 61: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - faul - mitfühlend → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 62: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - geizig - faul - gleichgültig → Lösung: geduldig
+  - Nr. 63: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - ängstlich - gleichgültig - geizig → Lösung: hilfsbereit
+  - Nr. 64: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - gleichgültig - mitfühlend - ängstlich - hilfsbereit → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 65: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - geduldig - faul - gleichgültig - geizig → Lösung: geduldig
+  - Nr. 66: Welches Wort passt zu Paula? Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm. - hilfsbereit - geizig - faul - mitfühlend → Lösung: hilfsbereit oder mitfühlend
+  - Nr. 67: Welches Wort passt zu Emil? Emil baut sein Modell dreimal neu auf, bis alles passt. - gleichgültig - ungeduldig - geduldig - faul → Lösung: geduldig
 
 ### Aufgabe sahin-eigenschaften
 
@@ -208,8 +213,8 @@ Gefühle und Wünsche stehen oft zwischen den Zeilen. Markiere in „Am Fenster�
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?gefuehle-markieren=n&via=tutor#gefuehle-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere die Stelle, die zeigt, dass Tarek traurig ist. Draußen spielten die anderen Kinder Verstecken. Tarek stand am Fenster und drückte die Nase an die Scheibe. Sein Bein steckte noch im Gips. Er seufzte und ließ die Schultern hängen. „Nächste Woche bin ich wieder dabei“, sagte er leise. Dann hörte er es klingeln. Seine Freundin Ayse stand mit einem Kartenspiel vor der Tür. Tareks Augen leuchteten. → Lösung: - Z. 3: „Er seufzte und ließ die Schultern hängen.“
-  - Nr. 2: Markiere, was Tarek sich wünscht. Draußen spielten die anderen Kinder Verstecken. Tarek stand am Fenster und drückte die Nase an die Scheibe. Sein Bein steckte noch im Gips. Er seufzte und ließ die Schultern hängen. „Nächste Woche bin ich wieder dabei“, sagte er leise. Dann hörte er es klingeln. Seine Freundin Ayse stand mit einem Kartenspiel vor der Tür. Tareks Augen leuchteten. → Lösung: - Z. 3–4: „„Nächste Woche bin ich wieder dabei“,“
+  - Nr. 1: Markiere die Stelle, die zeigt, dass Tarek traurig ist. Draußen spielten die anderen Kinder Verstecken. Tarek stand am Fenster und schaute hinaus. Sein Bein steckte noch im Gips. Er seufzte und ließ die Schultern hängen. „Nächste Woche bin ich wieder dabei“, sagte er leise. Dann hörte er es klingeln. Seine Freundin Ayse stand mit einem Kartenspiel vor der Tür. Tareks Augen leuchteten. → Lösung: - Z. 4: „Er seufzte und ließ die Schultern hängen.“
+  - Nr. 2: Markiere, was Tarek sich wünscht. Draußen spielten die anderen Kinder Verstecken. Tarek stand am Fenster und schaute hinaus. Sein Bein steckte noch im Gips. Er seufzte und ließ die Schultern hängen. „Nächste Woche bin ich wieder dabei“, sagte er leise. Dann hörte er es klingeln. Seine Freundin Ayse stand mit einem Kartenspiel vor der Tür. Tareks Augen leuchteten. → Lösung: - Z. 5: „„Nächste Woche bin ich wieder dabei“,“
 
 ### Aufgabe wunsch-worte
 

@@ -47,8 +47,7 @@ Ein kurzes Buch Kapitel für Kapitel lesen, Fragen beantworten und die Treppe ba
 
 Ich kann ein Buch Kapitel für Kapitel lesen und das Wichtige festhalten.
 
-**Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln. Bevor du liest: Was könnte in einer Dose unter einem
-Baum liegen?
+**Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln.
 
 - Aufgabe `vermutung` (unten)
 
@@ -61,7 +60,7 @@ habe ich? Du kannst beim Lesen Stellen markieren.
 
 ### Lesen
 
-Interaktiv: Nela wohnte in einem großen Haus mit einem kleinen Hof. In der Mitte stand ein alter Apfelbaum, und unter dem Baum durfte niemand graben. Das sagte jedenfalls Herr Brandt aus dem Erdgeschoss. An einem Samstag im Herbst suchte Nela dort ihre Murmel. Sie schob die Blätter weg und stieß mit den Fingern auf etwas Hartes. Es war eine blaue Dose aus Blech. Darin lagen ein kleiner Schlüssel, eine Tüte mit Samen und ein Zettel. Auf dem Zettel stand: „Für später. H.“
+Interaktiv: Die zehnjährige Nela wohnte in einem großen Haus mit einem kleinen Hof. In der Mitte stand ein alter Apfelbaum, und unter dem Baum durfte niemand graben. Das sagte jedenfalls Herr Brandt aus dem Erdgeschoss. An einem Samstag im Herbst suchte Nela in ihrer gelben Jacke dort ihre Murmel. Sie schob die Blätter weg und stieß mit den Fingern auf etwas Hartes. Es war eine blaue Dose aus Blech. Darin lagen ein kleiner Schlüssel, eine Tüte mit Samen und ein Zettel. Auf dem Zettel stand: „Für später. H.“
 
 - Aufgabe `frage-1` (unten)
 

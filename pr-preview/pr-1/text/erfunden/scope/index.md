@@ -1,7 +1,7 @@
 # Erfunden oder wirklich?
 
-Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt eine erfundene Welt, auch
-wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
+Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt, was eine Figur erlebt, und ist oft
+erfunden, auch wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
 
 ## Gehört nicht dazu
 

@@ -87,7 +87,7 @@ Lege die Kapitel 4 bis 6 auf die Treppe und markiere den Höhepunkt.
 - Aufgabe: Warum fällt es Nela schwer, die Dose zurückzubringen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie mag den Schlüssel so gern. – Davon steht nichts da. Lies Kapitel 2 noch einmal.
+  - ✗ Sie mag den Schlüssel so gern. – Davon steht nichts da. Schau im Übungsbuch in Kapitel 2 nach.
   - ✗ Sie weiß nicht, wo Herr Brandt wohnt. – Er wohnt im Erdgeschoss, das weiß sie.
   - ✓ Sie hat die Dose ohne Erlaubnis genommen, und Herr Brandt gilt als unfreundlich. – Beides macht den Gang zu ihm schwer.
 - Lösung: Sie hat die Dose ohne Erlaubnis genommen, und Herr Brandt gilt als unfreundlich.

@@ -43,7 +43,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kannst du das schon? Ich kann nach dem Lesen die wichtigsten Aussagen eines Textes in eigenen Worten wiedergeben.
 
-Für ein Lesetagebuch schreibst du in eigenen Worten auf, was passiert ist. Du schreibst nicht ab und lässt
+Ein Lesetagebuch ist ein Heft, in dem du beim Lesen eines Buches Notizen machst. Dafür schreibst du in eigenen Worten auf, was passiert ist. Du schreibst nicht ab und lässt
 Nebensächliches weg.
 
 Kurztest: „Nela suchte am Samstag unter dem alten Apfelbaum ihre Murmel und fand dabei eine blaue Dose.“ Welcher Satz gibt das Wichtigste in eigenen Worten wieder?

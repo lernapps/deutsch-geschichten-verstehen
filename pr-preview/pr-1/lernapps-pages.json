@@ -25,15 +25,15 @@
       ]
     },
     {
-      "path": "handlung/ort-zeit-figuren/",
-      "title": "Ort, Zeit und Figuren",
+      "path": "handlung/treppe/",
+      "title": "Die Handlungstreppe",
       "competencies": [
         "handlung-erschliessen"
       ]
     },
     {
-      "path": "handlung/treppe/",
-      "title": "Die Handlungstreppe",
+      "path": "handlung/ort-zeit-figuren/",
+      "title": "Ort, Zeit und Figuren",
       "competencies": [
         "handlung-erschliessen"
       ]

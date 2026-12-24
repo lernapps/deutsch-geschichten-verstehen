@@ -90,7 +90,7 @@ Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
 
 - Aufgabe: Jedem Eintrag fehlt vor allem eines. Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen.“ – eigene Worte; „Nela findet die Dose und versteckt sie. Ich finde das falsch.“ – die Angabe der Stelle; „Kapitel 6: Die drei pflanzen die Samen.“ – ein eigener Gedanke; „Kapitel 2: Ich finde Ilyas klug.“ – was passiert
+- Lösung: „Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ – eigene Worte; „Nela findet die Dose und versteckt sie. Ich finde das falsch.“ – die Angabe der Stelle; „Kapitel 6: Die drei pflanzen die Samen.“ – ein eigener Gedanke; „Kapitel 2: Ich finde Ilyas klug.“ – was passiert
 - Erklärung: Prüfe jeden Eintrag mit den vier Fragen: Ereignis, eigene Worte, eigener Gedanke, Stelle.
 - Link: [../?via=tutor#was-fehlt](../?via=tutor#was-fehlt)
 
@@ -101,9 +101,10 @@ Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Steht drin, was passiert? – Die drei pflanzen die Samen.
   - ✓ Ist ein eigener Gedanke dabei? – „Ich freue mich …“ ist ein eigener Gedanke.
+  - ✓ Sind es eigene Worte? – Kein Satz ist aus dem Buch abgeschrieben.
   - ✗ Ist eine Lieblingsstelle wörtlich abgeschrieben? – Es steht kein Zitat mit Anführungszeichen da.
   - ✓ Ist die Stelle angegeben? – „Kapitel 6“.
-- Lösung: Steht drin, was passiert?; Ist ein eigener Gedanke dabei?; Ist die Stelle angegeben?
+- Lösung: Steht drin, was passiert?; Ist ein eigener Gedanke dabei?; Sind es eigene Worte?; Ist die Stelle angegeben?
 - Erklärung: Dieser Eintrag erfüllt die wichtigen Punkte.
 - Link: [../?via=tutor#guter-eintrag](../?via=tutor#guter-eintrag)
 

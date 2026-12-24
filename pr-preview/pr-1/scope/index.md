@@ -6,8 +6,8 @@ Erzählende Texte verstehen, Gedicht und Theaterstück erkennen, Handlung und Fi
 
 ### Erfunden oder wirklich?
 
-Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt eine erfundene Welt, auch
-wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
+Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt, was eine Figur erlebt, und ist oft
+erfunden, auch wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
 
 ### Was will der Text?
 
@@ -23,17 +23,17 @@ oft, aber nicht immer mit Reim. Theaterstücke (Dramatik) bestehen aus Figurenre
 
 ## Die Handlung
 
-### Ort, Zeit und Figuren
-
-Zur Handlung gehören Ort, Zeit und Figuren. Sie stehen oft nicht wörtlich da und werden aus Hinweisen erschlossen. Die
-Hauptfigur erlebt das Wichtige; um sie dreht sich die Geschichte. Nebenfiguren sind daneben.
-
 ### Die Handlungstreppe
 
 Die Handlung einer Erzählung wird als Treppe aus Schritten dargestellt: unten Ort, Zeit und Figuren, darüber die
 Handlungsschritte in der Reihenfolge, in der sie geschehen (nicht unbedingt in der Reihenfolge des Erzählens). Jeder
 Schritt hängt mit den anderen zusammen. Der Höhepunkt ist der Schritt mit der größten Spannung: Noch ist offen, wie es
 ausgeht. Danach löst sich die Spannung auf. Er ist nicht automatisch der letzte Schritt.
+
+### Ort, Zeit und Figuren
+
+Zur Handlung gehören Ort, Zeit und Figuren. Sie stehen oft nicht wörtlich da und werden aus Hinweisen erschlossen. Die
+Hauptfigur erlebt das Wichtige; um sie dreht sich die Geschichte. Nebenfiguren sind daneben.
 
 ## Figuren
 
