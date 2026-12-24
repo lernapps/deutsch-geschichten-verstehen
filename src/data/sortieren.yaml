@@ -156,9 +156,9 @@
     - {
         id: z5,
         fach: erzaehl,
-        text: "Jule zählte ihr Geld noch einmal. Es reichte nicht für zwei Brötchen.",
+        text: "Jule zählte ihr Geld noch einmal. „Bitte, bitte, lass es reichen“, dachte sie.",
         hinweis: "Gibt es Jule wirklich, oder nur in diesem Text?",
-        grenzfall: "Nichts daran ist unmöglich. Aber Jule gibt es nur in dieser Geschichte.",
+        grenzfall: "Nichts daran ist unmöglich. Aber hier erfährst du, was Jule denkt, und Jule gibt es nur in dieser Geschichte.",
       }
     - {
         id: s5,

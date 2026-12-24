@@ -15,13 +15,13 @@ blocks:
 
           **Das geliehene Buch**
 
-          Jonas hatte Aylins Buch geliehen. Beim Lesen lief ihm Saft über die Seiten. Er legte das Buch in den Ranzen,
+          Jonas hatte sich Aylins Buch ausgeliehen. Beim Lesen lief ihm Saft über die Seiten. Er legte das Buch in den Ranzen,
           ohne etwas zu sagen. Am nächsten Tag fragte Aylin danach. Jonas sagte: „Ich habe es noch nicht fertig.“
       - type: single-choice
         id: welche-stelle
         text: Ein Kind sagt „Ich finde Jonas’ Verhalten falsch.“ Welche Stelle stützt dieses Urteil am besten?
         options:
-          - text: Jonas hatte Aylins Buch geliehen.
+          - text: Jonas hatte sich Aylins Buch ausgeliehen.
             correct: false
             info: Leihen ist nichts Falsches.
           - text: "Jonas sagte: „Ich habe es noch nicht fertig.“"

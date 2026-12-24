@@ -124,17 +124,22 @@
   stellen:
     - {
         id: a,
-        text: "Paula stellt den Wecker eine Stunde früher, um vor der Schule zu schwimmen.",
+        text: "Paula träumt davon, beim Schwimmfest als Erste anzukommen.",
         feld: wuensche,
-        grund: "Sie nimmt etwas auf sich, weil ihr das Schwimmfest wichtig ist.",
+        grund: "„träumt davon“ zeigt, was sie sich wünscht.",
       }
     - {
         id: b,
-        text: "Als Emil sein Geld vergisst, bezahlt sie sein Eis mit.",
+        text: "In der Pause sitzt sie am liebsten neben Emil.",
         feld: beziehungen,
         grund: "Es zeigt, wie sie zu Emil steht.",
       }
-    - { id: c, text: "Ihre Haare sind vom Chlor noch feucht.", feld: aussehen, grund: "Feuchte Haare kann man sehen." }
+    - {
+        id: c,
+        text: "Ihre Haare sind vom Schwimmen noch feucht.",
+        feld: aussehen,
+        grund: "Feuchte Haare kann man sehen.",
+      }
     - {
         id: d,
         text: "Sie zählt ihre Bahnen, auch wenn keiner zuschaut.",
@@ -154,13 +159,13 @@
   stellen:
     - {
         id: a,
-        text: "Vor dem Schlafen zeichnet er Räder und Federn für eine Maschine.",
+        text: "Vor dem Einschlafen träumt er von einer Maschine, die er selbst erfindet.",
         feld: wuensche,
-        grund: "Er arbeitet an seinem Traum, etwas zu erfinden.",
+        grund: "Er malt sich aus, was er einmal tun möchte.",
       }
     - {
         id: b,
-        text: "Er trägt Leas Ranzen, wenn er ihr zu schwer ist.",
+        text: "Nach der Schule geht Emil immer mit Lea nach Hause.",
         feld: beziehungen,
         grund: "Es zeigt, wie er zu Lea steht.",
       }
@@ -168,7 +173,7 @@
     - { id: d, text: "Er prüft jede Schraube zweimal.", feld: eigenschaften, grund: "So ist er: gründlich." }
     - {
         id: e,
-        text: "Er erklärt Paula geduldig, wie ein Flaschenzug geht.",
+        text: "Er wartet jeden Morgen an der Ecke auf Paula.",
         feld: beziehungen,
         grund: "Es zeigt, wie er zu Paula steht.",
       }
@@ -191,9 +196,9 @@
       }
     - {
         id: c,
-        text: "kann vor lauter Nachdenken nicht einschlafen",
+        text: "bleibt bei ihrem Plan, obwohl Ilyas ihr etwas anderes rät",
         feld: eigenschaften,
-        grund: "Das zeigt: Die Sache lässt sie nicht los.",
+        grund: "So verhält sie sich: eigensinnig.",
       }
     - { id: d, text: "läuft mit ihrem Fund zuerst zu Ilyas", feld: beziehungen, grund: "Sie vertraut ihm." }
 - id: brandt-k4
@@ -208,12 +213,17 @@
       }
     - {
         id: b,
-        text: "steht nachts allein am Apfelbaum",
+        text: "hat vor vielen Jahren mit Hanna den Apfelbaum gepflanzt",
         feld: beziehungen,
-        grund: "Der Baum verbindet ihn mit jemandem, den er vermisst.",
+        grund: "Es geht darum, was ihn mit Hanna verbindet.",
       }
     - { id: c, text: "ist auf dem Foto viel jünger", feld: aussehen, grund: "Das Alter kann man sehen." }
-    - { id: d, text: "lebt allein im Erdgeschoss", feld: beziehungen, grund: "Es geht darum, wer bei ihm ist." }
+    - {
+        id: d,
+        text: "ist Nelas Nachbar aus dem Erdgeschoss",
+        feld: beziehungen,
+        grund: "Es geht darum, wie er zu Nela steht.",
+      }
 - id: nela
   name: Nela
   rolle: haupt

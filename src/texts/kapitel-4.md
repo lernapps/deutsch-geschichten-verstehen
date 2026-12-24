@@ -14,6 +14,6 @@ Nela wollte schon weglaufen.
 Dann sagte sie: „Ich habe unter Ihrem Baum gegraben.
 Es tut mir leid.“
 Sie hielt ihm die Dose hin.
-Herr Brandt sah lange darauf, und die Tür blieb halb offen.
+Herr Brandt sah lange darauf, und die Tür blieb nur einen Spalt offen.
 Dann machte er sie ganz auf.
 Er nahm den Schlüssel, und seine Hand zitterte.

@@ -58,7 +58,7 @@ blocks:
         nojs: { file: kapitel-4 }
       - type: single-choice
         id: frage-4
-        text: "Warum bleibt die Tür zuerst halb offen?"
+        text: "Warum öffnet Herr Brandt die Tür zuerst nicht ganz?"
         options:
           - text: "Herr Brandt weiß noch nicht, ob er Nela hereinlassen will."
             correct: true
@@ -136,7 +136,7 @@ blocks:
             info: "Die beiden haben ihn zusammen gepflanzt."
           - text: "Er kann wegen des Lärms nicht schlafen."
             correct: false
-            info: "Die Nacht war still, davon steht nichts da."
+            info: "Von Lärm steht im Text nichts."
         explanation: "Du verbindest, was in Kapitel 3 und 5 steht."
       - type: vue-component
         id: lesen-kapitel-6
@@ -244,7 +244,7 @@ blocks:
         id: aufloesung
         text: Was ist nach dem Höhepunkt geklärt?
         options:
-          - text: Wer Hanna war und was in der Kiste liegt.
+          - text: Wie Herr Brandt wirklich ist und wozu der Schlüssel gehört.
             correct: true
             info: Kapitel 5 beantwortet die offenen Fragen.
           - text: Warum Nela gern gräbt.

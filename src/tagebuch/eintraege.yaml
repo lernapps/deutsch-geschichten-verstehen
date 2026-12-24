@@ -66,7 +66,7 @@ blocks:
         explanation: "Prüfe jeden Eintrag mit den vier Fragen: Ereignis, eigene Worte, eigener Gedanke, Stelle."
       - type: multiple-choice
         id: guter-eintrag
-        text: "„Die drei pflanzen die Samen. Das war eine schöne Sache.“ Welche Prüffragen beantwortet dieser Eintrag mit Nein? Wähle alle."
+        text: "„Die drei pflanzen die Samen.“ Welche Prüffragen beantwortet dieser Eintrag mit Nein? Wähle alle."
         options:
           - text: Steht drin, was passiert?
             correct: false
@@ -74,9 +74,9 @@ blocks:
           - text: Ist die Stelle angegeben?
             correct: true
             info: Weder Kapitel noch Seite stehen da.
-          - text: Steht ein eigener Gedanke mit „Ich“ dabei?
+          - text: Steht ein eigener Gedanke dabei?
             correct: true
-            info: "„Das war eine schöne Sache“ sagt nicht, was du selbst denkst oder fühlst."
+            info: Der Eintrag sagt nicht, was du denkst oder fühlst.
           - text: Sind es eigene Worte?
             correct: false
             info: Kein Satz ist aus dem Buch abgeschrieben.

@@ -48,7 +48,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Beschreiben meint ein bestimmtes Ding („Unser Hund Balu hat ein braunes Fell.“), informieren etwas Allgemeines („Hunde haben vier Beine.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
+              Beschreiben malt aus, wie etwas aussieht („Unser Hund Balu hat ein braunes Fell.“). Informieren teilt mit, was man wissen soll („Die Turnhalle ist ab Montag geschlossen.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
               etwas?“
   - type: section
     id: uebung
@@ -111,7 +111,7 @@ blocks:
           - text: Er will, dass du etwas weißt.
             correct: false
             info: Du erfährst zwar, was es dort gibt. Aber dafür bräuchte der Satz nicht „Komm mit!“.
-          - text: Er will, dass du mitkommst, weil du es spannend findest.
+          - text: Er will dich dazu bringen mitzukommen.
             correct: true
             info: "„Komm mit!“ und „wirklich spannend“ sollen dich überzeugen."
         explanation: Ein Text kann Nebenabsichten haben. Gefragt ist, was er vor allem erreichen will.

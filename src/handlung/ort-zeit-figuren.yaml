@@ -123,12 +123,12 @@ blocks:
               schritte:
                 - {
                     id: s1,
-                    text: "Berta steht in der Schlange, es riecht nach Chlor, und die Bademeisterin pfeift.",
+                    text: "Berta steht barfuß auf der Wiese in der Schlange, es riecht nach Chlor, und die Bademeisterin pfeift.",
                     grund: "Erst muss Berta anstehen, bevor sie klettern kann.",
                   }
                 - {
                     id: s2,
-                    text: "Die Turmuhr schlägt zum Feierabend, gleich wird geschlossen, und Berta steigt hastig die Leiter hinauf.",
+                    text: "Die Turmuhr schlägt sechs, gleich wird geschlossen, und Berta steigt hastig die Leiter hinauf.",
                     grund: "Hinauf geht es erst, wenn sie an der Reihe ist.",
                   }
                 - {
@@ -146,12 +146,9 @@ blocks:
                     text: "Prustend taucht sie auf und grinst.",
                     grund: "Auftauchen kann sie erst nach dem Sprung.",
                   }
-              ort: { richtig: "im Freibad", falsch: ["im Schwimmbad am Schuldach", "am Meer", "in der Turnhalle"] }
+              ort: { richtig: "im Freibad", falsch: ["im Hallenbad", "am Meer", "in der Turnhalle"] }
               zeit:
-                {
-                  richtig: "am späten Nachmittag",
-                  falsch: ["am frühen Morgen", "mitten in der Nacht", "zur Mittagszeit"],
-                }
+                { richtig: "am frühen Abend", falsch: ["am frühen Morgen", "mitten in der Nacht", "zur Mittagszeit"] }
               figuren:
                 - { name: "Berta", rolle: haupt }
                 - { name: "Ali", rolle: neben }
@@ -212,7 +209,7 @@ blocks:
                   }
                 - {
                     id: s4,
-                    text: "Mit klopfendem Herzen zieht sie den Reißverschluss auf.",
+                    text: "Mit klopfendem Herzen knipst sie die Lampe wieder an und zieht den Reißverschluss auf.",
                     grund: "Nachsehen will sie wegen des Geräuschs.",
                   }
                 - {
