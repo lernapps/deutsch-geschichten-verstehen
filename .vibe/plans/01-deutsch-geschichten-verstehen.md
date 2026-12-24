@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -135,8 +135,9 @@ Lernlandkarte Deutsch (lernapps.net/apps/map/deutsch.json, gelesen: iCan, requir
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator (an Stelle des Creators): Ja zum Plan mit (a) bis (d). Prüf Erzaehlbaukasten.ts als Basis; Übungsbuch: eigene kurze Geschichte in sechs Kapiteln empfohlen; Buchblatt speichert nichts, auch nicht im Browser; kein Namensfeld. Weiter mit der Musterseite Die Handlungstreppe.
 
 ### Content method
 
