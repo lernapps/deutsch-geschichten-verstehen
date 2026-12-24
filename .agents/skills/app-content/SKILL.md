@@ -5,59 +5,80 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch, Richtstufe 5–6 (intern; nie in Titel, Text, Repo oder README). Orientation: lernapps.net Lernlandkarte
+Deutsch (https://lernapps.net/apps/map/deutsch.json: iCan, requires, Stufe) and issue lernapps/apps#1489, epic
+lernapps/apps#488. Chapters 1–5: strand „Sich mit Texten und anderen Medien auseinandersetzen“; chapter 6: „Lesen“.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Ids are bare in page front matter (`deutsch` unit app).
+
+- Text (`src/text/`): „Ich kann erfundene und wirkliche Geschichten unterscheiden.“ `fiktion-und-wirklichkeit`;
+  „Ich kann erkennen, was ein Text will.“ `textfunktionen`.
+- Formen (`src/formen/`): „Ich kann Erzählung, Gedicht und Theaterstück unterscheiden.“ `epik-lyrik-dramatik`.
+- Handlung (`src/handlung/`): „Ich kann die Handlung einer Geschichte erschließen.“ `handlung-erschliessen`.
+- Figuren (`src/figuren/`): „Ich kann Figuren untersuchen.“ `figuren-untersuchen`; „Ich kann das Verhalten von
+  Figuren bewerten.“ `figurenverhalten-bewerten`.
+- Buch (`src/buch/`): „Ich kann ein ganzes Buch lesen und verstehen.“ `jugendbuch-lesen`.
+- Tagebuch (`src/tagebuch/`): recap `deutsch/kernaussagen-wiedergeben`; „Ich kann ein Lesetagebuch führen.“
+  `lesetagebuch`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Chapter order in `src/app.yaml`: text, formen, handlung, figuren, buch, tagebuch. A page: front matter
+(competencies, `scope`), then sections `einstieg` (try first, then feedback), `erklaerung` (example, counterexample,
+typical mistake, note „Merke“), `uebung` (easy to hard). At least one question or generated block per page, and every
+chapter ends with an `open-task` with checklist and model answer. Model page: `src/handlung/treppe.yaml`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Address „du“, plain German (ISO 24495). Used: Handlung, Handlungstreppe, Höhepunkt (höchste Spannung), Fuß (Ort,
+Zeit, Figuren), Hauptfigur, Nebenfigur, Figurenkarte, Sachtext, erzählender Text, Epik, Lyrik, Dramatik, Vers,
+Strophe, Regieanweisung, Lesetagebuch. Avoided: Protagonist, Plot, Spannungsbogen (Erzählkurve is another app);
+Märchen/Fabel/Sage, Reim und Metrum, Charakterisierung, Figurenkonstellation, Erzähler als Perspektive. A term is
+explained before it is used. Feedback never states the solution; it asks the question that leads to it.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Data lives in `src/data/*.yaml`; child-facing texts are props. Components only import vue, the runtime and their own
+folder.
+
+- Sortieren (`Sortieren`, data `src/data/sortieren.yaml`, extra cards built by `Textbaukasten.ts` from
+  `src/data/textbausteine.yaml`): `runde` + `anzahl`; feedback is the card's `hinweis`, a question.
+- Handlungstreppe (`Handlungstreppe`, stories built by `Geschichtenbaukasten.ts` from `src/data/themen.yaml`):
+  `auswahl`, `groesse` 3–8, `hoehepunktMarkieren`. Example: `treppe-acht` on `handlung/treppe`. The order must be
+  readable from signals in the step texts.
+- Figurenkarte (`Figurenkarte`, modes felder, eigenschaft, urteil): pools on the page or in `src/data/`.
+- Markierübung (`MarkingExercise` over `AnnotatedTextExercise`): texts in `src/texts/`.
+- single-choice / multiple-choice: distractors from the same text, equal number of options, correct option not
+  always in the same position (the runtime shuffles deterministically).
+- open-task: checklist plus model answer; nothing is sent.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+No images. `HandlungstreppeAnzeige` shows a finished staircase with the peak marked by a label and a frame (never
+colour alone). Cards and staircases work by buttons, not dragging only.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Own texts (CC BY 4.0) or public-domain texts with source named under the text; old spelling updated gently, no words
+or sentences changed. „informiert“ cards use curated facts only. Spannung is linked to the German Wikipedia article
+„Spannungskurve“. Technical terms are unchecked at a primary source.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Add `src/<chapter>/chapter.yaml` and its entry in `src/app.yaml`.
+2. Add pages with competencies and `scope`.
+3. Put data in `src/data/`, texts in `src/texts/`; reuse the patterns above.
+4. End the chapter with an `open-task`; keep nothing stored and ask for no names.
+5. `npx vp check --fix`, tests, `npx --no -- lernapps check`, commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Vary the peak's position in generated staircases (it was always step 6).
+- A feedback question must not name the peak step (it did).
+- The order of steps must follow from a text signal; say the signal in the feedback („war losgelaufen“).
+- Never write text that promises a button the component does not show.
+- Check external links (one was 404).

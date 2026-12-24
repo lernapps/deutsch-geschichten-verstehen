@@ -1,4 +1,2 @@
-# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Handlung
-summary: Ort, Zeit, Figuren und die Schritte bis zum Höhepunkt bestimmen.
-pages: [treppe]
+pages: [ort-zeit-figuren, treppe]

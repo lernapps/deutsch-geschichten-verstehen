@@ -1,0 +1,94 @@
+title: Einträge prüfen und schreiben
+description: Einen schwachen Eintrag prüfen und selbst einen guten schreiben.
+competencies: [lesetagebuch]
+scope: |
+  Ein guter Eintrag sagt in eigenen Worten, was passiert, enthält einen eigenen Gedanken und gibt an, wo die Stelle steht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was fehlt?
+    blocks:
+      - type: text
+        text: |
+          Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
+
+          **Eintrag:** „Kapitel 4. Das war voll cool.“
+      - type: single-choice
+        id: fehlt-was
+        text: Was fehlt diesem Eintrag vor allem?
+        options:
+          - text: was in Kapitel 4 passiert
+            correct: true
+            info: Man erfährt nicht, was geschah oder warum es cool war.
+          - text: das Kapitel
+            correct: false
+            info: Das Kapitel ist angegeben.
+          - text: ein Satzzeichen am Ende
+            correct: false
+            info: Am Ende steht ein Punkt.
+        explanation: Ein Eintrag soll auch Wochen später noch verständlich sein.
+  - type: section
+    id: erklaerung
+    title: Vier Prüffragen
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              1. Steht drin, **was passiert**?
+              2. Sind es **eigene Worte**?
+              3. Steht ein **eigener Gedanke** dabei?
+              4. Ist die **Stelle** angegeben (Kapitel oder Seite)?
+      - type: example
+        title: Schwach und besser
+        blocks:
+          - type: text
+            text: |
+              **Schwach:** „Kapitel 4. Das war voll cool.“
+
+              **Besser:** „Kapitel 4: Nela bringt im Gewitter die Dose zurück. Ich finde das mutig, weil sie Angst hatte.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: was-fehlt
+        text: Jedem Eintrag fehlt vor allem eines. Ordne zu.
+        pairs:
+          - {
+              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen.“",
+              right: eigene Worte,
+            }
+          - { left: "„Nela findet die Dose und versteckt sie. Ich finde das falsch.“", right: die Angabe der Stelle }
+          - { left: "„Kapitel 6: Die drei pflanzen die Samen.“", right: ein eigener Gedanke }
+          - { left: "„Kapitel 2: Ich finde Ilyas klug.“", right: was passiert }
+        explanation: "Prüfe jeden Eintrag mit den vier Fragen: Ereignis, eigene Worte, eigener Gedanke, Stelle."
+      - type: multiple-choice
+        id: guter-eintrag
+        text: "„Kapitel 6: Die drei pflanzen die Samen. Ich freue mich, dass Herr Brandt nicht mehr allein ist.“ Welche Fragen beantwortet dieser Eintrag mit Ja? Wähle alle."
+        options:
+          - text: Steht drin, was passiert?
+            correct: true
+            info: Die drei pflanzen die Samen.
+          - text: Ist ein eigener Gedanke dabei?
+            correct: true
+            info: "„Ich freue mich …“ ist ein eigener Gedanke."
+          - text: Ist eine Lieblingsstelle wörtlich abgeschrieben?
+            correct: false
+            info: Es steht kein Zitat mit Anführungszeichen da.
+          - text: Ist die Stelle angegeben?
+            correct: true
+            info: "„Kapitel 6“."
+        explanation: Dieser Eintrag erfüllt die wichtigen Punkte.
+      - type: open-task
+        id: eigener-eintrag
+        task: Schreibe einen Eintrag zu einem Kapitel aus „Die blaue Dose“. Prüfe ihn selbst mit den vier Fragen.
+        points:
+          - { text: "Es steht drin, was passiert, in eigenen Worten.", source: /tagebuch/eintraege/#erklaerung }
+          - { text: "Ein eigener Gedanke steht dabei.", source: /tagebuch/eintraege/#erklaerung }
+          - { text: "Das Kapitel ist angegeben.", source: /tagebuch/eintraege/#erklaerung }
+          - { text: "Ganze Sätze mit Satzzeichen.", kind: form }
+        solution: |
+          Zum Beispiel: Kapitel 3: Nela sieht auf einem Foto, dass die Dose Herrn Brandt gehört. Ich glaube, sie schämt sich,
+          weil sie sie versteckt hat.

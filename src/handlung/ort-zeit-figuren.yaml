@@ -1,0 +1,165 @@
+title: Ort, Zeit und Figuren
+description: Wo und wann eine Geschichte spielt und wer Haupt- und wer Nebenfigur ist.
+competencies: [handlung-erschliessen]
+scope: |
+  Zur Handlung gehören Ort, Zeit und Figuren. Sie stehen oft nicht wörtlich da und werden aus Hinweisen erschlossen. Die
+  Hauptfigur erlebt das Wichtige; um sie dreht sich die Geschichte. Nebenfiguren sind daneben.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo und wann?
+    blocks:
+      - type: text
+        text: |
+          Ich kann erschließen, wo und wann eine Geschichte spielt und wer die Hauptfigur ist.
+
+          „Der letzte Bus war längst weg. Hinter dem Tresen wischte die Verkäuferin schon die Theke ab, und im Regal
+          standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
+      - type: single-choice
+        id: wo-ist-jule
+        text: Wo ist Jule?
+        options:
+          - text: In der Schule
+            correct: false
+            info: Eine Theke mit Brötchen und eine Verkäuferin gibt es dort kaum.
+          - text: In einer Bäckerei
+            correct: true
+            info: Theke, Verkäuferin und Brötchen im Regal zeigen den Ort, ohne ihn zu nennen.
+          - text: Im Bus
+            correct: false
+            info: Der Bus ist schon weg.
+        explanation: Den Ort erkennst du hier an Dingen, die darin stehen.
+  - type: section
+    id: erklaerung
+    title: Der Fuß der Treppe
+    blocks:
+      - type: text
+        text: |
+          Unten an der Handlungstreppe stehen drei Fragen: **Wo? Wann? Wer?**
+
+          Ort und Zeit stehen oft nicht direkt da. Du erschließt sie aus **Hinweisen**: Was sieht man? Was machen die
+          Leute? Welches Licht, welche Geräusche? „Die Laternen gingen an“ heißt zum Beispiel: Es wird dunkel, es ist Abend.
+
+          Die **Hauptfigur** ist die Figur, um die es vor allem geht. Sie will etwas, und die Geschichte folgt ihr.
+          **Nebenfiguren** kommen dazu, helfen oder stören.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Ort und Zeit: Suche den Hinweis, der es verrät.
+              - Hauptfigur: Frage „Um wen geht es vor allem?“, nicht „Wer redet zuerst?“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: hinweise-zeit
+        text: Welcher Hinweis verrät welche Zeit? Ordne zu.
+        pairs:
+          - { left: "Die Laternen gehen an, und im Haus wird Licht gemacht.", right: Abend }
+          - { left: "Der Hahn kräht, und die Zeitung liegt noch vor der Tür.", right: früher Morgen }
+          - { left: "Die Kinder packen auf dem Schulhof ihre Brote aus.", right: Pause am Vormittag }
+          - { left: "Überall liegt Schnee, und alle tragen Handschuhe.", right: Winter }
+        explanation: "Ort und Zeit stehen oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie."
+      - type: quote
+        text: |
+          „Warte doch!“, rief Ole. Seine große Schwester war schon drei Stände weiter. Überall roch es nach Äpfeln und
+          Zwiebeln, und eine Frau wog Kartoffeln ab. Ole hatte sich an einem Luftballon festgehalten, und nun war er
+          davongeflogen.
+        origin: { author: Für diese App geschrieben, work: Oles Ballon, year: 2026 }
+        source: Für diese App geschrieben
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: ort-ole
+        text: Wo spielt die Geschichte von Ole?
+        options:
+          - text: auf einem Jahrmarkt mit Karussells
+            correct: false
+            info: Von Karussells steht nichts da. Äpfel, Zwiebeln und Kartoffeln zum Wiegen passen besser anderswo.
+          - text: in einem Garten
+            correct: false
+            info: Im Garten gibt es keine Stände, und niemand wiegt Kartoffeln ab.
+          - text: auf einem Wochenmarkt
+            correct: true
+            info: Stände, Gerüche und das Abwiegen zeigen den Markt.
+        explanation: Mehrere Hinweise zusammen verraten den Ort.
+      - type: single-choice
+        id: hauptfigur-ole
+        text: Wer ist in diesem Anfang die Hauptfigur?
+        options:
+          - text: die Frau mit den Kartoffeln
+            correct: false
+            info: Sie kommt nur kurz vor und erlebt nichts.
+          - text: Ole
+            correct: true
+            info: Mit Ole geschieht etwas, und die Geschichte folgt ihm.
+          - text: die große Schwester
+            correct: false
+            info: Sie ist wichtig für Ole, aber erzählt wird, was Ole erlebt.
+        explanation: Die Hauptfigur ist die Figur, um die sich die Geschichte dreht.
+      - type: text
+        text: Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Ort und Zeit erschließt du aus den Schritten.
+      - type: vue-component
+        id: fuss-treppe
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: []
+          themen: { data: themen }
+          groesse: 5
+          fussZeigen: true
+          hoehepunktMarkieren: false
+          texte:
+            aufgabe: "Ordne die Geschichte „{titel}“ auf der Treppe."
+            stufe: "Stufe {n} von {von}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Fuß der Treppe
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: "Liegt jetzt auf {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Schritten: {karte}"
+            falschFolge: "Dieser Schritt steht noch nicht an der richtigen Stelle: {schritt} {grund}"
+            falschHoehepunkt: "Dieser Schritt ist nicht der Höhepunkt: {schritt} {grund}"
+            falschFuss: "Schau noch einmal nach: {was}"
+            falschLehre: "{lehre} {grund}"
+            unbeantwortet:
+              Leg jeden Schritt auf eine Stufe und markiere, wenn es einen Knopf dafür gibt, den Höhepunkt. Dann kannst
+              du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                folge:
+                  - s1
+                  - s2
+                  - s3
+                  - s6
+                  - s7
+                ort: im Garten
+                zeit: an einem warmen Juliabend
+                rollen:
+                  Nele: haupt
+                  Bruder Tom: neben
+          rejected:
+            - seed: 1
+              answer:
+                folge:
+                  - s2
+                  - s1
+                  - s3
+                  - s6
+                  - s7
+                ort: im Garten
+                zeit: an einem warmen Juliabend
+                rollen:
+                  Nele: haupt
+                  Bruder Tom: neben

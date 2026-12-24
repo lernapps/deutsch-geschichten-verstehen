@@ -4,7 +4,7 @@ subject: deutsch
 title: Geschichten verstehen
 intro: Du verstehst eine Geschichte, indem du ihre Handlung als Treppe aus Schritten legst und für jede Figur eine Karte anlegst. So lernst du, wie Geschichten gebaut sind.
 languages: [de]
-chapters: [handlung]
+chapters: [text, formen, handlung, figuren, buch, tagebuch]
 scope:
   text: Erzählende Texte verstehen, Gedicht und Theaterstück erkennen, Handlung und Figuren untersuchen, ein Buch lesen und ein Lesetagebuch führen.
   out:

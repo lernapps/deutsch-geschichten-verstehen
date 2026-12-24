@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-geschichten-verstehen, first version
@@ -29,6 +29,8 @@ Kinder verstehen eine Geschichte, indem sie ihre Handlung als Treppe aus Schritt
 - Die Handlungstreppe bleibt chronologisch (K-05); der Höhepunkt trägt Marke und Rahmen, die Seite sagt „höchste Spannung“.
 - `Sortieren` wird von E10 kopiert statt eines eigenen `Zuordnen`.
 - Der Modus `urteil` der Figurenkarte wird hier zuerst gebaut.
+- `scope` in App und jeder Seite: nötig, weil die App offene Aufgaben (`open-task`) hat.
+- Figurenkarte braucht keine Erweiterung der Datenquelle: Figuren und Stellen stehen als Daten in `src/data/figuren.yaml` (Abweichung vom Plan (b)).
 
 ## Notes
 
@@ -188,16 +190,16 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite Kapitel 3 „Die Handlungstreppe“: Handlungstreppe samt Zufall von E15 kopieren, Geschichtenbaukasten als Datenquelle, Erklärung, Übungen leicht bis schwer.
+- [x] Musterseite Kapitel 3 „Die Handlungstreppe“: Handlungstreppe samt Zufall von E15 kopieren, Geschichtenbaukasten als Datenquelle, Erklärung, Übungen leicht bis schwer.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

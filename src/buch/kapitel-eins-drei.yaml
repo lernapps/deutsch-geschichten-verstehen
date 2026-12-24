@@ -1,0 +1,211 @@
+title: "Übungsbuch: Kapitel 1 bis 3"
+description: Ein kurzes Buch Kapitel für Kapitel lesen, Fragen beantworten und die Treppe bauen.
+competencies: [jugendbuch-lesen]
+scope: |
+  Ein ganzes Buch wird Kapitel für Kapitel gelesen. Nach jedem Kapitel hält man das wichtigste Ereignis fest und sammelt,
+  was man über die Figuren erfährt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die blaue Dose
+    blocks:
+      - type: text
+        text: |
+          Ich kann ein Buch Kapitel für Kapitel lesen und das Wichtige festhalten.
+
+          **Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln. Bevor du liest: Was könnte in einer Dose unter einem
+          Baum liegen?
+      - type: single-choice
+        id: vermutung
+        text: Was hilft dir beim Lesen eines langen Buches am meisten?
+        options:
+          - text: Nach jedem Kapitel kurz festhalten, was passiert ist.
+            correct: true
+            info: So verlierst du den Faden nicht und kannst später nachschlagen.
+          - text: Die Seiten so schnell wie möglich durchblättern.
+            correct: false
+            info: Beim Blättern verpasst du Ereignisse, die später wichtig werden.
+          - text: Erst am Ende überlegen, worum es ging.
+            correct: false
+            info: Am Ende hast du viele Einzelheiten vergessen.
+        explanation: Kapitel für Kapitel festhalten hilft bei jedem langen Buch.
+  - type: section
+    id: erklaerung
+    title: So liest du mit
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nach jedem Kapitel: **Was ist das wichtigste Ereignis?** Was erfahre ich Neues über eine Figur? Welche Frage
+              habe ich? Du kannst beim Lesen Stellen markieren.
+  - type: section
+    id: lesen
+    title: Lesen
+    blocks:
+      - type: vue-component
+        id: lesen-kapitel-1
+        component: TextReader
+        props:
+          id: kapitel-1
+          name: "Kapitel 1: Die blaue Dose"
+          categories:
+            - { id: figur, name: Figur }
+            - { id: ort, name: Ort }
+            - { id: zeit, name: Zeit }
+            - { id: gefuehl, name: Gefühl }
+          text: { file: kapitel-1 }
+          credit: { file: kapitel-1, as: credit }
+        nojs: { file: kapitel-1 }
+      - type: single-choice
+        id: frage-1
+        text: "Was findet Nela unter dem Apfelbaum?"
+        options:
+          - text: "einen Ball"
+            correct: false
+            info: "Über Bälle schimpft Herr Brandt, gefunden hat Nela etwas anderes. Lies Kapitel 1 noch einmal."
+          - text: "eine Dose aus Blech"
+            correct: true
+            info: "Darin liegen Schlüssel, Samen und ein Zettel."
+          - text: "ihre Murmel"
+            correct: false
+            info: "Die Murmel sucht sie, findet aber etwas anderes. Lies Kapitel 1 noch einmal."
+        explanation: "Mit dem Fund beginnt das Rätsel."
+      - type: vue-component
+        id: lesen-kapitel-2
+        component: TextReader
+        props:
+          id: kapitel-2
+          name: "Kapitel 2: Das Geheimnis"
+          categories:
+            - { id: figur, name: Figur }
+            - { id: ort, name: Ort }
+            - { id: zeit, name: Zeit }
+            - { id: gefuehl, name: Gefühl }
+          text: { file: kapitel-2 }
+          credit: { file: kapitel-2, as: credit }
+        nojs: { file: kapitel-2 }
+      - type: single-choice
+        id: frage-2
+        text: "Warum gibt Nela die Dose nicht gleich Herrn Brandt?"
+        options:
+          - text: "Sie hat den Weg zu seiner Wohnung vergessen."
+            correct: false
+            info: "Er wohnt im Erdgeschoss desselben Hauses. Lies Kapitel 2 noch einmal."
+          - text: "Ilyas rät ihr, sie zu behalten."
+            correct: false
+            info: "Ilyas rät das Gegenteil. Lies Kapitel 2 noch einmal."
+          - text: "Sie fürchtet, dass er sie wegwirft."
+            correct: true
+            info: "Alle halten ihn für unfreundlich, deshalb traut sie ihm nicht."
+        explanation: "Nela misstraut ihm, weil er als unfreundlich gilt."
+      - type: vue-component
+        id: lesen-kapitel-3
+        component: TextReader
+        props:
+          id: kapitel-3
+          name: "Kapitel 3: Das Foto"
+          categories:
+            - { id: figur, name: Figur }
+            - { id: ort, name: Ort }
+            - { id: zeit, name: Zeit }
+            - { id: gefuehl, name: Gefühl }
+          text: { file: kapitel-3 }
+          credit: { file: kapitel-3, as: credit }
+        nojs: { file: kapitel-3 }
+      - type: single-choice
+        id: frage-3
+        text: "Was zeigt das alte Foto?"
+        options:
+          - text: "Herrn Brandt und eine Frau beim Pflanzen eines jungen Baums"
+            correct: true
+            info: "Auf der Rückseite steht „unser Apfelbaum“."
+          - text: "Nela mit ihrer Murmel unter dem Baum"
+            correct: false
+            info: "Das Foto ist alt. Nela ist nicht darauf. Lies Kapitel 3 noch einmal."
+          - text: "das Haus, bevor der Hof gebaut wurde"
+            correct: false
+            info: "Vom Haus ist nicht die Rede. Lies Kapitel 3 noch einmal."
+        explanation: "Erst das Foto verrät Nela, wem die Dose gehört."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Lege die Kapitel 1 bis 3 auf die Treppe.
+      - type: vue-component
+        id: treppe-buch-1
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten:
+            - id: treppe-buch-1
+              titel: "Die blaue Dose, Kapitel 1 bis 3"
+              schritte:
+                - {
+                    id: s1,
+                    text: "Nela findet unter dem Apfelbaum eine blaue Dose.",
+                    grund: "Ohne den Fund passiert nichts weiter.",
+                  }
+                - {
+                    id: s2,
+                    text: "Nela versteckt die Dose, statt sie Herrn Brandt zu geben.",
+                    grund: "Verstecken kann man nur, was man schon gefunden hat.",
+                  }
+                - {
+                    id: s3,
+                    text: "Auf dem Foto erkennt Nela Herrn Brandt.",
+                    grund: "Das Foto liegt in der Dose, die sie versteckt hat. Erst am Morgen sieht sie es.",
+                  }
+          hoehepunktMarkieren: false
+          texte:
+            aufgabe: "Ordne die Geschichte „{titel}“ auf der Treppe."
+            stufe: "Stufe {n} von {von}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Fuß der Treppe
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: "Liegt jetzt auf {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Schritten: {karte}"
+            falschFolge: "Dieser Schritt steht noch nicht an der richtigen Stelle: {schritt} {grund}"
+            falschHoehepunkt: "Dieser Schritt ist nicht der Höhepunkt: {schritt} {grund}"
+            falschFuss: "Schau noch einmal nach: {was}"
+            falschLehre: "{lehre} {grund}"
+            unbeantwortet:
+              Leg jeden Schritt auf eine Stufe und markiere, wenn es einen Knopf dafür gibt, den Höhepunkt. Dann kannst
+              du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                folge:
+                  - s1
+                  - s2
+                  - s3
+          rejected:
+            - seed: 1
+              answer:
+                folge:
+                  - s2
+                  - s1
+                  - s3
+      - type: open-task
+        id: vermute-weiter
+        task:
+          Was wird Nela jetzt tun? Schreibe zwei bis drei Sätze und nenne eine Stelle aus Kapitel 3, die deine Vermutung
+          stützt.
+        points:
+          - { text: "Die Vermutung passt zu dem, was bisher geschah.", source: /buch/kapitel-eins-drei/#lesen }
+          - { text: "Eine Stelle aus Kapitel 3 wird genannt.", source: /buch/kapitel-eins-drei/#lesen }
+          - { text: "Die Sätze sind vollständig.", kind: form }
+        solution: |
+          Zum Beispiel: Ich glaube, Nela gibt die Dose zurück, denn im Text steht: „Die Dose gehörte nicht ihr.“

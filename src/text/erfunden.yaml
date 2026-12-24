@@ -1,0 +1,140 @@
+title: Erfunden oder wirklich?
+description: Sachtexte und erzählende Texte unterscheiden, mit Grenzfällen.
+competencies: [fiktion-und-wirklichkeit]
+scope: |
+  Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt eine erfundene Welt, auch
+  wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zweimal ein Igel
+    blocks:
+      - type: text
+        text: |
+          Ich kann sagen, ob ein Text von der wirklichen Welt berichtet oder eine erfundene Welt erzählt.
+
+          **Text A:** Igel halten von etwa November bis März Winterschlaf. Dabei sinkt ihre Körpertemperatur stark, und sie
+          leben von ihrem Fett.
+
+          **Text B:** Stups, der Igel, gähnte. „Weckt mich, wenn die Schneeglöckchen blühen“, sagte er und rollte sich
+          zusammen.
+      - type: single-choice
+        id: welcher-text
+        text: Welcher Text berichtet über die wirkliche Welt?
+        options:
+          - text: Text B, weil darin ein Igel spricht.
+            correct: false
+            info: Ein Igel kann in Wirklichkeit nicht sprechen. Daran merkst du, dass Text B erfunden ist.
+          - text: Text A, weil man alles darin nachprüfen kann.
+            correct: true
+            info: In einem Sachbuch oder bei einer Fachstelle kannst du jede Angabe nachprüfen.
+          - text: Beide, weil es Igel wirklich gibt.
+            correct: false
+            info: Dass es Igel gibt, macht noch nicht alles wahr, was ein Text über einen Igel sagt.
+        explanation: Text A ist ein Sachtext. Text B erzählt, was eine erfundene Figur sagt und tut.
+  - type: section
+    id: erklaerung
+    title: Sachtext und erzählender Text
+    blocks:
+      - type: text
+        text: |
+          Ein **Sachtext** berichtet über die wirkliche Welt. Du kannst seine Angaben nachprüfen.
+
+          Ein **erzählender Text** erzählt eine erfundene Welt. Darin erlebt eine Figur etwas. Dinge wie ein sprechender
+          Igel können darin geschehen.
+      - type: example
+        title: Achtung, Falle
+        blocks:
+          - type: text
+            text: |
+              „Am Hamburger Hafen fragte die Möwe Frieda den alten Kran, ob er sich nie langweile.“
+
+              Den Hamburger Hafen gibt es wirklich. Trotzdem ist der Text erfunden: Eine Möwe spricht nicht. **Ein echter
+              Ort macht eine Geschichte nicht wahr.**
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Frage: „Kann ich das nachprüfen?“ und „Gibt es diese Figur nur im Text?“
+              - Ein echter Ort, ein echter Name oder ein Brief machen einen Text noch nicht zu einem Sachtext.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: sortieren-fiktion
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: fiktion
+          anzahl: 6
+          texte: &sortieren
+            karte: Wohin gehört jede Karte?
+            falsch: "Diese Karte liegt nicht richtig: „{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Wähle zu jeder Karte ein Fach. Dann kannst du prüfen.
+            grenzfall: Schwierige Fälle
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                s2: sach
+                z1: erzaehl
+                s3: sach
+                z4: erzaehl
+                z3: erzaehl
+                z2: erzaehl
+          rejected:
+            - seed: 1
+              answer:
+                s2: erzaehl
+                z1: erzaehl
+                s3: sach
+                z4: erzaehl
+                z3: erzaehl
+                z2: erzaehl
+      - type: single-choice
+        id: brief
+        text: |
+          „Liebe Oma, heute hat ein Drache in unserem Garten geschnarcht. Deshalb haben wir nicht geschlafen.“
+          Was trifft zu?
+        options:
+          - text: Es ist ein Sachtext, denn es ist ein Brief.
+            correct: false
+            info: Die Briefform sagt nur, an wen der Text geht. Sie sagt nicht, ob etwas wahr ist.
+          - text: Es ist ein Sachtext, denn Gärten gibt es wirklich.
+            correct: false
+            info: Ein echter Ort macht den Text noch nicht wahr.
+          - text: Der Text erzählt etwas Erfundenes, denn Drachen gibt es nicht.
+            correct: true
+            info: Ein schnarchender Drache ist erfunden, auch in einem Brief an Oma.
+        explanation: Entscheidend ist, ob man das Berichtete nachprüfen kann, nicht die Form.
+      - type: multiple-choice
+        id: nachpruefen
+        text: Welche Sätze könntest du nachprüfen? Wähle alle.
+        options:
+          - text: Der Mond hat keine eigene Lichtquelle.
+            correct: true
+            info: Das kannst du in einem Sachbuch oder bei einer Sternwarte prüfen.
+          - text: Der Mond bat die Sterne, leiser zu funkeln.
+            correct: false
+            info: Sterne bitten niemanden. Das ist erzählt, nicht beobachtet.
+          - text: In Deutschland gibt es mehrere Zoos.
+            correct: true
+            info: Das kannst du auf einer Liste der Zoos nachsehen.
+          - text: Der Zoo schloss traurig seine Augen.
+            correct: false
+            info: Ein Zoo hat keine Augen. Das erzählt eine erfundene Welt.
+        explanation: Nachprüfbar ist, was man beobachten oder in einer verlässlichen Quelle nachsehen kann.
+      - type: open-task
+        id: eigene-saetze
+        task: Schreibe zu einem Tier deiner Wahl zwei Sätze. Der erste gehört in einen Sachtext, der zweite in eine Geschichte.
+        points:
+          - { text: "Der erste Satz lässt sich nachprüfen.", source: /text/erfunden/#erklaerung }
+          - { text: "Der zweite Satz erzählt etwas Erfundenes über das Tier.", source: /text/erfunden/#erklaerung }
+          - { text: "Beide Sätze haben Satzzeichen am Ende.", kind: form }
+        solution: |
+          Zum Beispiel:
+
+          1. Eine Schnecke trägt ein Haus aus Kalk auf dem Rücken.
+          2. Die Schnecke Berta zog an diesem Morgen lieber wieder ins Bett.

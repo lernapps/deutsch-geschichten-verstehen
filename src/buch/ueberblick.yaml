@@ -1,0 +1,230 @@
+title: Überblick und dein Buch
+description: Die ganze Handlung als Treppe, die Figuren als Karten und eine Vorlage für dein eigenes Buch.
+competencies: [jugendbuch-lesen]
+scope: |
+  Am Ende eines Buches gibt eine Treppe aus Kapiteln den Überblick, und Figurenkarten zeigen die Figuren und ihre
+  Beziehungen. Die Vorlage für das eigene Buch wird nicht gespeichert.
+blocks:
+  - type: section
+    id: einstieg
+    title: Alles auf einen Blick
+    blocks:
+      - type: text
+        text: |
+          Ich kann zu einem ganzen Buch einen Überblick über Handlung und Figuren geben.
+      - type: single-choice
+        id: ueberblick-was
+        text: Was gehört in einen Überblick über ein Buch?
+        options:
+          - text: Jeder Satz, der im Buch steht.
+            correct: false
+            info: Dann wäre der Überblick so lang wie das Buch.
+          - text: Die wichtigsten Ereignisse und die Figuren mit ihren Beziehungen.
+            correct: true
+            info: Das genügt, um die Geschichte zu verstehen.
+          - text: Nur das letzte Kapitel.
+            correct: false
+            info: Ohne den Anfang versteht man das Ende nicht.
+        explanation: Ein Überblick wählt das Wichtige aus.
+  - type: section
+    id: erklaerung
+    title: Treppe und Karten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Aus jedem Kapitel kommt **ein** Ereignis auf die Treppe. Zu jeder wichtigen Figur gehört eine Karte mit ihren
+              Beziehungen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: treppe-buch-ganz
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten:
+            - id: treppe-buch-ganz
+              titel: "Die blaue Dose"
+              schritte:
+                - {
+                    id: s1,
+                    text: "Nela findet unter dem Apfelbaum eine blaue Dose.",
+                    grund: "Ohne den Fund passiert nichts weiter.",
+                  }
+                - {
+                    id: s2,
+                    text: "Nela versteckt die Dose, statt sie Herrn Brandt zu geben.",
+                    grund: "Verstecken kann man nur, was man schon gefunden hat.",
+                  }
+                - {
+                    id: s3,
+                    text: "Auf dem Foto erkennt Nela Herrn Brandt.",
+                    grund: "Das Foto liegt in der Dose, die sie versteckt hat. Erst am Morgen sieht sie es.",
+                  }
+                - {
+                    id: s4,
+                    text: "Nela klingelt im Gewitter bei Herrn Brandt und gibt ihm die Dose.",
+                    grund: "Erst weil sie weiß, wem die Dose gehört, geht sie hin.",
+                  }
+                - {
+                    id: s5,
+                    text: "Herr Brandt erzählt von Hanna und öffnet mit dem Schlüssel die Holzkiste.",
+                    grund: "Den Schlüssel hat er erst, seit Nela ihm die Dose gebracht hat.",
+                  }
+                - {
+                    id: s6,
+                    text: "Im Frühling pflanzen die drei die Samen.",
+                    grund: "Der Wunsch dazu steht im Brief aus der Kiste.",
+                  }
+              hoehepunkt: s4
+              hoehepunktFrage: "Frage dich: Wo ist noch nicht klar, ob alles gut ausgeht?"
+          hoehepunktMarkieren: true
+          texte:
+            aufgabe: "Ordne die Geschichte „{titel}“ auf der Treppe."
+            stufe: "Stufe {n} von {von}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Fuß der Treppe
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: "Liegt jetzt auf {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Schritten: {karte}"
+            falschFolge: "Dieser Schritt steht noch nicht an der richtigen Stelle: {schritt} {grund}"
+            falschHoehepunkt: "Dieser Schritt ist nicht der Höhepunkt: {schritt} {grund}"
+            falschFuss: "Schau noch einmal nach: {was}"
+            falschLehre: "{lehre} {grund}"
+            unbeantwortet:
+              Leg jeden Schritt auf eine Stufe und markiere, wenn es einen Knopf dafür gibt, den Höhepunkt. Dann kannst
+              du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                folge:
+                  - s1
+                  - s2
+                  - s3
+                  - s4
+                  - s5
+                  - s6
+                hoehepunkt: s4
+          rejected:
+            - seed: 1
+              answer:
+                folge:
+                  - s2
+                  - s1
+                  - s3
+                  - s4
+                  - s5
+                  - s6
+                hoehepunkt: s4
+      - type: vue-component
+        id: karte-buch
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          auswahl: nela,brandt
+          anzahl: 6
+          texte:
+            aufgabe: "Die Figurenkarte: {name}"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt in {ziel}"
+            zurueck: "„{karte}“ liegt wieder oben"
+            falschFeld: "„{stelle}“ liegt noch nicht richtig. {grund}"
+            falschEigenschaft: "„{wort}“ passt nicht zu der Handlung. {grund}"
+            unbeantwortet: Lege jede Textstelle in ein Feld, oder wähle ein Wort. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                b4: beziehungen
+                b2: aussehen
+                b3: wuensche
+                b6: eigenschaften
+                b1: eigenschaften
+                b5: beziehungen
+          rejected:
+            - seed: 1
+              answer:
+                b4: aussehen
+                b2: aussehen
+                b3: wuensche
+                b6: eigenschaften
+                b1: eigenschaften
+                b5: beziehungen
+      - type: single-choice
+        id: beziehung-ende
+        text: Wie stehen Nela und Herr Brandt am Ende zueinander?
+        options:
+          - text: Sie sind zerstritten, weil Nela gegraben hat.
+            correct: false
+            info: Er verzeiht ihr und lädt sie zum Pflanzen ein.
+          - text: Sie kennen sich noch immer nicht.
+            correct: false
+            info: Er holt Nela im Frühling ab.
+          - text: Sie sind sich nahe gekommen und tun etwas gemeinsam.
+            correct: true
+            info: Das Pflanzen zu dritt zeigt das.
+        explanation: Die Beziehung hat sich im Lauf des Buches verändert.
+      - type: open-task
+        id: ueberblick-schreiben
+        task:
+          Gib in vier bis sechs Sätzen einen Überblick über „Die blaue Dose“. Nenne die Hauptfiguren und das Wichtigste, was
+          passiert.
+        points:
+          - {
+              text: "Die wichtigsten Ereignisse stehen in der richtigen Reihenfolge.",
+              source: /buch/ueberblick/#erklaerung,
+            }
+          - { text: "Nela und Herr Brandt werden genannt.", source: /figuren/karte/#erklaerung }
+          - { text: "Es sind eigene Sätze.", kind: form }
+        solution: |
+          Zum Beispiel: Nela findet unter dem Apfelbaum eine Dose und versteckt sie. Ein Foto zeigt ihr, dass sie Herrn
+          Brandt gehört. Im Gewitter bringt sie sie zurück. Herr Brandt erzählt von seiner Frau Hanna. Im Frühling pflanzen
+          Nela, Ilyas und er zusammen die Samen.
+  - type: section
+    id: dein-buch
+    title: Für dein eigenes Buch
+    blocks:
+      - type: text
+        text: Hier ist eine Vorlage für ein Buch, das du selbst liest. Fülle sie aus oder drucke sie leer aus.
+      - type: vue-component
+        id: blatt
+        component: Buchblatt
+        props:
+          drucken: Drucken
+          hinweis: "Nichts wird gespeichert und nichts gesendet. Wenn du die Seite neu lädst, ist alles leer."
+          felder:
+            - {
+                name: Titel und Autorin oder Autor,
+                hilfe: "Wie heißt das Buch, und wer hat es geschrieben?",
+                zeilen: 1,
+              }
+            - { name: Figuren, hilfe: "Wer sind die Hauptfiguren, und wie stehen sie zueinander?", zeilen: 3 }
+            - { name: Treppe, hilfe: "Je Kapitel ein Ereignis, mit der Kapitelnummer.", zeilen: 6 }
+            - { name: Frage, hilfe: "Was willst du noch wissen?", zeilen: 2 }
+        nojs: |
+          Vorlage zum Abschreiben: Titel und Autorin oder Autor; Figuren und wie sie zueinander stehen; je Kapitel ein
+          Ereignis; eine Frage, die du noch hast.

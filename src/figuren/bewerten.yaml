@@ -1,0 +1,221 @@
+title: Ein Verhalten bewerten
+description: Ein eigenes Urteil über das Verhalten einer Figur fällen und mit einer Textstelle belegen.
+competencies: [figurenverhalten-bewerten]
+scope: |
+  Ein Urteil sagt, ob man ein Verhalten richtig oder falsch findet. Es wird mit einer Textstelle begründet. Die Meinung
+  selbst ist nicht richtig oder falsch, aber der Beleg muss zum Urteil passen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Richtig oder falsch?
+    blocks:
+      - type: text
+        text: |
+          Ich kann ein Urteil über das Verhalten einer Figur fällen und mit dem Text begründen.
+
+          **Das geliehene Buch**
+
+          Jonas hatte Aylins Buch geliehen. Beim Lesen lief ihm Saft über die Seiten. Er legte das Buch in den Ranzen,
+          ohne etwas zu sagen. Am nächsten Tag fragte Aylin danach. Jonas sagte: „Ich habe es noch nicht fertig.“
+      - type: single-choice
+        id: welche-stelle
+        text: Ein Kind sagt „Ich finde Jonas’ Verhalten falsch.“ Welche Stelle stützt dieses Urteil am besten?
+        options:
+          - text: Jonas hatte Aylins Buch geliehen.
+            correct: false
+            info: Leihen ist nichts Falsches.
+          - text: "Jonas sagte: „Ich habe es noch nicht fertig.“"
+            correct: true
+            info: Damit verschweigt er den Schaden und sagt Aylin etwas Falsches.
+          - text: Am nächsten Tag fragte Aylin danach.
+            correct: false
+            info: Das tut Aylin, nicht Jonas.
+        explanation: Ein Beleg zeigt, was die Figur tut oder sagt, worauf sich das Urteil bezieht.
+  - type: section
+    id: erklaerung
+    title: Urteil, weil, Stelle
+    blocks:
+      - type: text
+        text: |
+          Ein gutes Urteil hat drei Teile:
+
+          1. **Urteil:** „Ich finde es falsch, dass …“
+          2. **Begründung:** „…, weil …“
+          3. **Beleg:** die Stelle im Text, die das zeigt.
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: |
+              „Ich finde es falsch, dass Jonas nichts sagt, weil Aylin ein Recht darauf hat, es zu wissen. Im Text steht: ‚Er
+              legte das Buch in den Ranzen, ohne etwas zu sagen.‘“
+
+              Du darfst auch anders urteilen, etwa: „Ich kann verstehen, dass er Angst hat.“ Aber auch dann brauchst du eine Stelle.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Ohne Stelle ist es nur eine Meinung. Frage „Wo steht das?“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: |
+          **Die verlorene Kette:** Sofia fand auf dem Spielplatz eine Kette. Sie steckte sie ein, denn sie glitzerte so schön.
+          Zu Hause hörte sie, dass Lilli weinte, weil sie die Kette ihrer Oma verloren hatte. Sofia lief sofort zu Lilli und
+          gab die Kette zurück. „Ich habe sie gefunden“, sagte sie leise.
+      - type: vue-component
+        id: urteil-sofia
+        component: Figurenkarte
+        props:
+          modus: urteil
+          figuren:
+            - id: sofia
+              name: Sofia
+              rolle: haupt
+              stellen:
+                - { id: a, text: "Sofia fand auf dem Spielplatz eine Kette.", feld: eigenschaften, grund: "" }
+                - { id: b, text: "Sie steckte sie ein, denn sie glitzerte so schön.", feld: eigenschaften, grund: "" }
+                - {
+                    id: c,
+                    text: "Sofia lief sofort zu Lilli und gab die Kette zurück.",
+                    feld: eigenschaften,
+                    grund: "",
+                  }
+                - {
+                    id: d,
+                    text: "Lilli weinte, weil sie die Kette ihrer Oma verloren hatte.",
+                    feld: eigenschaften,
+                    grund: "",
+                  }
+              urteile:
+                - { id: gut, text: "Ich finde Sofias Verhalten am Ende richtig.", belege: [c] }
+                - {
+                    id: schlecht,
+                    text: "Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte.",
+                    belege: [b],
+                  }
+          texte:
+            aufgabe: "Was denkst du über {name}? Wähle ein Urteil und die Stelle, die es belegt."
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt in {ziel}"
+            zurueck: "„{karte}“ liegt wieder oben"
+            falschFeld: "{grund}"
+            falschEigenschaft: "{grund}"
+            urteilFrage: Dein Urteil
+            belegFrage: Die Stelle, die es belegt
+            falschBeleg:
+              "Deine Meinung zählt. Aber welche Stelle im Text stützt das Urteil „{urteil}“? Suche eine, die genau davon
+              handelt."
+            unbeantwortet: Wähle ein Urteil und eine Stelle. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                urteil: schlecht
+                beleg: b
+          rejected:
+            - seed: 1
+              answer:
+                urteil: schlecht
+                beleg: a
+      - type: single-choice
+        id: begruendung-waehlen
+        text: |
+          „Ich finde richtig, dass Sofia die Kette zurückbringt, weil …“ Welcher Satz passt am besten weiter?
+        options:
+          - text: "… die Kette schön glitzert."
+            correct: false
+            info: Das begründet eher, warum sie die Kette behalten wollte.
+          - text: "… Sofia Glück gehabt hat."
+            correct: false
+            info: Glück ist kein Grund für richtig oder falsch.
+          - text: "… Lilli die Kette von ihrer Oma vermisst und weint."
+            correct: true
+            info: Der Grund nennt, was das Zurückgeben für Lilli bedeutet.
+        explanation: Eine gute Begründung nennt, warum das Verhalten anderen nützt oder schadet.
+      - type: vue-component
+        id: treppe-wiederholen
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: []
+          themen: { data: themen }
+          auswahl: zelt,mond
+          groesse: 5
+          hoehepunktMarkieren: true
+          texte:
+            aufgabe: "Ordne die Geschichte „{titel}“ auf der Treppe."
+            stufe: "Stufe {n} von {von}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Fuß der Treppe
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: "Liegt jetzt auf {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Schritten: {karte}"
+            falschFolge: "Dieser Schritt steht noch nicht an der richtigen Stelle: {schritt} {grund}"
+            falschHoehepunkt: "Dieser Schritt ist nicht der Höhepunkt: {schritt} {grund}"
+            falschFuss: "Schau noch einmal nach: {was}"
+            falschLehre: "{lehre} {grund}"
+            unbeantwortet:
+              Leg jeden Schritt auf eine Stufe und markiere, wenn es einen Knopf dafür gibt, den Höhepunkt. Dann kannst
+              du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                folge:
+                  - s1
+                  - s3
+                  - s6
+                  - s7
+                  - s8
+                hoehepunkt: s6
+          rejected:
+            - seed: 1
+              answer:
+                folge:
+                  - s3
+                  - s1
+                  - s6
+                  - s7
+                  - s8
+                hoehepunkt: s6
+      - type: text
+        text: |
+          **Der versteckte Keks:** Malik aß heimlich den letzten Keks. Als seine Schwester Lina danach suchte, zeigte er auf den
+          Hund. Lina schimpfte mit dem Hund. Malik sah zu Boden.
+      - type: open-task
+        id: eigenes-urteil
+        task:
+          Schreibe dein Urteil über Maliks Verhalten. Beginne mit „Ich finde es … , dass …, weil …“ und nenne eine Stelle
+          aus dem Text.
+        points:
+          - {
+              text: "Das Urteil ist klar, richtig oder falsch oder etwas dazwischen.",
+              source: /figuren/bewerten/#erklaerung,
+            }
+          - { text: "Mit „weil“ steht eine Begründung dabei.", source: /figuren/bewerten/#erklaerung }
+          - { text: "Eine Stelle aus dem Text belegt das Urteil.", source: /figuren/bewerten/#erklaerung }
+          - { text: "Die Sätze sind vollständig.", kind: form }
+        solution: |
+          Zum Beispiel: Ich finde es falsch, dass Malik auf den Hund zeigt, weil der Hund nichts dafür kann. Im Text steht:
+          „Als seine Schwester Lina danach suchte, zeigte er auf den Hund.“

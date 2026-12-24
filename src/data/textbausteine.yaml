@@ -1,0 +1,59 @@
+# Baupläne für den Textbaukasten (CC BY 4.0). Jeder gebaute Satz stimmt für jede Kombination der Wörter.
+- runde: funktionen
+  fach: anleitet
+  saetze:
+    [
+      "Nimm {a} und lege es auf den Tisch. Falte dann die linke Seite nach rechts.",
+      "Zuerst holst du {a}. Danach legst du es vorsichtig auf {b}.",
+    ]
+  woerter:
+    a: [ein Blatt Papier, ein Geschirrtuch, ein T-Shirt]
+    b: [den Küchentisch, einen Teller, den Teppich]
+  hinweis: "Sollst du selbst etwas tun?"
+- runde: funktionen
+  fach: erzaehlt
+  saetze:
+    [
+      "Am {a} traf {b} auf dem Heimweg eine Ente, die einen Hut trug.",
+      "Gestern wollte {b} nur kurz zum Bäcker gehen, doch dann begann es zu schneien.",
+    ]
+  woerter:
+    a: [Montag, Freitag, Sonntag]
+    b: [Lena, Ali, Frau Nowak]
+  hinweis: "Passiert einer Figur nacheinander etwas?"
+- runde: funktionen
+  fach: beschreibt
+  saetze: ["Das Fahrrad ist {a}, hat {b} und eine kleine Klingel.", "Der Rucksack ist {a}. Er hat {b}."]
+  woerter:
+    a: [knallrot, dunkelgrün, silbern]
+    b: [breite Reifen, ein großes Vorderfach, zwei weiße Streifen]
+  hinweis: "Kannst du dir ein Bild von einem Ding machen? Passiert dabei etwas?"
+- runde: funktionen
+  fach: ueberzeugt
+  saetze: ["Ihr solltet unbedingt {a}, denn das macht {b}!", "Ich finde, wir sollten {a}, weil das {b} macht."]
+  woerter:
+    a: [zusammen kochen, im Freien lernen, mehr vorlesen]
+    b: [allen Spaß, gute Laune]
+  hinweis: "Steht hier eine Meinung mit Begründung?"
+- runde: gattungen
+  fach: epik
+  saetze:
+    [
+      "Am {a} öffnete {b} leise die Tür und lauschte in den Flur.",
+      "{b} rannte am {a} bis zur Ecke, denn dort wartete niemand.",
+    ]
+  woerter:
+    a: [Montag, Abend, Morgen]
+    b: [Mia, Paul, die Schnecke Berta]
+  hinweis: "Gibt es jemanden, der erzählt, was passiert?"
+- runde: gattungen
+  fach: dramatik
+  saetze:
+    [
+      "{a} (flüstert): Hast du das gehört?\n{b}: Das war nur der Wind.",
+      "{a} (ärgerlich): Wo ist mein Schlüssel?\n{b}: Frag doch den Hund!",
+    ]
+  woerter:
+    a: [LENA, ALI, BRUNO]
+    b: [OMA, TOM, FRAU KAYA]
+  hinweis: "Stehen Namen vor den Sätzen? Was steht in Klammern?"

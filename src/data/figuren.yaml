@@ -1,0 +1,153 @@
+# Figuren für die Figurenkarte. Für diese App geschrieben (CC BY 4.0).
+- id: paula
+  name: Paula
+  rolle: haupt
+  stellen:
+    - { id: p1, text: "hat zwei lange braune Zöpfe", feld: aussehen, grund: "Zöpfe kann man sehen." }
+    - {
+        id: p2,
+        text: "teilt ihr Pausenbrot, ohne dass jemand fragt",
+        feld: eigenschaften,
+        grund: "Die Stelle zeigt, wie Paula ist: großzügig.",
+      }
+    - { id: p3, text: "möchte beim Schwimmfest dabei sein", feld: wuensche, grund: "„möchte“ zeigt einen Wunsch." }
+    - {
+        id: p4,
+        text: "ist die beste Freundin von Emil",
+        feld: beziehungen,
+        grund: "Es geht darum, wie Paula zu Emil steht.",
+      }
+    - { id: p5, text: "trägt eine grüne Jacke mit Flicken", feld: aussehen, grund: "Die Jacke kann man sehen." }
+    - {
+        id: p6,
+        text: "gibt nicht auf, auch wenn es schwer wird",
+        feld: eigenschaften,
+        grund: "So handelt Paula immer wieder: ausdauernd.",
+      }
+    - { id: p7, text: "wünscht sich einen Hund", feld: wuensche, grund: "„wünscht sich“ zeigt einen Wunsch." }
+    - {
+        id: p8,
+        text: "streitet oft mit ihrem großen Bruder",
+        feld: beziehungen,
+        grund: "Es geht um Paula und ihren Bruder.",
+      }
+  handlungen:
+    - {
+        id: h1,
+        text: "Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm.",
+        passend: [hilfsbereit, mitfühlend],
+        falsch: [gleichgültig, geizig, faul, ängstlich],
+        grund: "Sie wartet nicht und kümmert sich um das Kind.",
+      }
+    - {
+        id: h2,
+        text: "Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern.",
+        passend: [mutig, tapfer],
+        falsch: [faul, geizig, gleichgültig, unehrlich],
+        grund: "Sie hat Angst und tut es trotzdem.",
+      }
+- id: emil
+  name: Emil
+  rolle: neben
+  stellen:
+    - { id: m1, text: "hat Sommersprossen auf der Nase", feld: aussehen, grund: "Sommersprossen kann man sehen." }
+    - { id: m2, text: "überlegt lange, bevor er etwas sagt", feld: eigenschaften, grund: "So ist Emil: bedächtig." }
+    - { id: m3, text: "will Erfinder werden", feld: wuensche, grund: "„will werden“ zeigt einen Wunsch." }
+    - {
+        id: m4,
+        text: "hilft seiner kleinen Schwester bei den Aufgaben",
+        feld: beziehungen,
+        grund: "Es geht darum, wie Emil zu seiner Schwester steht.",
+      }
+    - { id: m5, text: "trägt eine Brille mit rundem Gestell", feld: aussehen, grund: "Die Brille kann man sehen." }
+    - {
+        id: m6,
+        text: "lässt sich beim Basteln nicht ablenken",
+        feld: eigenschaften,
+        grund: "So arbeitet Emil: geduldig.",
+      }
+  handlungen:
+    - {
+        id: h1,
+        text: "Emil baut sein Modell dreimal neu auf, bis alles passt.",
+        passend: [geduldig, ausdauernd],
+        falsch: [faul, ungeduldig, gleichgültig, geizig],
+        grund: "Er gibt nicht nach dem ersten Versuch auf.",
+      }
+    - {
+        id: h2,
+        text: "Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat.",
+        passend: [ehrlich, aufrichtig],
+        falsch: [unehrlich, feige, gleichgültig, geizig],
+        grund: "Er sagt die Wahrheit, auch wenn er auch schweigen könnte.",
+      }
+- id: nela
+  name: Nela
+  rolle: haupt
+  stellen:
+    - {
+        id: n1,
+        text: "trägt nach der Gartenarbeit Erde unter den Nägeln",
+        feld: aussehen,
+        grund: "Die Erde kann man sehen.",
+      }
+    - {
+        id: n2,
+        text: "denkt immer wieder an den Zettel",
+        feld: eigenschaften,
+        grund: "So ist Nela: Sie will Rätsel verstehen.",
+      }
+    - {
+        id: n3,
+        text: "will, dass Herr Brandt die Dose nicht wegwirft",
+        feld: wuensche,
+        grund: "„will“ zeigt einen Wunsch.",
+      }
+    - { id: n4, text: "ist mit Ilyas befreundet", feld: beziehungen, grund: "Es geht darum, wie Nela zu Ilyas steht." }
+    - {
+        id: n5,
+        text: "entschuldigt sich, obwohl sie Angst hat",
+        feld: eigenschaften,
+        grund: "Die Stelle zeigt, wie Nela ist: mutig und ehrlich.",
+      }
+    - {
+        id: n6,
+        text: "besucht Herrn Brandt in seiner Küche",
+        feld: beziehungen,
+        grund: "Es geht darum, wie Nela zu Herrn Brandt steht.",
+      }
+- id: brandt
+  name: Herr Brandt
+  rolle: haupt
+  stellen:
+    - {
+        id: b1,
+        text: "schimpft über jeden Ball im Hof",
+        feld: eigenschaften,
+        grund: "So verhält er sich immer wieder: mürrisch.",
+      }
+    - { id: b2, text: "ist auf dem Foto viel jünger", feld: aussehen, grund: "Alter kann man sehen." }
+    - {
+        id: b3,
+        text: "möchte die Samen im Frühling pflanzen",
+        feld: wuensche,
+        grund: "Hier geht es um das, was er vorhat.",
+      }
+    - {
+        id: b4,
+        text: "vermisst seine verstorbene Frau Hanna",
+        feld: beziehungen,
+        grund: "Es geht darum, wie er zu Hanna steht.",
+      }
+    - {
+        id: b5,
+        text: "pflanzt mit Nela und Ilyas",
+        feld: beziehungen,
+        grund: "Es geht darum, wie er zu den Kindern steht.",
+      }
+    - {
+        id: b6,
+        text: "liest den Brief zweimal",
+        feld: eigenschaften,
+        grund: "Die Stelle zeigt, dass ihm die Worte sehr wichtig sind: gefühlvoll.",
+      }

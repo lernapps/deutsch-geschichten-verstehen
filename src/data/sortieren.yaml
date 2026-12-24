@@ -1,0 +1,275 @@
+# Karten zum Sortieren. Für diese App geschrieben (CC BY 4.0). Gedichtzeilen aus gemeinfreien Gedichten nennen ihre Quelle.
+- id: funktionen
+  auftrag: Was will jeder Text?
+  faecher:
+    - { id: erzaehlt, name: erzählt }
+    - { id: beschreibt, name: beschreibt }
+    - { id: informiert, name: informiert }
+    - { id: anleitet, name: leitet an }
+    - { id: ueberzeugt, name: will überzeugen }
+  karten:
+    - {
+        id: i1,
+        fach: informiert,
+        text: "Wale sind Säugetiere. Sie bringen lebende Junge zur Welt.",
+        hinweis: "Will der Text, dass du etwas weißt?",
+      }
+    - {
+        id: i2,
+        fach: informiert,
+        text: "Spinnen haben acht Beine. Insekten haben sechs.",
+        hinweis: "Will der Text, dass du etwas weißt?",
+      }
+    - {
+        id: i3,
+        fach: informiert,
+        text: "Regenwürmer atmen durch die Haut.",
+        hinweis: "Will der Text, dass du etwas weißt?",
+      }
+    - {
+        id: i4,
+        fach: informiert,
+        text: "Der Mond umkreist die Erde etwa einmal im Monat.",
+        hinweis: "Will der Text, dass du etwas weißt?",
+      }
+    - {
+        id: i5,
+        fach: informiert,
+        text: "Eichhörnchen verstecken im Herbst Vorräte für den Winter.",
+        hinweis: "Will der Text, dass du etwas weißt?",
+      }
+    - {
+        id: i6,
+        fach: informiert,
+        text: "Sehr geehrte Eltern, die Turnhalle ist ab Montag wegen Bauarbeiten geschlossen.",
+        hinweis: "Die Briefform sagt nichts über die Absicht. Was sollen die Eltern danach wissen?",
+        grenzfall: "Der Text steht in Briefform, will aber vor allem, dass die Eltern etwas wissen.",
+      }
+    - {
+        id: e1,
+        fach: erzaehlt,
+        text: "Gestern fand Mia im Park einen Schuh. Sie hob ihn auf und staunte: Er summte.",
+        hinweis: "Passiert einer Figur nacheinander etwas?",
+      }
+    - {
+        id: e2,
+        fach: erzaehlt,
+        text: "Als Tom die Tür öffnete, sprang ihm ein Frosch entgegen.",
+        hinweis: "Passiert einer Figur nacheinander etwas?",
+      }
+    - {
+        id: e3,
+        fach: erzaehlt,
+        text: "Zuerst rollte der Ball weg, dann lief Ben ihm hinterher.",
+        hinweis: "„Zuerst, dann“ kommt auch beim Anleiten vor. Wer tut hier etwas, und wann?",
+        grenzfall: "„Zuerst, dann“ sieht nach Anleitung aus, aber Ben hat etwas erlebt. Der Text erzählt.",
+      }
+    - {
+        id: b1,
+        fach: beschreibt,
+        text: "Die Tasche ist dunkelblau, hat zwei Außenfächer und einen gelben Reißverschluss.",
+        hinweis: "Kannst du dir ein Bild von einem Ding machen? Passiert dabei etwas?",
+      }
+    - {
+        id: b2,
+        fach: beschreibt,
+        text: "Der Hund hat ein struppiges braunes Fell, kurze Beine und ein schwarzes Ohr.",
+        hinweis: "Kannst du dir ein Bild machen? Passiert dabei etwas?",
+      }
+    - {
+        id: a1,
+        fach: anleitet,
+        text: "Falte das Blatt in der Mitte. Knicke dann die oberen Ecken nach innen.",
+        hinweis: "Sollst du selbst etwas tun?",
+      }
+    - {
+        id: a2,
+        fach: anleitet,
+        text: "Zuerst legst du die Socke in den Kühlschrank. Dann wartest du drei Minuten.",
+        hinweis: "Sollst du selbst etwas tun?",
+        grenzfall: "Der Inhalt ist Unsinn, aber der Bau ist der einer Anleitung: „du“ und Schritte nacheinander.",
+      }
+    - {
+        id: u1,
+        fach: ueberzeugt,
+        text: "Komm in die Lesenacht! Sie ist spannend, und du darfst im Schlafsack lesen.",
+        hinweis: "Will der Text, dass du etwas glaubst oder mitmachst?",
+      }
+    - {
+        id: u2,
+        fach: ueberzeugt,
+        text: "Ich finde, unser Pausenhof braucht mehr Schatten, denn im Sommer ist es dort viel zu heiß.",
+        hinweis: "Steht hier eine Meinung mit Begründung?",
+      }
+- id: fiktion
+  auftrag: "Sachtext oder erzählender Text?"
+  faecher:
+    - { id: sach, name: Sachtext }
+    - { id: erzaehl, name: erzählender Text }
+  karten:
+    - {
+        id: s1,
+        fach: sach,
+        text: "Igel halten von etwa November bis März Winterschlaf.",
+        hinweis: "Könnte man das nachprüfen? Geht es um eine erfundene Figur?",
+      }
+    - { id: s2, fach: sach, text: "Ein Igel hat mehrere Tausend Stacheln.", hinweis: "Könnte man das nachprüfen?" }
+    - {
+        id: s3,
+        fach: sach,
+        text: "Im Berliner Zoo leben viele Tierarten.",
+        hinweis: "Ein echter Ort allein macht keine Geschichte. Gibt es hier eine erfundene Figur?",
+        grenzfall: "Hier steht ein echter Ort, und nichts ist erfunden.",
+      }
+    - {
+        id: s4,
+        fach: sach,
+        text: "Liebe Klasse, der Ausflug beginnt am Freitag um acht Uhr am Schultor.",
+        hinweis: "Ein Brief kann beides sein. Ist hier etwas erfunden?",
+        grenzfall: "Die Form ist ein Brief, der Inhalt stimmt nachprüfbar. Es ist ein Sachtext.",
+      }
+    - {
+        id: z1,
+        fach: erzaehl,
+        text: "Stups, der Igel, wollte endlich einmal den Mond besuchen.",
+        hinweis: "Kann ein Igel so etwas wirklich wollen und sagen?",
+      }
+    - {
+        id: z2,
+        fach: erzaehl,
+        text: "„Ich habe den schönsten Stachel im Wald“, prahlte der Igel.",
+        hinweis: "Kann ein Tier wirklich sprechen?",
+      }
+    - {
+        id: z3,
+        fach: erzaehl,
+        text: "Am Hamburger Hafen fragte die Möwe Frieda den alten Kran, ob er sich nie langweile.",
+        hinweis: "Der Hafen ist echt. Sind es auch die Figuren?",
+        grenzfall: "Der Ort ist echt, die Möwe, die spricht, ist erfunden. Also erzählt der Text eine erfundene Welt.",
+      }
+    - {
+        id: z4,
+        fach: erzaehl,
+        text: "Mia sah den Hund an und dachte, er habe ihr gerade zugezwinkert.",
+        hinweis: "Wird von einer Figur erzählt, die nur im Text lebt?",
+      }
+- id: gattungen
+  auftrag: "Erzählung, Gedicht oder Theaterstück?"
+  faecher:
+    - { id: epik, name: Epik }
+    - { id: lyrik, name: Lyrik }
+    - { id: dramatik, name: Dramatik }
+  karten:
+    - {
+        id: l1,
+        fach: lyrik,
+        text: "Ein Wiesel\nsaß auf einem Kiesel\ninmitten Bachgeriesel.",
+        hinweis: "Erzählt jemand? Sprechen Figuren mit Namen davor? Ist der Text in Verse geteilt?",
+      }
+    - {
+        id: l2,
+        fach: lyrik,
+        text: "Über allen Gipfeln\nIst Ruh,\nIn allen Wipfeln\nSpürest du\nKaum einen Hauch;",
+        hinweis: "Erzählt jemand? Sprechen Figuren mit Namen davor? Ist der Text in Verse geteilt?",
+      }
+    - {
+        id: l3,
+        fach: lyrik,
+        text: "In einem leeren Haselstrauch,\nda sitzen drei Spatzen, Bauch an Bauch.",
+        hinweis: "Achte auf die Zeilen: Endet jede an einer festen Stelle?",
+      }
+    - {
+        id: l4,
+        fach: lyrik,
+        text: "Der Regen klopft,\nich warte.\nDie Straße glänzt\nund niemand kommt.",
+        hinweis: "Reimt sich nichts? Sieh dir trotzdem die Zeilen an.",
+        grenzfall: "Kein Reim, aber Verse. Ein Gedicht braucht keinen Reim.",
+      }
+    - {
+        id: e1,
+        fach: epik,
+        text: "Als Paul am Morgen die Augen aufschlug, stand ein Kamel vor seinem Bett. Es kaute in aller Ruhe an seinem Schulheft.",
+        hinweis: "Gibt es jemanden, der erzählt, was passiert ist?",
+      }
+    - {
+        id: e2,
+        fach: epik,
+        text: "„Komm endlich!“, rief Lena. Ihr Bruder zog gemächlich den zweiten Schuh an.",
+        hinweis: "Es gibt wörtliche Rede. Wer erzählt, was der Bruder tut?",
+        grenzfall: "Wörtliche Rede macht noch kein Theaterstück: Ein Erzähler führt durch den Text.",
+      }
+    - {
+        id: d1,
+        fach: dramatik,
+        text: "MUTTER (ruft): Wo bleibst du denn?\nTOM: Ich suche meinen zweiten Schuh!",
+        hinweis: "Erzählt jemand, oder sprechen die Figuren selbst mit Namen davor?",
+      }
+    - {
+        id: d2,
+        fach: dramatik,
+        text: "SCHNECKE (flüstert): Ich habe den Mond im Briefkasten gefunden.\nFROSCH (staunt): Im Briefkasten?",
+        hinweis: "Stehen Namen vor den Sätzen? Was steht in Klammern?",
+      }
+- id: rubriken
+  auftrag: "In welche Rubrik des Lesetagebuchs gehört der Satz?"
+  faecher:
+    - { id: passiert, name: Was passiert? }
+    - { id: denke, name: Was denke ich? }
+    - { id: frage, name: Welche Frage habe ich? }
+    - { id: lieblings, name: Lieblingsstelle }
+  karten:
+    - {
+        id: p1,
+        fach: passiert,
+        text: "Nela findet unter dem Apfelbaum eine blaue Dose.",
+        hinweis: "Steht das so ähnlich im Buch, ohne deine Meinung?",
+      }
+    - {
+        id: p2,
+        fach: passiert,
+        text: "Am Abend kommt ein Gewitter, und Nela klingelt bei Herrn Brandt.",
+        hinweis: "Steht das so ähnlich im Buch, ohne deine Meinung?",
+      }
+    - {
+        id: p3,
+        fach: passiert,
+        text: "Ilyas erzählt, dass alle im Haus Herrn Brandt für unfreundlich halten.",
+        hinweis: "Berichtet der Satz, was im Buch geschieht?",
+        grenzfall: "„Alle halten ihn für unfreundlich“ ist eine Meinung, aber sie gehört zum Buch: Ilyas sagt sie. Deshalb ist es „Was passiert?“.",
+      }
+    - {
+        id: d1,
+        fach: denke,
+        text: "Ich finde, Nela hätte die Dose sofort zurückgeben sollen.",
+        hinweis: "Steht hier, was du selbst meinst?",
+      }
+    - {
+        id: d2,
+        fach: denke,
+        text: "Mir tut Herr Brandt leid, weil er allein ist.",
+        hinweis: "Steht hier, was du selbst meinst oder fühlst?",
+      }
+    - {
+        id: f1,
+        fach: frage,
+        text: "Warum hat Hanna den Schlüssel wohl so gut versteckt?",
+        hinweis: "Weißt du die Antwort schon, oder willst du sie wissen?",
+      }
+    - {
+        id: f2,
+        fach: frage,
+        text: "Wird Herr Brandt die Samen wirklich pflanzen?",
+        hinweis: "Weißt du die Antwort schon, oder willst du sie wissen?",
+      }
+    - {
+        id: l1,
+        fach: lieblings,
+        text: "Kapitel 4: „Er nahm den Schlüssel, und seine Hand zitterte.“",
+        hinweis: "Ist hier eine Stelle wörtlich mit Angabe abgeschrieben?",
+      }
+    - {
+        id: l2,
+        fach: lieblings,
+        text: "Kapitel 6: „Pflanz sie im Frühling, und nicht allein.“",
+        hinweis: "Ist hier eine Stelle wörtlich mit Angabe abgeschrieben?",
+      }

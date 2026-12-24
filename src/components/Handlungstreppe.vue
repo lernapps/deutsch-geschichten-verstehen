@@ -29,6 +29,7 @@ const props = defineProps<{
     vertauschbar?: string[][];
     /** @verbatim */
     hoehepunkt?: string;
+    hoehepunktFrage?: string;
     ort?: { richtig: string; falsch: string[] };
     zeit?: { richtig: string; falsch: string[] };
     figuren?: { name: string; rolle: "haupt" | "neben" }[];
