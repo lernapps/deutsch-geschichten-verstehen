@@ -58,18 +58,58 @@ blocks:
         nojs: { file: kapitel-4 }
       - type: single-choice
         id: frage-4
-        text: "Woran merkt man, dass die Dose Herrn Brandt sehr bewegt?"
+        text: "Warum bleibt die Tür zuerst halb offen?"
         options:
-          - text: "Er brummt, als er öffnet."
-            correct: false
-            info: "Das tut er, bevor er die Dose sieht. Lies Kapitel 4 noch einmal."
-          - text: "Er macht die Tür nur einen Spalt auf."
-            correct: false
-            info: "Auch das ist vor dem Anblick der Dose. Lies Kapitel 4 noch einmal."
-          - text: "Er sieht lange darauf, und seine Hand zittert."
+          - text: "Herr Brandt weiß noch nicht, ob er Nela hereinlassen will."
             correct: true
-            info: "Er zeigt sein Gefühl, ohne es zu sagen."
-        explanation: "Gefühle erkennt man oft am Verhalten."
+            info: "Er sieht lange auf die Dose: Er ist überrascht und zögert."
+          - text: "Die Tür klemmt wegen des Gewitters."
+            correct: false
+            info: "Davon steht nichts da. Lies Kapitel 4 noch einmal."
+          - text: "Er will die Dose nicht sehen."
+            correct: false
+            info: "Er sieht sie lange an."
+        explanation: "Was eine Figur tut, zeigt, was in ihr vorgeht."
+      - type: vue-component
+        id: karte-brandt
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          auswahl: brandt-k4
+          anzahl: 4
+          texte:
+            aufgabe: "Die Figurenkarte: {name}"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt in {ziel}"
+            zurueck: "„{karte}“ liegt wieder oben"
+            falschFeld: "„{stelle}“ liegt noch nicht richtig. {grund}"
+            falschEigenschaft: "„{wort}“ passt nicht zu der Handlung. {grund}"
+            unbeantwortet: Lege jede Textstelle in ein Feld, oder wähle ein Wort. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                d: beziehungen
+                a: eigenschaften
+                c: aussehen
+                b: beziehungen
+          rejected:
+            - seed: 1
+              answer:
+                d: aussehen
+                a: eigenschaften
+                c: aussehen
+                b: beziehungen
       - type: vue-component
         id: lesen-kapitel-5
         component: TextReader
@@ -86,18 +126,18 @@ blocks:
         nojs: { file: kapitel-5 }
       - type: single-choice
         id: frage-5
-        text: "Wer war Hanna?"
+        text: "Warum steht Herr Brandt wohl nachts am Apfelbaum? Denke an das, was du jetzt weißt."
         options:
-          - text: "die Frau von Herrn Brandt"
+          - text: "Er passt auf, dass niemand Äpfel stiehlt."
+            correct: false
+            info: "Von Äpfeln ist nicht die Rede."
+          - text: "Der Baum erinnert ihn an seine Frau Hanna."
             correct: true
-            info: "Sie ist gestorben. Er vermisst sie."
-          - text: "eine Nachbarin aus dem zweiten Stock"
+            info: "Die beiden haben ihn zusammen gepflanzt."
+          - text: "Er kann wegen des Lärms nicht schlafen."
             correct: false
-            info: "Im zweiten Stock wohnt Ilyas. Lies Kapitel 5 noch einmal."
-          - text: "Nelas Mutter"
-            correct: false
-            info: "Davon steht nichts in der Geschichte. Lies Kapitel 5 noch einmal."
-        explanation: "Jetzt wird klar, warum ihm die Dose so viel bedeutet."
+            info: "Die Nacht war still, davon steht nichts da."
+        explanation: "Du verbindest, was in Kapitel 3 und 5 steht."
       - type: vue-component
         id: lesen-kapitel-6
         component: TextReader
@@ -114,18 +154,18 @@ blocks:
         nojs: { file: kapitel-6 }
       - type: single-choice
         id: frage-6
-        text: "Warum ist es Herrn Brandt wichtig, dass Nela und Ilyas dabei sind?"
+        text: "Welcher Satz gehört für Kapitel 6 auf die Treppe?"
         options:
-          - text: "Er kann die Schaufel nicht allein halten."
+          - text: "Herr Brandt hält eine kleine Schaufel in der Hand."
             correct: false
-            info: "Davon steht nichts da. Lies Kapitel 6 noch einmal."
-          - text: "Hanna hatte geschrieben, er solle die Samen nicht allein pflanzen."
+            info: "Das ist eine Einzelheit."
+          - text: "Die drei pflanzen zusammen die Samen."
             correct: true
-            info: "Er erfüllt ihren Wunsch und ist nicht mehr allein."
-          - text: "Die Kinder wollten dafür Geld haben."
+            info: "Damit erfüllt sich Hannas Wunsch."
+          - text: "Es ist April."
             correct: false
-            info: "Geld kommt nicht vor. Lies Kapitel 6 noch einmal."
-        explanation: "Der Satz aus dem Brief erklärt sein Handeln."
+            info: "Das ist die Zeit, kein Ereignis."
+        explanation: "Zum letzten Kapitel gehört das Ereignis, das die Geschichte abschließt."
   - type: section
     id: uebung
     title: Übung

@@ -47,7 +47,7 @@ blocks:
             text: |
               **Schwach:** „Kapitel 4. Das war voll cool.“
 
-              **Besser:** „Kapitel 4: Nela bringt im Gewitter die Dose zurück. Ich finde das mutig, weil sie Angst hatte.“
+              **Besser:** „Kapitel 3: Nela entdeckt, dass die Dose Herrn Brandt gehört. Ich finde, sie sollte sie zurückgeben.“
   - type: section
     id: uebung
     title: Übung
@@ -57,7 +57,7 @@ blocks:
         text: Jedem Eintrag fehlt vor allem eines. Ordne zu.
         pairs:
           - {
-              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“",
+              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ (So steht es fast genau im Buch.)",
               right: eigene Worte,
             }
           - { left: "„Nela findet die Dose und versteckt sie. Ich finde das falsch.“", right: die Angabe der Stelle }
@@ -66,24 +66,31 @@ blocks:
         explanation: "Prüfe jeden Eintrag mit den vier Fragen: Ereignis, eigene Worte, eigener Gedanke, Stelle."
       - type: multiple-choice
         id: guter-eintrag
-        text: "„Kapitel 6: Die drei pflanzen die Samen. Ich freue mich, dass Herr Brandt nicht mehr allein ist.“ Welche Fragen beantwortet dieser Eintrag mit Ja? Wähle alle."
+        text: "„Die drei pflanzen die Samen. Das war eine schöne Sache.“ Welche Prüffragen beantwortet dieser Eintrag mit Nein? Wähle alle."
         options:
           - text: Steht drin, was passiert?
-            correct: true
-            info: Die drei pflanzen die Samen.
-          - text: Ist ein eigener Gedanke dabei?
-            correct: true
-            info: "„Ich freue mich …“ ist ein eigener Gedanke."
-          - text: Sind es eigene Worte?
-            correct: true
-            info: Kein Satz ist aus dem Buch abgeschrieben.
-          - text: Ist eine Lieblingsstelle wörtlich abgeschrieben?
             correct: false
-            info: Es steht kein Zitat mit Anführungszeichen da.
+            info: Doch, die drei pflanzen die Samen.
           - text: Ist die Stelle angegeben?
             correct: true
-            info: "„Kapitel 6“."
-        explanation: Dieser Eintrag erfüllt die wichtigen Punkte.
+            info: Weder Kapitel noch Seite stehen da.
+          - text: Steht ein eigener Gedanke mit „Ich“ dabei?
+            correct: true
+            info: "„Das war eine schöne Sache“ sagt nicht, was du selbst denkst oder fühlst."
+          - text: Sind es eigene Worte?
+            correct: false
+            info: Kein Satz ist aus dem Buch abgeschrieben.
+        explanation: Dem Eintrag fehlen die Stelle und ein eigener Gedanke.
+      - type: open-task
+        id: eintrag-verbessern
+        task: "Verbessere den Eintrag „Kapitel 4. Das war voll cool.“ Schreibe ihn so, dass er alle vier Prüffragen erfüllt."
+        points:
+          - { text: "Was in Kapitel 4 passiert, steht in eigenen Worten da.", source: /tagebuch/eintraege/#erklaerung }
+          - { text: "Ein eigener Gedanke mit Begründung steht dabei.", source: /tagebuch/eintraege/#erklaerung }
+          - { text: Die Sätze sind vollständig., kind: form }
+        solution: |
+          Zum Beispiel: Kapitel 4: Nela bringt Herrn Brandt im Gewitter die Dose zurück. Ich finde das mutig, weil sie Angst
+          hatte.
       - type: open-task
         id: eigener-eintrag
         task: Schreibe einen Eintrag zu einem Kapitel aus „Die blaue Dose“. Prüfe ihn selbst mit den vier Fragen.

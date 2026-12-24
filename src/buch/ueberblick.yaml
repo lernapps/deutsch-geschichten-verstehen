@@ -16,15 +16,15 @@ blocks:
         id: ueberblick-was
         text: Was gehört in einen Überblick über ein Buch?
         options:
-          - text: Jeder Satz, der im Buch steht.
+          - text: Zu jedem Kapitel alle Namen und Gegenstände.
             correct: false
-            info: Dann wäre der Überblick so lang wie das Buch.
+            info: Das sind Einzelheiten. Daraus sieht niemand, was geschieht.
           - text: Die wichtigsten Ereignisse und die Figuren mit ihren Beziehungen.
             correct: true
             info: Das genügt, um die Geschichte zu verstehen.
-          - text: Nur das letzte Kapitel.
+          - text: Deine Meinung zu jedem Kapitel.
             correct: false
-            info: Ohne den Anfang versteht man das Ende nicht.
+            info: Deine Meinung gehört ins Lesetagebuch, nicht in den Überblick.
         explanation: Ein Überblick wählt das Wichtige aus.
   - type: section
     id: erklaerung
@@ -190,9 +190,8 @@ blocks:
         explanation: Die Beziehung hat sich im Lauf des Buches verändert.
       - type: open-task
         id: ueberblick-schreiben
-        task:
-          Gib in vier bis sechs Sätzen einen Überblick über „Die blaue Dose“. Nenne die Hauptfiguren und das Wichtigste, was
-          passiert.
+        task: Gib in vier bis sechs Sätzen einen Überblick über „Die blaue Dose“. Nenne die wichtigen Figuren und das
+          Wichtigste, was passiert.
         points:
           - {
               text: "Die wichtigsten Ereignisse stehen in der richtigen Reihenfolge.",

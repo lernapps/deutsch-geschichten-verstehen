@@ -123,7 +123,7 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Die Gedichtzeilen auf den Karten stammen von Christian Morgenstern und Johann Wolfgang von Goethe.
+        text: Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen stammen von Christian Morgenstern.
       - type: vue-component
         id: sortieren-formen
         component: Sortieren
@@ -167,9 +167,9 @@ blocks:
           - text: Namen der Figuren vor ihren Sätzen
             correct: true
             info: So weiß man beim Spielen, wer dran ist.
-          - text: Zeilen, die sich immer reimen
+          - text: Wörtliche Rede mit Anführungszeichen
             correct: false
-            info: Theaterstücke müssen sich nicht reimen.
+            info: Wörtliche Rede gibt es auch in Erzählungen. Im Theaterstück steht der Name vor der Rede.
         explanation: Figurenrede mit Namen und Regieanweisungen machen den Text spielbar.
       - type: open-task
         id: eigene-form

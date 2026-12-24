@@ -82,21 +82,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                s2: sach
                 z1: erzaehl
-                s3: sach
-                z4: erzaehl
+                s5: sach
                 z3: erzaehl
-                z2: erzaehl
+                s4: sach
+                z6: erzaehl
+                s3: sach
           rejected:
             - seed: 1
               answer:
-                s2: erzaehl
-                z1: erzaehl
-                s3: sach
-                z4: erzaehl
+                z1: sach
+                s5: sach
                 z3: erzaehl
-                z2: erzaehl
+                s4: sach
+                z6: erzaehl
+                s3: sach
       - type: single-choice
         id: brief
         text: |

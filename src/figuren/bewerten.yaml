@@ -41,7 +41,9 @@ blocks:
 
           1. **Urteil:** „Ich finde es falsch, dass …“
           2. **Begründung:** „…, weil …“
-          3. **Beleg:** die Stelle im Text, die das zeigt.
+          3. **Beleg:** die Stelle im Text, die zeigt, was die Figur **tut** oder sagt.
+
+          Die Begründung sagt, **warum** du so urteilst. Der Beleg zeigt, **worauf** du dich beziehst.
       - type: example
         title: Beispiel
         blocks:
@@ -90,12 +92,13 @@ blocks:
                     grund: "",
                   }
               urteile:
-                - { id: gut, text: "Ich finde Sofias Verhalten am Ende richtig.", belege: [c, d] }
+                - { id: gut, text: "Ich finde Sofias Verhalten am Ende richtig.", belege: [c] }
                 - {
                     id: schlecht,
                     text: "Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte.",
                     belege: [b],
                   }
+                - { id: verstehen, text: "Ich kann verstehen, dass Sofia die Kette zuerst einsteckt.", belege: [b] }
           texte:
             aufgabe: "Was denkst du über {name}? Wähle ein Urteil und die Stelle, die es belegt."
             haupt: Hauptfigur
@@ -122,12 +125,12 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                urteil: schlecht
+                urteil: verstehen
                 beleg: b
           rejected:
             - seed: 1
               answer:
-                urteil: schlecht
+                urteil: verstehen
                 beleg: a
       - type: single-choice
         id: begruendung-waehlen
@@ -145,17 +148,33 @@ blocks:
             info: Der Grund nennt, was das Zurückgeben für Lilli bedeutet.
         explanation: Eine gute Begründung nennt, warum das Verhalten anderen nützt oder schadet.
       - type: text
-        text: "Wer ein Verhalten bewertet, muss wissen, was geschieht. Darum wiederholst du hier die Handlungstreppe."
+        text: Lege die Geschichte von der Kette auf die Treppe. So siehst du, wo Sofia sich entscheidet.
       - type: vue-component
-        id: treppe-wiederholen
+        id: treppe-kette
         component: Handlungstreppe
         props:
           modus: ordnen
-          geschichten: []
-          themen: { data: themen }
-          auswahl: zelt,mond
-          groesse: 5
-          hoehepunktMarkieren: true
+          geschichten:
+            - id: kette
+              titel: Die verlorene Kette
+              schritte:
+                - {
+                    id: s1,
+                    text: "Sofia findet auf dem Spielplatz eine Kette.",
+                    grund: "Ohne Fund passiert nichts weiter.",
+                  }
+                - { id: s2, text: "Sie steckt die Kette ein.", grund: "Einstecken kann sie nur, was sie gefunden hat." }
+                - {
+                    id: s3,
+                    text: "Sie hört, dass Lilli um die Kette weint.",
+                    grund: "Erst zu Hause erfährt sie davon.",
+                  }
+                - {
+                    id: s4,
+                    text: "Sie läuft zu Lilli und gibt die Kette zurück.",
+                    grund: "Zurückgeben will sie, weil sie nun weiß, wem die Kette gehört.",
+                  }
+          hoehepunktMarkieren: false
           texte:
             aufgabe: "Ordne die Geschichte „{titel}“ auf der Treppe."
             stufe: "Stufe {n} von {von}"
@@ -186,21 +205,31 @@ blocks:
               answer:
                 folge:
                   - s1
+                  - s2
                   - s3
-                  - s6
-                  - s7
-                  - s8
-                hoehepunkt: s6
+                  - s4
           rejected:
             - seed: 1
               answer:
                 folge:
-                  - s3
+                  - s2
                   - s1
-                  - s6
-                  - s7
-                  - s8
-                hoehepunkt: s6
+                  - s3
+                  - s4
+      - type: single-choice
+        id: schritt-falsch
+        text: Bei welchem Schritt handelt Sofia noch nicht richtig?
+        options:
+          - text: Sie findet die Kette.
+            correct: false
+            info: Etwas zu finden ist weder richtig noch falsch.
+          - text: Sie läuft zu Lilli.
+            correct: false
+            info: Damit macht sie es wieder gut.
+          - text: Sie steckt die Kette ein.
+            correct: true
+            info: Sie behält etwas, das ihr nicht gehört, ohne zu fragen.
+        explanation: An der Treppe sieht man, dass Sofia erst falsch und dann richtig handelt.
       - type: text
         text: |
           **Der versteckte Keks:** Malik aß heimlich den letzten Keks. Als seine Schwester Lina danach suchte, zeigte er auf den

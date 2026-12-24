@@ -153,23 +153,43 @@
         text: "Mia sah den Hund an. Da zwinkerte er und flüsterte: „Psst!“",
         hinweis: "Wird von einer Figur erzählt, die nur im Text lebt?",
       }
+    - {
+        id: z5,
+        fach: erzaehl,
+        text: "Jule zählte ihr Geld noch einmal. Es reichte nicht für zwei Brötchen.",
+        hinweis: "Gibt es Jule wirklich, oder nur in diesem Text?",
+        grenzfall: "Nichts daran ist unmöglich. Aber Jule gibt es nur in dieser Geschichte.",
+      }
+    - {
+        id: s5,
+        fach: sach,
+        text: "Am Dienstag rettete die Feuerwehr in Köln eine Katze von einem Dach.",
+        hinweis: "Passiert hier etwas, das man nachprüfen kann?",
+        grenzfall: "Hier passiert etwas wie in einer Geschichte, aber man kann es nachprüfen.",
+      }
+    - {
+        id: z6,
+        fach: erzaehl,
+        text: "Seit drei Tagen wartete Arda auf den Brief, der nie kam.",
+        hinweis: "Wird hier von einer Figur erzählt, die nur im Text lebt?",
+      }
 - id: gattungen
   auftrag: "Erzählung, Gedicht oder Theaterstück?"
   faecher:
-    - { id: epik, name: Epik }
-    - { id: lyrik, name: Lyrik }
-    - { id: dramatik, name: Dramatik }
+    - { id: epik, name: "Epik (Erzählung)" }
+    - { id: lyrik, name: "Lyrik (Gedicht)" }
+    - { id: dramatik, name: "Dramatik (Theaterstück)" }
   karten:
     - {
         id: l1,
         fach: lyrik,
-        text: "Ein Wiesel\nsaß auf einem Kiesel\ninmitten Bachgeriesel.",
+        text: "Der Kater gähnt,\ndie Uhr tickt leise,\nich träume von\neiner langen Reise.",
         hinweis: "Erzählt jemand? Sprechen Figuren mit Namen davor? Ist der Text in Verse geteilt?",
       }
     - {
         id: l2,
         fach: lyrik,
-        text: "Über allen Gipfeln\nIst Ruh,\nIn allen Wipfeln\nSpürest du\nKaum einen Hauch;",
+        text: "Am Fenster klebt\nein gelbes Blatt,\nder Herbst ist da,\nich habe ihn satt.",
         hinweis: "Erzählt jemand? Sprechen Figuren mit Namen davor? Ist der Text in Verse geteilt?",
       }
     - {

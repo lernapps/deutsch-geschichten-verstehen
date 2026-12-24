@@ -60,16 +60,23 @@ blocks:
         id: hinweise-zeit
         text: Welcher Hinweis verrät welche Zeit? Ordne zu.
         pairs:
-          - { left: "Die Laternen gehen an, und im Haus wird Licht gemacht.", right: Abend }
-          - { left: "Der Hahn kräht, und die Zeitung liegt noch vor der Tür.", right: früher Morgen }
-          - { left: "Die Kinder packen auf dem Schulhof ihre Brote aus.", right: Pause am Vormittag }
-          - { left: "Überall liegt Schnee, und alle tragen Handschuhe.", right: Winter }
+          - {
+              left: "Der Bäcker schließt gerade die Ladentür auf, und die Brötchen dampfen noch.",
+              right: früher Morgen,
+            }
+          - { left: "Die Schatten auf dem Hof sind ganz kurz, und alle suchen den Schatten.", right: Mittag im Sommer }
+          - { left: "Im Treppenhaus riecht es nach Abendbrot, und jemand schaltet das Licht an.", right: Abend }
+          - {
+              left: "Der Atem steht als Wolke in der Luft, und die Pfützen knacken unter den Schuhen.",
+              right: kalter Wintertag,
+            }
         hint: Suche in jedem Satz, was man sehen oder hören kann. Welche Zeit passt dazu?
         explanation: "Ort und Zeit stehen oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie."
       - type: quote
         text: |
-          „Warte doch!“, rief Ole. Seine große Schwester war schon drei Stände weiter. Überall roch es nach Äpfeln und
-          Zwiebeln, und eine Frau wog Kartoffeln ab. Ole hatte nur kurz seinen Luftballon losgelassen, und schon flog der davon.
+          „Trödel nicht!“, rief die große Schwester und war schon drei Stände weiter. Überall roch es nach Äpfeln und
+          Zwiebeln, und eine Frau wog Kartoffeln ab. Ole blieb stehen. Er hatte nur kurz seinen Luftballon losgelassen, und
+          schon flog der davon.
         origin: { author: Für diese App geschrieben, work: Oles Ballon, year: 2026 }
         source: Für diese App geschrieben
         licence: CC-BY-4.0
@@ -102,15 +109,126 @@ blocks:
             info: Sie ist wichtig für Ole, aber erzählt wird, was Ole erlebt.
         explanation: Die Hauptfigur ist die Figur, um die sich die Geschichte dreht.
       - type: text
-        text: Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Lies dazu jeden Schritt genau.
+        text:
+          Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Ort und Zeit stehen nirgends wörtlich. Erschließe sie
+          aus den Hinweisen.
       - type: vue-component
         id: fuss-treppe
         component: Handlungstreppe
         props:
           modus: ordnen
-          geschichten: []
-          themen: { data: themen }
-          groesse: 5
+          geschichten:
+            - id: bad
+              titel: "Der Sprung"
+              schritte:
+                - {
+                    id: s1,
+                    text: "Berta steht in der Schlange, es riecht nach Chlor, und die Bademeisterin pfeift.",
+                    grund: "Erst muss Berta anstehen, bevor sie klettern kann.",
+                  }
+                - {
+                    id: s2,
+                    text: "Die Turmuhr schlägt zum Feierabend, gleich wird geschlossen, und Berta steigt hastig die Leiter hinauf.",
+                    grund: "Hinauf geht es erst, wenn sie an der Reihe ist.",
+                  }
+                - {
+                    id: s3,
+                    text: "Oben zittern ihre Knie, und sie will wieder hinunter.",
+                    grund: "Oben ist sie erst nach der Leiter.",
+                  }
+                - {
+                    id: s4,
+                    text: "Ihr Freund Ali ruft: „Du schaffst das!“, und Berta springt.",
+                    grund: "Ali macht Mut, weil Berta zögert.",
+                  }
+                - {
+                    id: s5,
+                    text: "Prustend taucht sie auf und grinst.",
+                    grund: "Auftauchen kann sie erst nach dem Sprung.",
+                  }
+              ort: { richtig: "im Freibad", falsch: ["im Schwimmbad am Schuldach", "am Meer", "in der Turnhalle"] }
+              zeit:
+                {
+                  richtig: "am späten Nachmittag",
+                  falsch: ["am frühen Morgen", "mitten in der Nacht", "zur Mittagszeit"],
+                }
+              figuren:
+                - { name: "Berta", rolle: haupt }
+                - { name: "Ali", rolle: neben }
+            - id: brot
+              titel: "Die vergessene Brotdose"
+              schritte:
+                - {
+                    id: s1,
+                    text: "Jonas packt beim Klingeln seine Sachen und lässt die Brotdose unter der Bank stehen.",
+                    grund: "Erst muss er sie vergessen.",
+                  }
+                - {
+                    id: s2,
+                    text: "Auf dem Heimweg knurrt sein Magen, und er merkt, dass die Dose fehlt.",
+                    grund: "Merken kann er es erst, nachdem er losgegangen ist.",
+                  }
+                - {
+                    id: s3,
+                    text: "Er rennt zurück, doch der Hausmeister will gerade die Tür abschließen.",
+                    grund: "Zurück rennt er, weil die Dose fehlt.",
+                  }
+                - {
+                    id: s4,
+                    text: "Frau Demir, die noch Hefte korrigiert hat, hält ihm die Tür auf.",
+                    grund: "Die Tür muss erst fast zu sein.",
+                  }
+                - {
+                    id: s5,
+                    text: "Jonas holt die Dose unter seiner Bank hervor und bedankt sich.",
+                    grund: "Holen kann er sie erst, wenn er drin ist.",
+                  }
+              ort: { richtig: "in der Schule", falsch: ["beim Bäcker", "in der Bücherei", "auf dem Spielplatz"] }
+              zeit:
+                {
+                  richtig: "nach dem Unterricht",
+                  falsch: ["vor der ersten Stunde", "in den Ferien", "spät in der Nacht"],
+                }
+              figuren:
+                - { name: "Jonas", rolle: haupt }
+                - { name: "Frau Demir", rolle: neben }
+            - id: zelt
+              titel: "Das Rascheln"
+              schritte:
+                - {
+                    id: s1,
+                    text: "Mia und ihr Bruder Jan spannen zwischen Gemüsebeet und Wäscheleine ihr Zelt auf, während die Grillen zirpen.",
+                    grund: "Ohne Zelt gibt es keine Nacht draußen.",
+                  }
+                - {
+                    id: s2,
+                    text: "Jan knipst die Taschenlampe aus, und beide kriechen in die Schlafsäcke.",
+                    grund: "Schlafen legen sie sich, wenn das Zelt steht.",
+                  }
+                - {
+                    id: s3,
+                    text: "Draußen raschelt es laut, und Mia hält den Atem an.",
+                    grund: "Hören kann sie es erst, wenn es still und dunkel ist.",
+                  }
+                - {
+                    id: s4,
+                    text: "Mit klopfendem Herzen zieht sie den Reißverschluss auf.",
+                    grund: "Nachsehen will sie wegen des Geräuschs.",
+                  }
+                - {
+                    id: s5,
+                    text: "Im Lichtkegel sitzt ein Igel an der Keksdose, und die Geschwister lachen.",
+                    grund: "Den Igel sieht man erst, wenn das Zelt offen ist.",
+                  }
+              ort: { richtig: "im Garten", falsch: ["im Wald", "auf einem Campingplatz am Meer", "im Kinderzimmer"] }
+              zeit:
+                {
+                  richtig: "an einem Sommerabend",
+                  falsch: ["an einem Wintermorgen", "an einem Herbstmittag", "an Silvester"],
+                }
+              figuren:
+                - { name: "Mia", rolle: haupt }
+                - { name: "Jan", rolle: neben }
           fussZeigen: true
           hoehepunktMarkieren: false
           texte:
@@ -145,13 +263,13 @@ blocks:
                   - s1
                   - s2
                   - s3
-                  - s6
-                  - s7
-                ort: im Garten
-                zeit: an einem warmen Juliabend
+                  - s4
+                  - s5
+                ort: in der Schule
+                zeit: nach dem Unterricht
                 rollen:
-                  Nele: haupt
-                  Bruder Tom: neben
+                  Jonas: haupt
+                  Frau Demir: neben
           rejected:
             - seed: 1
               answer:
@@ -159,13 +277,13 @@ blocks:
                   - s2
                   - s1
                   - s3
-                  - s6
-                  - s7
-                ort: im Garten
-                zeit: an einem warmen Juliabend
+                  - s4
+                  - s5
+                ort: in der Schule
+                zeit: nach dem Unterricht
                 rollen:
-                  Nele: haupt
-                  Bruder Tom: neben
+                  Jonas: haupt
+                  Frau Demir: neben
       - type: open-task
         id: fuss-eigen
         task:

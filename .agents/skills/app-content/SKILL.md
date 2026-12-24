@@ -61,7 +61,8 @@ folder.
 - Practice book „Die blaue Dose“: `src/texts/kapitel-1.md` … `kapitel-6.md`, read with `TextReader` (ids
   `kapitel-N`), one question per chapter whose wrong answers name the chapter. `Buchblatt` is the print template for the
   learner's own book: no storage, no name field.
-- Figure pool: `src/data/figuren.yaml` (Paula, Emil, Nela, Herr Brandt); fixed judging story inline on
+- Figure pool: `src/data/figuren.yaml` (Paula, Emil with explicit and implicit passages `paula-text`/`emil-text`;
+  Nela, Herr Brandt and their book rounds `nela-k2`/`brandt-k4`); fixed judging story inline on
   `figuren/bewerten`.
 - Exercise component blocks need `examples` with an accepted and a rejected answer for seed 1.
 
@@ -92,3 +93,6 @@ or sentences changed. „informiert“ cards use curated facts only. Spannung is
 - The order of steps must follow from a text signal; say the signal in the feedback („war losgelaufen“).
 - Never write text that promises a button the component does not show.
 - Check external links (one was 404).
+- Fuß tasks: place and time never stand word for word in the steps; two figures per story.
+- No grade level in any learner text („5. Klasse“ slipped in once).
+- Distractors are plausible misconceptions, all options built alike.

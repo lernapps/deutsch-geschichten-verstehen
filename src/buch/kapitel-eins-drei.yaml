@@ -21,9 +21,9 @@ blocks:
           - text: Nach jedem Kapitel kurz festhalten, was passiert ist.
             correct: true
             info: So verlierst du den Faden nicht und kannst später nachschlagen.
-          - text: Die Seiten so schnell wie möglich durchblättern.
+          - text: Alle Namen und Gegenstände eines Kapitels abschreiben.
             correct: false
-            info: Beim Blättern verpasst du Ereignisse, die später wichtig werden.
+            info: Abschreiben dauert lang, und du erkennst nicht, was wichtig ist.
           - text: Erst am Ende überlegen, worum es ging.
             correct: false
             info: Am Ende hast du viele Einzelheiten vergessen.
@@ -59,18 +59,18 @@ blocks:
         nojs: { file: kapitel-1 }
       - type: single-choice
         id: frage-1
-        text: "Was findet Nela unter dem Apfelbaum?"
+        text: "Welcher Satz gehört für Kapitel 1 auf die Treppe?"
         options:
-          - text: "einen Ball"
+          - text: "Nela trägt beim Suchen eine gelbe Jacke."
             correct: false
-            info: "Über Bälle schimpft Herr Brandt, gefunden hat Nela etwas anderes. Lies Kapitel 1 noch einmal."
-          - text: "eine Dose aus Blech"
+            info: "Das ist eine Einzelheit. Sie bringt die Geschichte nicht weiter."
+          - text: "Nela findet unter dem Apfelbaum eine Dose."
             correct: true
-            info: "Darin liegen Schlüssel, Samen und ein Zettel."
-          - text: "ihre Murmel"
+            info: "Mit dem Fund beginnt alles Weitere."
+          - text: "Herr Brandt verbietet, unter dem Baum zu graben."
             correct: false
-            info: "Die Murmel sucht sie, findet aber etwas anderes. Lies Kapitel 1 noch einmal."
-        explanation: "Mit dem Fund beginnt das Rätsel."
+            info: "Das war schon vorher so. Es ist der Hintergrund, nicht das Ereignis des Kapitels."
+        explanation: "Auf die Treppe kommt das, was sich verändert."
       - type: vue-component
         id: lesen-kapitel-2
         component: TextReader
@@ -87,18 +87,58 @@ blocks:
         nojs: { file: kapitel-2 }
       - type: single-choice
         id: frage-2
-        text: "Warum gibt Nela die Dose nicht gleich Herrn Brandt?"
+        text: "Welcher Satz gehört für Kapitel 2 auf die Treppe?"
         options:
-          - text: "Sie hat den Weg zu seiner Wohnung vergessen."
-            correct: false
-            info: "Er wohnt im Erdgeschoss desselben Hauses. Lies Kapitel 2 noch einmal."
-          - text: "Ilyas rät ihr, sie zu behalten."
-            correct: false
-            info: "Ilyas rät das Gegenteil. Lies Kapitel 2 noch einmal."
-          - text: "Sie fürchtet, dass er sie wegwirft."
+          - text: "Nela versteckt die Dose unter ihrem Bett."
             correct: true
-            info: "Alle halten ihn für unfreundlich, deshalb traut sie ihm nicht."
-        explanation: "Nela misstraut ihm, weil er als unfreundlich gilt."
+            info: "Diese Entscheidung hat Folgen für alles, was kommt."
+          - text: "Ilyas wohnt im zweiten Stock."
+            correct: false
+            info: "Das ist eine Angabe, kein Ereignis."
+          - text: "Herr Brandt grüßt nie."
+            correct: false
+            info: "Das beschreibt ihn, es passiert dabei nichts."
+        explanation: "Gesucht ist, was eine Figur entscheidet oder tut."
+      - type: vue-component
+        id: karte-nela
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          auswahl: nela-k2
+          anzahl: 4
+          texte:
+            aufgabe: "Die Figurenkarte: {name}"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt in {ziel}"
+            zurueck: "„{karte}“ liegt wieder oben"
+            falschFeld: "„{stelle}“ liegt noch nicht richtig. {grund}"
+            falschEigenschaft: "„{wort}“ passt nicht zu der Handlung. {grund}"
+            unbeantwortet: Lege jede Textstelle in ein Feld, oder wähle ein Wort. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                b: wuensche
+                c: eigenschaften
+                a: aussehen
+                d: beziehungen
+          rejected:
+            - seed: 1
+              answer:
+                b: aussehen
+                c: eigenschaften
+                a: aussehen
+                d: beziehungen
       - type: vue-component
         id: lesen-kapitel-3
         component: TextReader
@@ -115,18 +155,18 @@ blocks:
         nojs: { file: kapitel-3 }
       - type: single-choice
         id: frage-3
-        text: "Was zeigt das alte Foto?"
+        text: "Warum wird Nela „heiß im Gesicht“, als sie das Foto sieht?"
         options:
-          - text: "Herrn Brandt und eine Frau beim Pflanzen eines jungen Baums"
+          - text: "Weil es in der Wohnung sehr warm ist."
+            correct: false
+            info: "Von der Wärme steht nichts da. Lies Kapitel 3 noch einmal."
+          - text: "Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört."
             correct: true
-            info: "Auf der Rückseite steht „unser Apfelbaum“."
-          - text: "Nela mit ihrer Murmel unter dem Baum"
+            info: "Sie schämt sich, ohne dass das Wort dasteht."
+          - text: "Weil sie sich über das schöne Foto freut."
             correct: false
-            info: "Das Foto ist alt. Nela ist nicht darauf. Lies Kapitel 3 noch einmal."
-          - text: "das Haus, bevor der Hof gebaut wurde"
-            correct: false
-            info: "Vom Haus ist nicht die Rede. Lies Kapitel 3 noch einmal."
-        explanation: "Erst das Foto verrät Nela, wem die Dose gehört."
+            info: "Der nächste Satz sagt etwas anderes: Die Dose gehörte nicht ihr."
+        explanation: "Gefühle stehen oft zwischen den Zeilen."
   - type: section
     id: uebung
     title: Übung

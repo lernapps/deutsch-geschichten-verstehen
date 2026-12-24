@@ -54,7 +54,7 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Paula und Emil gehen in dieselbe 5. Klasse. Lies, was jede Figur tut.
+        text: Paula und Emil gehen in dieselbe Klasse. Lies, was jede Figur tut.
       - type: vue-component
         id: eigenschaft-waehlen
         component: Figurenkarte
@@ -82,10 +82,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: geduldig
+              answer: ausdauernd
           rejected:
             - seed: 1
-              answer: ungeduldig
+              answer: ehrgeizlos
       - type: quote
         text: |
           Jeden Morgen stellt Frau Sahin eine Schale Wasser vor die Tür, für die Vögel. Auch im Regen geht sie hinaus. Als
@@ -156,14 +156,16 @@ blocks:
                   to: 0
       - type: open-task
         id: wunsch-worte
-        task: Beschreibe mit eigenen Worten, was Frau Sahin wichtig ist. Nenne eine Stelle aus der Geschichte, die das zeigt.
+        task:
+          "Lies noch einmal „Am Fenster“. Was wünscht sich Tarek, und wie ist Ayse? Nenne zu beidem die Stelle und erkläre
+          mit eigenen Worten."
         points:
-          - { text: "Der Wunsch passt zu dem, was Frau Sahin tut.", source: /figuren/eigenschaft/#erklaerung }
+          - { text: "Ein Wunsch von Tarek steht da, mit passender Stelle.", source: /figuren/eigenschaft/#erklaerung }
           - {
-              text: "Eine Handlung aus der Geschichte wird als Beleg genannt.",
+              text: "Eine Eigenschaft von Ayse steht da, mit der Handlung, die sie zeigt.",
               source: /figuren/eigenschaft/#erklaerung,
             }
           - { text: "Es sind eigene Worte, kein Abschreiben.", kind: form }
         solution: |
-          Zum Beispiel: Frau Sahin will, dass es den Vögeln gut geht. Das sieht man daran, dass sie jeden Morgen Wasser
-          hinstellt, sogar im Regen.
+          Zum Beispiel: Tarek will wieder mitspielen. Er sagt: „Nächste Woche bin ich wieder dabei.“ Ayse ist eine
+          aufmerksame Freundin, denn sie kommt mit einem Kartenspiel, weil er nicht hinaus kann.

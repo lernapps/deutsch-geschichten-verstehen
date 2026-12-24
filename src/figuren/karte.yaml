@@ -24,7 +24,7 @@ blocks:
             info: Das kann man sehen. Es gehört zum Aussehen.
           - text: Ihrem Nachbarn Herrn Koch half sie jeden Sonntag beim Gießen.
             correct: false
-            info: Das zeigt, wie sie zu ihrem Nachbarn steht und wie sie ist.
+            info: Das zeigt vor allem, wie sie zu Herrn Koch steht.
           - text: Sie wollte unbedingt den Frosch im Teich sehen.
             correct: true
             info: "„wollte unbedingt“ zeigt einen Wunsch."
@@ -46,15 +46,15 @@ blocks:
         blocks:
           - type: text
             text: |
-              Aussehen ist nicht dasselbe wie Eigenschaft: „hat rote Haare“ sieht man, „ist mutig“ zeigt sich erst im Handeln.
+              Manche Stelle zeigt mehr als eine Sache. Wähle, was sie vor allem zeigt. Und: Aussehen ist nicht dasselbe wie Eigenschaft: „hat rote Haare“ sieht man, „ist mutig“ zeigt sich erst im Handeln.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: text
-        text:
-          Paula und Emil sind Kinder aus der 5. Klasse und befreundet. Tippe eine Textstelle an und dann ein Feld. Beginne
-          mit fünf Stellen.
+        text: Paula und Emil gehen in dieselbe Klasse und sind befreundet. Paula schwimmt gern und trainiert für das
+          Schwimmfest. Emil bastelt am liebsten Maschinen. Tippe eine Textstelle an und dann ein Feld. Beginne mit fünf
+          Stellen.
       - type: vue-component
         id: karte-vier
         component: Figurenkarte
@@ -98,35 +98,35 @@ blocks:
                 m3: wuensche
                 m4: beziehungen
       - type: text
-        text: Jetzt mit sechs Stellen.
+        text: "Jetzt schwerer: Die Stellen sagen nicht direkt, in welches Feld sie gehören. Frage, was sie zeigen."
       - type: vue-component
         id: karte-sechs
         component: Figurenkarte
         props:
           modus: felder
           figuren: { data: figuren }
-          auswahl: paula,emil
+          auswahl: paula-text,emil-text
           anzahl: 6
           texte: *texte
         examples:
           accepted:
             - seed: 1
               answer:
-                m6: eigenschaften
-                m5: aussehen
-                m3: wuensche
-                m2: eigenschaften
-                m1: aussehen
-                m4: beziehungen
+                e: beziehungen
+                f: aussehen
+                a: wuensche
+                d: eigenschaften
+                c: aussehen
+                b: beziehungen
           rejected:
             - seed: 1
               answer:
-                m6: aussehen
-                m5: aussehen
-                m3: wuensche
-                m2: eigenschaften
-                m1: aussehen
-                m4: beziehungen
+                e: aussehen
+                f: aussehen
+                a: wuensche
+                d: eigenschaften
+                c: aussehen
+                b: beziehungen
       - type: quote
         text: |
           Kemal stand am Zaun und sah den anderen beim Fußball zu. Er hatte seine neuen Schuhe an, weiß mit blauen

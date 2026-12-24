@@ -165,13 +165,25 @@ blocks:
         text: Nun ohne Kärtchen. Lies die Geschichte.
       - type: quote
         text: |
-          Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Dabei musste er noch zum Training. Er durchsuchte die
-          Werkzeugkiste nach einer neuen Birne. Draußen wurde es schon dunkel. Schließlich fand er die Birne, aber als
-          er sie einsetzen wollte, rutschte sie ihm aus den Fingern und rollte Richtung Gully. Im letzten Moment
-          erwischte Ben sie. Dann schraubte er sie fest, das Licht ging an, und er fuhr los.
+          Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Am Morgen hatte er noch fröhlich damit geklingelt und war
+          gegen die Mülltonne gerollt. Jetzt musste er zum Training. Draußen wurde es schon dunkel, und ein kalter Wind
+          pfiff durch die Straße. Er durchsuchte die Werkzeugkiste nach einer neuen Birne. Schließlich fand er sie. Aber
+          als er sie einsetzen wollte, rutschte sie ihm aus den Fingern und rollte Richtung Gully. Die Laternen gingen an.
+          Im letzten Moment erwischte Ben sie. Dann schraubte er sie fest, das Licht ging an, und er fuhr los.
         origin: { author: Für diese App geschrieben, work: Bens Fahrradlicht, year: 2026 }
         source: Für diese App geschrieben
         licence: CC-BY-4.0
+      - type: ordering
+        id: ben-reihenfolge
+        text: In welcher Reihenfolge ist alles geschehen? Achte darauf, was schon vorher war.
+        items:
+          - Ben rollt gegen die Mülltonne.
+          - Ben sieht, dass das Licht kaputt ist.
+          - Ben sucht in der Werkzeugkiste eine Birne.
+          - Die Birne rollt Richtung Gully.
+          - Ben schraubt die Birne fest und fährt los.
+        hint: "„Am Morgen hatte er noch …“: Diese Form sagt, dass etwas schon vorher geschehen ist."
+        explanation: "Die Geschichte beginnt am Abend, aber die Mülltonne war schon am Morgen. „hatte … geklingelt“ zeigt das."
       - type: multiple-choice
         id: echte-schritte
         text: Welche Sätze sind Schritte der Handlung? Wähle alle.
