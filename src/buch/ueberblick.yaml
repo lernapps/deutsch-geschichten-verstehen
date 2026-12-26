@@ -5,38 +5,48 @@ scope: |
   Am Ende eines Buches gibt eine Treppe aus Kapiteln den Überblick, und Figurenkarten zeigen die Figuren und ihre
   Beziehungen. Die Vorlage für das eigene Buch wird nicht gespeichert.
 blocks:
+  - type: text
+    text: |
+      Du hast das Buch zu Ende gelesen, und jemand fragt: „Worum geht es, lohnt sich das?“ Wer dann jede Kleinigkeit
+      nacherzählt, langweilt, und wer nur „war gut“ sagt, hilft nicht. Du brauchst einen Überblick: das Wichtige und nicht
+      alles.
   - type: section
     id: einstieg
-    title: Alles auf einen Blick
+    title: Zwei Antworten
     blocks:
       - type: text
         text: |
-          Ich kann zu einem ganzen Buch einen Überblick über Handlung und Figuren geben.
+          **Kim:** „Da ist eine gelbe Jacke, ein Apfelbaum, eine Dose aus Blech, ein Schlüssel, ein zweiter Stock, ein
+          Kakao …“
+
+          **Toni:** „Ein Mädchen findet eine Dose, die einem brummigen Nachbarn gehört, und muss sich entscheiden, ob es sie
+          zurückgibt.“
       - type: single-choice
         id: ueberblick-was
-        text: Was gehört in einen Überblick über ein Buch?
+        text: Warum weißt du nach Tonis Antwort mehr über das Buch als nach Kims?
         options:
-          - text: Zu jedem Kapitel alle Namen und Gegenstände.
-            correct: false
-            info: Das sind Einzelheiten. Daraus sieht niemand, was geschieht.
-          - text: Die wichtigsten Ereignisse und die Figuren mit ihren Beziehungen.
+          - text: Toni nennt, wer etwas tut und welches Problem daraus entsteht.
             correct: true
-            info: Das genügt, um die Geschichte zu verstehen.
-          - text: Deine Meinung zu jedem Kapitel.
+            info: Daraus erkennst du die Handlung.
+          - text: Toni zählt mehr Einzelheiten aus den Kapiteln auf.
             correct: false
-            info: Deine Meinung gehört ins Lesetagebuch, nicht in den Überblick.
-        explanation: Ein Überblick wählt das Wichtige aus.
+            info: Kim zählt viel mehr Einzelheiten auf. Trotzdem weißt du nicht, was geschieht.
+          - text: Toni sagt, ob die Geschichte gut oder schlecht ist.
+            correct: false
+            info: Toni urteilt gar nicht. Sieh nach, wovon die Antwort spricht.
+        explanation: Ein Überblick wählt aus, was die Geschichte vorantreibt.
   - type: section
     id: erklaerung
-    title: Treppe und Karten
+    title: Auswählen mit Treppe und Karten
     blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Aus jedem Kapitel kommt **ein** Ereignis auf die Treppe. Zu jeder wichtigen Figur gehört eine Karte mit ihren
-              Beziehungen.
+      - type: text
+        text: |
+          Kim nennt Dinge, Toni nennt Handlung und Figuren. Genau das liefern dir deine beiden Werkzeuge. Legst du aus jedem
+          Kapitel **ein** Ereignis auf die Treppe, bleibt übrig, was die Geschichte vorantreibt. Die Karten der wichtigen
+          Figuren zeigen, wie sie zueinander stehen und wie sich das ändert. Für jemanden, der das Buch noch lesen will, lässt
+          du das Ende weg.
+
+          **Merke: In den Überblick gehören die wichtigen Figuren, ihr Verhältnis und die Ereignisse, die etwas verändern.**
   - type: section
     id: uebung
     title: Übung
@@ -194,19 +204,30 @@ blocks:
         explanation: Die Beziehung hat sich im Lauf des Buches verändert.
       - type: open-task
         id: ueberblick-schreiben
-        task: Gib in vier bis sechs Sätzen einen Überblick über „Die blaue Dose“. Nenne die wichtigen Figuren und das
-          Wichtigste, was passiert.
+        task: |
+          Die Bücherei deiner Schule sammelt Buchtipps auf Karten. Schreibe in vier bis fünf Sätzen einen Tipp zu „Die blaue
+          Dose“ für ein Kind, das das Buch noch nicht kennt. Es soll Lust bekommen, aber nicht erfahren, wie es ausgeht.
         points:
           - {
-              text: "Die wichtigsten Ereignisse stehen in der richtigen Reihenfolge.",
+              text: "Nela findet unter dem Apfelbaum eine Dose und versteckt sie, statt sie Herrn Brandt zu geben.",
               source: /buch/ueberblick/#erklaerung,
             }
-          - { text: "Nela und Herr Brandt werden genannt.", source: /figuren/karte/#erklaerung }
-          - { text: "Es sind eigene Sätze.", kind: form }
+          - {
+              text: "Herr Brandt gilt im Haus als unfreundlich. Darum ist es schwer, zu ihm zu gehen.",
+              source: /buch/ueberblick/#erklaerung,
+            }
+          - {
+              text: "Ich verrate nicht, was Herr Brandt nach der Rückgabe tut und was im Frühling geschieht.",
+              source: /buch/ueberblick/#erklaerung,
+            }
+          - {
+              text: "Eine offene Frage am Schluss macht neugierig, zum Beispiel wer „H.“ ist oder ob Nela sich traut.",
+              source: /buch/ueberblick/#erklaerung,
+            }
         solution: |
-          Zum Beispiel: Nela findet unter dem Apfelbaum eine Dose und versteckt sie. Ein Foto zeigt ihr, dass sie Herrn
-          Brandt gehört. Im Gewitter bringt sie sie zurück. Herr Brandt erzählt von seiner Frau Hanna. Im Frühling pflanzen
-          Nela, Ilyas und er zusammen die Samen.
+          „Nela findet unter dem alten Apfelbaum eine blaue Dose mit einem Schlüssel, Samen und einem Zettel. Weil Herr Brandt
+          im Haus als unfreundlich gilt, versteckt sie die Dose unter ihrem Bett. Doch dann entdeckt sie, dass sie ihr nicht
+          gehört. Traut sie sich, bei ihm zu klingeln?“
   - type: section
     id: dein-buch
     title: Für dein eigenes Buch

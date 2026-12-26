@@ -5,14 +5,16 @@ scope: |
   Eigenschaften und Wünsche stehen oft nicht wörtlich da. Man schließt sie aus dem, was eine Figur tut, sagt und denkt.
   Eine Lage wie „hungrig“ oder „müde“ ist keine Eigenschaft.
 blocks:
+  - type: text
+    text: |
+      Auf der Figurenkarte bleibt das Feld Eigenschaften oft leer, weil der Text kein Wort dafür nennt. In deiner Klasse ist es
+      genauso: Kaum jemand sagt „Ich bin ehrlich“. Du merkst es daran, was jemand tut.
   - type: section
     id: einstieg
     title: Was verrät, was jemand tut?
     blocks:
       - type: text
         text: |
-          Ich kann aus dem Handeln einer Figur auf ihre Eigenschaften und Wünsche schließen.
-
           „Noah findet auf dem Schulweg einen Geldschein. Er bringt ihn ins Sekretariat, obwohl er selbst gern ein Heft
           hätte.“
       - type: single-choice
@@ -31,24 +33,20 @@ blocks:
         explanation: Die Handlung zeigt die Eigenschaft, ohne dass das Wort dasteht.
   - type: section
     id: erklaerung
-    title: So schließt du
+    title: Warum „ehrlich“, obwohl es nicht dasteht
     blocks:
       - type: text
         text: |
-          Frage: **Was tut die Figur? Was würde sie anders machen, wenn sie anders wäre?**
+          Noah könnte den Schein behalten, und er hätte sogar einen Grund dafür: das Heft. Er bringt ihn trotzdem zurück.
+          Wer nicht ehrlich wäre, hätte anders gehandelt. So schließt du: **Was tut die Figur, und was hätte eine andere
+          getan?** Daraus ergibt sich auch, was sie will.
 
-          Noah bringt das Geld zurück, obwohl er es brauchen könnte. Deshalb ist er ehrlich.
+          Pass auf, was du eine Eigenschaft nennst. Eine **Eigenschaft** bleibt und zeigt sich auch an anderen Tagen. Eine
+          **Lage** wie hungrig, müde oder nass geht vorbei. Ein **Gefühl** ist, wie es einer Figur gerade geht: traurig,
+          froh, ängstlich. Man erkennt es oft daran, was der Körper tut. Darum reicht ein einzelner Moment selten: Wer einmal
+          laut wird, ist noch nicht unfreundlich.
 
-          Eine **Eigenschaft** bleibt: Sie zeigt sich auch an anderen Tagen. Eine **Lage** geht vorbei: hungrig, müde, nass.
-      - type: text
-        text: |
-          Ein **Gefühl** ist, wie es einer Figur gerade geht: traurig, froh, ängstlich. Man erkennt es oft daran, was der
-          Körper tut.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: Sag bei jedem Eigenschaftswort dazu, **welche Handlung** es zeigt.
+          **Merke: Sag zu jedem Eigenschaftswort, welche Handlung es zeigt.**
   - type: section
     id: uebung
     title: Übung
@@ -158,16 +156,29 @@ blocks:
                   to: 0
       - type: open-task
         id: wunsch-worte
-        task:
-          "Lies noch einmal „Am Fenster“. Was wünscht sich Tarek, und wie ist Ayse? Nenne zu beidem die Stelle und erkläre
-          mit eigenen Worten."
+        task: |
+          Lea hat diese Szene überflogen (ausgedacht) und schreibt dir: „Dieser Jakob ist total unfreundlich.“
+
+          Antworte Lea: Hat sie recht? Erkläre, warum Jakob gefaucht hat, und nenne eine Eigenschaft mit der Stelle, die sie zeigt.
+        material:
+          - type: text
+            text: |
+              „Lass das!“, fauchte Jakob, als Ida nach seiner Tasche griff. Er war blass und hatte seit dem Morgen kaum etwas
+              gesagt. In der Pause sah Ida, wie er einen verletzten Spatz aus der Tasche in einen Karton setzte und ihm vorsichtig
+              Wasser hinstellte. Dann schob er Ida den Karton hin. „Hältst du ihn mal? Aber leise.“
         points:
-          - { text: "Ein Wunsch von Tarek steht da, mit passender Stelle.", source: /figuren/eigenschaft/#erklaerung }
           - {
-              text: "Eine Eigenschaft von Ayse steht da, mit der Handlung, die sie zeigt.",
+              text: "Das „Lass das!“ allein reicht nicht: Jakob wollte den Spatz in der Tasche schützen.",
               source: /figuren/eigenschaft/#erklaerung,
             }
-          - { text: "Es sind eigene Worte, kein Abschreiben.", kind: form }
+          - {
+              text: "Gegen „unfreundlich“ spricht die zweite Stelle: Er setzt den Spatz in den Karton und stellt ihm Wasser hin.",
+              source: /figuren/eigenschaft/#erklaerung,
+            }
+          - {
+              text: "Eine Eigenschaft dazu ist fürsorglich oder hilfsbereit, belegt mit dem, was er für den Vogel tut.",
+              source: /figuren/eigenschaft/#erklaerung,
+            }
         solution: |
-          Zum Beispiel: Tarek will wieder mitspielen. Er sagt: „Nächste Woche bin ich wieder dabei.“ Ayse ist eine
-          aufmerksame Freundin, denn sie kommt mit einem Kartenspiel, weil er nicht hinaus kann.
+          „Ich glaube, du hast nicht recht. Jakob faucht nur, weil Ida an die Tasche will, und darin sitzt ein verletzter Spatz.
+          Danach setzt er ihn in einen Karton und stellt ihm vorsichtig Wasser hin. Das zeigt, dass er fürsorglich ist.“

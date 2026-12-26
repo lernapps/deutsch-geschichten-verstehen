@@ -5,14 +5,16 @@ scope: |
   Zur Handlung gehören Ort, Zeit und Figuren. Sie stehen oft nicht wörtlich da und werden aus Hinweisen erschlossen. Die
   Hauptfigur erlebt das Wichtige; um sie dreht sich die Geschichte. Nebenfiguren sind daneben.
 blocks:
+  - type: text
+    text: |
+      Die Treppe zeigt dir, was geschieht. Beim Lesen willst du dir aber auch alles vorstellen: Wo bin ich, wann ist das, und
+      um wen geht es? Viele Geschichten sagen das nicht geradeheraus. Dann musst du es selbst herausfinden.
   - type: section
     id: einstieg
     title: Wo und wann?
     blocks:
       - type: text
         text: |
-          Ich kann herausfinden (erschließen), wo und wann eine Geschichte spielt und wer die Hauptfigur ist.
-
           „Der letzte Bus war längst weg. Die Verkäuferin wischte schon die Theke ab, und im Regal
           standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
       - type: single-choice
@@ -31,24 +33,19 @@ blocks:
         explanation: Den Ort erkennst du hier an Dingen, die darin stehen.
   - type: section
     id: erklaerung
-    title: Der Fuß der Treppe
+    title: Woher du weißt, wo Jule ist
     blocks:
       - type: text
         text: |
-          Die Handlungstreppe kennst du schon. Unten an ihr, am **Fuß**, stehen drei Fragen: **Wo? Wann? Wer?**
+          Das Wort „Bäckerei“ steht nirgends. Die Theke, die Verkäuferin und die Brötchen verraten den Ort. Dass der letzte
+          Bus längst weg ist und geputzt wird, spricht für den späten Tag. Solche Stellen heißen **Hinweise**: etwas, das man
+          sieht, hört, riecht oder das Leute gerade tun. Aus ihnen **erschließt** du, was nicht dasteht.
 
-          Ort und Zeit stehen oft nicht direkt da. Du erschließt sie aus **Hinweisen**: Was sieht man? Was machen die
-          Leute? Welches Licht, welche Geräusche? „Die Laternen gingen an“ heißt zum Beispiel: Es wird dunkel, es ist Abend.
+          Ort, Zeit und Figuren bilden den **Fuß** der Handlungstreppe, denn ohne sie hängen die Schritte in der Luft. Bei
+          den Figuren ist Jule die, um die es geht: Sie will etwas, und die Geschichte folgt ihr. Die Verkäuferin ist eine
+          **Nebenfigur**, sie kommt dazu, hilft oder stört.
 
-          Die **Hauptfigur** ist die Figur, um die es vor allem geht. Sie will etwas, und die Geschichte folgt ihr.
-          **Nebenfiguren** kommen dazu, helfen oder stören.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              - Ort und Zeit: Suche den Hinweis, der es verrät.
-              - Hauptfigur: Frage „Um wen geht es vor allem?“, nicht „Wer redet zuerst?“
+          **Merke: Nenne zu Ort und Zeit immer den Hinweis. Die Hauptfigur ist nicht einfach die, die zuerst redet.**
       - type: definition
         term: Hauptfigur
         explanation: Die Figur, um die es in einer Geschichte vor allem geht.
@@ -283,19 +280,31 @@ blocks:
                   Frau Demir: neben
       - type: open-task
         id: fuss-eigen
-        task:
-          Schreibe den Anfang einer Geschichte in zwei bis drei Sätzen. Verrate Ort und Zeit nur durch Hinweise. Schreibe
-          darunter, wo und wann sie spielt und wer die Hauptfigur ist.
+        task: |
+          Euer Lesekreis druckt eine Geschichte. Nele soll das Bild dazu zeichnen und fragt dich: „Wo und wann spielt das, und
+          wen zeichne ich groß in die Mitte?“ Das ist der Anfang (ausgedacht):
+
+          Antworte Nele und nenne zu jeder Angabe den Hinweis, der sie verrät.
+        material:
+          - type: text
+            text: |
+              „Noch ein Ball, dann ist Schluss!“, rief die Trainerin. Pia wrang ihr Trikot aus. Hinter den hohen Fenstern war es
+              schwarz, nur die Lampen am Parkplatz brannten. Oben auf der Tribüne gähnte ihr Vater und sah auf die Uhr. Pia
+              wollte diesen einen Punkt unbedingt noch holen.
         points:
           - {
-              text: "Ort und Zeit stehen nicht wörtlich im Anfang, man erkennt sie an Hinweisen.",
+              text: "Ort: eine Sporthalle. Das verraten Trainerin, Trikot, Tribüne und die hohen Fenster.",
               source: /handlung/ort-zeit-figuren/#erklaerung,
             }
           - {
-              text: "Die Hauptfigur ist die Figur, um die es vor allem geht.",
+              text: "Zeit: am Abend. Draußen ist es schwarz, die Lampen brennen, und der Vater gähnt.",
               source: /handlung/ort-zeit-figuren/#erklaerung,
             }
-          - { text: Die Sätze sind vollständig., kind: form }
+          - {
+              text: "In die Mitte kommt Pia: Die Geschichte folgt ihr, und sie will etwas. Die Trainerin redet nur zuerst.",
+              source: /handlung/ort-zeit-figuren/#erklaerung,
+            }
         solution: |
-          Zum Beispiel: „Die Laternen gingen an. Zwischen den Regalen suchte Ayla ihre Mutter, während die Verkäufer die Kisten
-          stapelten.“ Ort: ein Supermarkt. Zeit: Abend. Hauptfigur: Ayla.
+          „Zeichne eine Sporthalle: Es gibt eine Trainerin, ein Trikot, eine Tribüne und hohe Fenster. Es ist Abend, denn hinter
+          den Fenstern ist es schwarz, die Lampen brennen und der Vater gähnt. In die Mitte gehört Pia, weil die Geschichte ihr
+          folgt und sie den Punkt holen will. Die Trainerin ruft zwar zuerst, ist aber eine Nebenfigur.“

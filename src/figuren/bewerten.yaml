@@ -5,14 +5,16 @@ scope: |
   Ein Urteil sagt, ob man ein Verhalten richtig oder falsch findet. Es wird mit einer Textstelle begründet. Die Meinung
   selbst ist nicht richtig oder falsch, aber der Beleg muss zum Urteil passen.
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt sagen, wie eine Figur ist. Oft willst du mehr sagen: ob richtig war, was sie getan hat. Darüber streitet
+      man auch auf dem Pausenhof, und überzeugen kann nur, wer zeigt, worauf sich das Urteil stützt.
   - type: section
     id: einstieg
     title: Richtig oder falsch?
     blocks:
       - type: text
         text: |
-          Ich kann ein Urteil über das Verhalten einer Figur fällen und mit dem Text begründen.
-
           **Das geliehene Buch**
 
           Jonas hatte sich Aylins Buch ausgeliehen. Beim Lesen lief ihm Saft über die Seiten. Er legte das Buch in den Ranzen,
@@ -33,31 +35,20 @@ blocks:
         explanation: Ein Beleg zeigt, was die Figur tut oder sagt, worauf sich das Urteil bezieht.
   - type: section
     id: erklaerung
-    title: Urteil, weil, Stelle
+    title: Warum gerade dieser Satz
     blocks:
       - type: text
         text: |
-          Ein gutes Urteil hat drei Teile:
+          „Jonas hatte sich das Buch ausgeliehen“ sagt nichts darüber, ob er falsch handelt, Leihen ist in Ordnung. Erst
+          „Ich habe es noch nicht fertig“ zeigt, dass er den Schaden verschweigt. So wird aus einer Meinung ein Urteil, dem
+          andere folgen können: „Ich finde es falsch, dass Jonas nichts sagt, **weil** Aylin ein Recht darauf hat, es zu
+          wissen. Im Text steht: ‚Er legte das Buch in den Ranzen, ohne etwas zu sagen.‘“
 
-          1. **Urteil:** „Ich finde es falsch, dass …“
-          2. **Begründung:** „…, weil …“
-          3. **Beleg:** die Stelle im Text, die zeigt, was die Figur **tut** oder sagt.
+          Die **Begründung** sagt, warum du so urteilst, zum Beispiel wem es schadet oder nützt. Der **Beleg** ist die Stelle,
+          die zeigt, was die Figur tut oder sagt. Du darfst auch anders urteilen, etwa „Ich kann verstehen, dass er Angst
+          hat“. Dann brauchst du ebenfalls eine Stelle.
 
-          Die Begründung sagt, **warum** du so urteilst. Der Beleg zeigt, **worauf** du dich beziehst.
-      - type: example
-        title: Beispiel
-        blocks:
-          - type: text
-            text: |
-              „Ich finde es falsch, dass Jonas nichts sagt, weil Aylin ein Recht darauf hat, es zu wissen. Im Text steht: ‚Er
-              legte das Buch in den Ranzen, ohne etwas zu sagen.‘“
-
-              Du darfst auch anders urteilen, etwa: „Ich kann verstehen, dass er Angst hat.“ Aber auch dann brauchst du eine Stelle.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: Ohne Stelle ist es nur eine Meinung. Frage „Wo steht das?“
+          **Merke: Zu jedem Urteil gehören ein Grund und eine Stelle. Frag dich: „Wo steht das?“**
   - type: section
     id: uebung
     title: Übung
@@ -230,23 +221,31 @@ blocks:
             correct: true
             info: Sie behält etwas, das ihr nicht gehört, ohne zu fragen.
         explanation: An der Treppe sieht man, dass Sofia erst falsch und dann richtig handelt.
-      - type: text
-        text: |
-          **Der versteckte Keks:** Malik aß heimlich den letzten Keks. Als seine Schwester Lina danach suchte, zeigte er auf den
-          Hund. Lina schimpfte mit dem Hund. Malik sah zu Boden.
       - type: open-task
         id: eigenes-urteil
-        task:
-          Schreibe dein Urteil über Maliks Verhalten. Beginne mit „Ich finde es …, dass …, weil …“ und nenne eine Stelle aus
-          dem Text.
+        task: |
+          In eurer Lesegruppe schreibt jemand nach dieser Geschichte (ausgedacht): „Moritz ist einfach gemein.“
+
+          Antworte in der Gruppe: Was findest du an seinem Verhalten falsch oder richtig? Und stimmt „einfach gemein“?
+        material:
+          - type: text
+            text: |
+              Moritz aß heimlich den letzten Keks. Als seine Schwester Lina danach suchte, zeigte er auf den Hund. Lina schimpfte
+              mit dem Hund. Moritz sah zu Boden. Vor dem Schlafen sagte er leise: „Der Hund war es nicht.“
         points:
           - {
-              text: "Das Urteil ist klar, richtig oder falsch oder etwas dazwischen.",
+              text: "Falsch ist, dass er auf den Hund zeigt („zeigte er auf den Hund“), weil der Hund dafür Schimpfe bekommt.",
               source: /figuren/bewerten/#erklaerung,
             }
-          - { text: "Mit „weil“ steht eine Begründung dabei.", source: /figuren/bewerten/#erklaerung }
-          - { text: "Eine Stelle aus dem Text belegt das Urteil.", source: /figuren/bewerten/#erklaerung }
-          - { text: "Die Sätze sind vollständig.", kind: form }
+          - {
+              text: "Gegen „einfach gemein“ spricht, dass er zu Boden sieht: Es ist ihm offenbar nicht egal.",
+              source: /figuren/bewerten/#erklaerung,
+            }
+          - {
+              text: "Am Ende gibt er zu: „Der Hund war es nicht.“ Das macht einen Teil wieder gut.",
+              source: /figuren/bewerten/#erklaerung,
+            }
         solution: |
-          Zum Beispiel: Ich finde es falsch, dass Malik auf den Hund zeigt, weil der Hund nichts dafür kann. Im Text steht:
-          „Als seine Schwester Lina danach suchte, zeigte er auf den Hund.“
+          „Ich finde es falsch, dass Moritz auf den Hund zeigt, weil der Hund ausgeschimpft wird, obwohl er nichts getan hat.
+          ‚Einfach gemein‘ finde ich aber zu hart: Moritz sieht zu Boden, es ist ihm also nicht egal. Und später sagt er: ‚Der
+          Hund war es nicht.‘ Damit beginnt er, es wieder gutzumachen.“

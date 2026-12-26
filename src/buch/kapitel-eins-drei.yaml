@@ -5,40 +5,45 @@ scope: |
   Ein ganzes Buch wird Kapitel für Kapitel gelesen. Nach jedem Kapitel hält man das wichtigste Ereignis fest und sammelt,
   was man über die Figuren erfährt.
 blocks:
+  - type: text
+    text: |
+      Bisher waren die Geschichten so kurz, dass du sie auf einmal überblicken konntest. Ein Buch liest du über Tage, und am
+      Montag weißt du vielleicht nicht mehr, was am Freitag geschah. Dafür brauchst du, was du geübt hast: die Treppe und die
+      Figurenkarte, Kapitel für Kapitel.
   - type: section
     id: einstieg
-    title: Die blaue Dose
+    title: Ein Zettel in einer Dose
     blocks:
       - type: text
         text: |
-          Ich kann ein Buch Kapitel für Kapitel lesen und das Wichtige festhalten.
-
-          **Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln.
+          **Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln. Am Anfang findet ein Mädchen unter einem Baum eine Dose.
+          Darin liegen ein Schlüssel, Samen und ein Zettel: „Für später. H.“
       - type: single-choice
         id: vermutung
-        text: Was hilft dir beim Lesen eines langen Buches am meisten?
+        text: Was kannst du aus dem Zettel schon sicher schließen?
         options:
-          - text: Nach jedem Kapitel kurz festhalten, was passiert ist.
+          - text: Jemand hat die Sachen absichtlich aufgehoben.
             correct: true
-            info: So verlierst du den Faden nicht und kannst später nachschlagen.
-          - text: Alle Namen und Gegenstände eines Kapitels abschreiben.
+            info: "„Für später“ sagt, dass jemand sie noch brauchen wollte."
+          - text: Die Dose gehört jetzt dem Mädchen.
             correct: false
-            info: Abschreiben dauert lang, und du erkennst nicht, was wichtig ist.
-          - text: Erst am Ende überlegen, worum es ging.
+            info: Gefunden ist nicht geschenkt. Der Zettel ist nicht an sie gerichtet.
+          - text: Ein Kind hat die Dose beim Spielen verloren.
             correct: false
-            info: Am Ende hast du viele Einzelheiten vergessen.
-        explanation: Kapitel für Kapitel festhalten hilft bei jedem langen Buch.
+            info: Verlorenes trägt selten eine Nachricht „Für später“.
+        explanation: Wer „H.“ ist, weißt du noch nicht. Solche offenen Fragen ziehen dich durch ein Buch.
   - type: section
     id: erklaerung
-    title: So liest du mit
+    title: So verlierst du den Faden nicht
     blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Nach jedem Kapitel: **Was ist das wichtigste Ereignis?** Was erfahre ich Neues über eine Figur? Welche Frage
-              habe ich? Du kannst beim Lesen Stellen markieren.
+      - type: text
+        text: |
+          Der Zettel stellt eine Frage, deren Antwort erst später kommt. Bis dahin musst du dir manches merken. Halte deshalb
+          nach jedem Kapitel dreierlei fest: das Ereignis, das etwas verändert, denn das kommt auf die Treppe; etwas Neues
+          über eine Figur, denn das kommt auf ihre Karte; und eine Frage, die noch offen ist. Stellen, die du wiederfinden
+          willst, kannst du beim Lesen markieren.
+
+          **Merke: Nach jedem Kapitel ein Ereignis, etwas über eine Figur und eine Frage.**
   - type: section
     id: lesen
     title: Lesen
@@ -241,12 +246,23 @@ blocks:
                   - s3
       - type: open-task
         id: vermute-weiter
-        task:
-          Was wird Nela jetzt tun? Schreibe zwei bis drei Sätze und nenne eine Stelle aus Kapitel 3, die deine Vermutung
-          stützt.
+        task: |
+          Nach Kapitel 3 schreibt dir jemand aus deiner Klasse: „Das ist doch nur alter Kram. Nela soll die Dose einfach
+          behalten.“ Antworte mit dem, was du seit Kapitel 3 weißt. Nenne auch, wer „H.“ sein könnte und woran du das siehst.
         points:
-          - { text: "Die Vermutung passt zu dem, was bisher geschah.", source: /buch/kapitel-eins-drei/#lesen }
-          - { text: "Eine Stelle aus Kapitel 3 wird genannt.", source: /buch/kapitel-eins-drei/#lesen }
-          - { text: "Die Sätze sind vollständig.", kind: form }
+          - {
+              text: "Auf dem Foto pflanzen Herr Brandt und eine Frau lachend einen jungen Baum.",
+              source: /buch/kapitel-eins-drei/#lesen,
+            }
+          - {
+              text: "Auf der Rückseite steht „Hanna und ich, unser Apfelbaum“: Das „H.“ auf dem Zettel passt zu Hanna.",
+              source: /buch/kapitel-eins-drei/#lesen,
+            }
+          - {
+              text: "Nela soll die Dose Herrn Brandt geben: Sie hängt mit ihm und Hanna zusammen und gehört nicht Nela.",
+              source: /buch/kapitel-eins-drei/#lesen,
+            }
         solution: |
-          Zum Beispiel: Ich glaube, Nela gibt die Dose zurück, denn im Text steht: „Die Dose gehörte nicht ihr.“
+          „Das ist nicht irgendein Kram. Unter der Samentüte lag ein Foto: Herr Brandt pflanzt mit einer Frau den Baum. Hinten
+          steht ‚Hanna und ich, unser Apfelbaum‘, also ist ‚H.‘ wahrscheinlich Hanna. Die Dose hat mit Herrn Brandt zu tun und
+          gehört nicht Nela. Sie sollte sie ihm geben, auch wenn sie sich vor ihm fürchtet.“

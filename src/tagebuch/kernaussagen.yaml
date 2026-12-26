@@ -6,6 +6,9 @@ scope: |
 blocks:
   - type: text
     text: |
+      Du hast ein ganzes Buch gelesen. Willst du dir beim nächsten Buch merken, was passiert ist, schreibst du ein paar
+      Notizen. Damit daraus kein seitenlanges Abschreiben wird, musst du kurz sagen können, worum es geht.
+
       Kannst du das schon? Ich kann nach dem Lesen die wichtigsten Aussagen eines Textes in eigenen Worten wiedergeben.
 
       Ein Lesetagebuch ist ein Heft, in dem du beim Lesen eines Buches Notizen machst. Dafür schreibst du in eigenen Worten auf, was passiert ist. Du schreibst nicht ab und lässt

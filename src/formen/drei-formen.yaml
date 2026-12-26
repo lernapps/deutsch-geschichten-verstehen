@@ -5,14 +5,17 @@ scope: |
   Erzählungen (Epik) haben eine Erzählstimme und Fließtext. Gedichte (Lyrik) sind in Verse und oft in Strophen geteilt,
   oft, aber nicht immer mit Reim. Theaterstücke (Dramatik) bestehen aus Figurenrede mit Namen davor und Regieanweisungen.
 blocks:
+  - type: text
+    text: |
+      Bisher ging es darum, was ein Text will. Jetzt geht es darum, wie er gebaut ist. Das brauchst du, sobald du etwas
+      auswählst: Sucht deine Gruppe für einen Theaterabend etwas zum Spielen mit verteilten Rollen, taugt nicht jeder Text,
+      in dem jemand spricht.
   - type: section
     id: einstieg
     title: Dreimal derselbe Inhalt
     blocks:
       - type: text
         text: |
-          Ich kann eine Erzählung, ein Gedicht und ein Theaterstück an ihren Merkmalen unterscheiden.
-
           **A**
           Die Schnecke kroch zum Briefkasten und spähte hinein. Da lag, rund und gelb, der Mond. Sie konnte es kaum glauben.
 
@@ -41,42 +44,27 @@ blocks:
         explanation: Ein Vers ist eine Zeile eines Gedichts. Er endet dort, wo der Dichter ihn enden lässt.
   - type: section
     id: erklaerung
-    title: Die drei Großformen
+    title: Ein Mond, drei Bauweisen
     blocks:
+      - type: text
+        text: |
+          Alle drei Texte handeln von einer Schnecke und dem Mond im Briefkasten. Sie unterscheiden sich nicht im Inhalt,
+          sondern in der Bauweise. In A berichtet jemand, was die Schnecke tut und denkt. In B endet jede Zeile an einer
+          festen Stelle, auch wenn auf der Seite noch Platz wäre. In C erzählt niemand: Die Figuren reden selbst, vor jeder
+          Rede steht der Name, und in Klammern steht, wie man sie spielt. Diese drei Bauweisen heißen Epik, Lyrik und
+          Dramatik.
+
+          **Merke: Frag nacheinander: Erzählt jemand? Stehen Namen vor der Rede? Ist der Text in Verse geteilt? Ein Reim oder
+          wörtliche Rede allein entscheiden nichts.**
       - type: definition
         term: Epik
-        explanation: Die erzählenden Texte, zum Beispiel Erzählung und Roman. Eine Erzählstimme berichtet in Fließtext.
+        explanation: Die erzählenden Texte, zum Beispiel Erzählung und Roman.
       - type: definition
         term: Lyrik
-        explanation: Die Gedichte. Sie sind in Verse geteilt, oft auch in Strophen (Abschnitte), oft mit Reim.
+        explanation: Die Gedichte. Ihre Zeilen heißen Verse, Abschnitte aus Versen heißen Strophen.
       - type: definition
         term: Dramatik
-        explanation:
-          "Die Theaterstücke. Vor jeder Rede steht, wer spricht. Regieanweisungen, meist in Klammern, sagen, wie
-          gespielt wird."
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Frage nacheinander: **Erzählt jemand? Sprechen die Figuren selbst mit Namen davor? Ist der Text in Verse
-              geteilt?** Ein Reim allein entscheidet nichts: Gedichte reimen sich nicht immer. Wörtliche Rede in Anführungszeichen
-              macht noch kein Theaterstück.
-      - type: single-choice
-        id: woertliche-rede
-        text: |
-          „‚Ich komme gleich‘, rief Opa und suchte seine Brille.“ Zu welcher Form gehört der Satz am ehesten?
-        options:
-          - text: Zur Dramatik, denn jemand spricht.
-            correct: false
-            info: In einem Theaterstück steht der Name vor der Rede, und niemand erzählt nebenher.
-          - text: Zur Lyrik, denn es gibt Anführungszeichen.
-            correct: false
-            info: Anführungszeichen haben nichts mit Versen zu tun.
-          - text: Zur Epik, denn jemand erzählt, was Opa tut.
-            correct: true
-            info: "„rief Opa und suchte“ berichtet jemand von außen."
-        explanation: Wörtliche Rede gibt es auch in Erzählungen.
+        explanation: "Die Theaterstücke. Ihre Spielhinweise, meist in Klammern, heißen Regieanweisungen."
   - type: section
     id: gedichte
     title: Zwei Gedichte
@@ -124,6 +112,21 @@ blocks:
     blocks:
       - type: text
         text: Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen stammen von Christian Morgenstern.
+      - type: single-choice
+        id: woertliche-rede
+        text: |
+          „‚Ich komme gleich‘, rief Opa und suchte seine Brille.“ Zu welcher Form gehört der Satz am ehesten?
+        options:
+          - text: Zur Dramatik, denn jemand spricht.
+            correct: false
+            info: In einem Theaterstück steht der Name vor der Rede, und niemand erzählt nebenher.
+          - text: Zur Lyrik, denn es gibt Anführungszeichen.
+            correct: false
+            info: Anführungszeichen haben nichts mit Versen zu tun.
+          - text: Zur Epik, denn jemand erzählt, was Opa tut.
+            correct: true
+            info: "„rief Opa und suchte“ berichtet jemand von außen."
+        explanation: Wörtliche Rede gibt es auch in Erzählungen.
       - type: vue-component
         id: sortieren-formen
         component: Sortieren
@@ -174,17 +177,30 @@ blocks:
       - type: open-task
         id: eigene-form
         task: |
-          Nimm den Satz „Eine Ente verliert im Regen ihren Hut.“ und mache daraus ein kurzes Theaterstück mit zwei Figuren oder
-          ein Gedicht mit vier Versen.
+          Für den Theaterabend gibt dir Ben sein „Theaterstück“ (ausgedacht):
+
+          Erkläre Ben, warum das noch kein Theaterstück ist, und schreibe die Stelle so um, dass zwei Kinder sie spielen können.
+        material:
+          - type: text
+            text: |
+              „Hast du meinen Hut gesehen?“, fragte die Ente. Der Frosch zuckte mit den Schultern. „Frag doch die Schnecke“,
+              sagte er und tauchte ab. Die Ente watschelte los.
         points:
           - {
-              text: "Beim Theaterstück stehen Namen vor der Rede, beim Gedicht Verse untereinander.",
+              text: "Hier erzählt jemand, was Ente und Frosch tun. Es ist eine Erzählung, auch wenn die Figuren sprechen.",
               source: /formen/drei-formen/#erklaerung,
             }
-          - { text: "Der Inhalt aus dem Satz ist noch erkennbar.", source: /formen/drei-formen/#einstieg }
-          - { text: "Satzzeichen sind gesetzt.", kind: form }
+          - {
+              text: "Vor jeder Rede steht jetzt ENTE oder FROSCH. „fragte die Ente“ und „sagte er“ sind weg.",
+              source: /formen/drei-formen/#erklaerung,
+            }
+          - {
+              text: "Schulterzucken, Abtauchen und Loswatscheln stehen als Regieanweisungen in Klammern.",
+              source: /formen/drei-formen/#erklaerung,
+            }
         solution: |
-          Ein Beispiel als Theaterstück:
+          „Ben, bei dir erzählt noch jemand, was passiert, darum ist es eine Erzählung. So kann man es spielen:
 
-          ENTE (erschrocken): Mein Hut! Er schwimmt davon!\
-          FROSCH: Ich hole ihn, wenn du mir ein Lied singst.
+          ENTE: Hast du meinen Hut gesehen?\
+          FROSCH (zuckt mit den Schultern): Frag doch die Schnecke. (Er taucht ab.)\
+          (Die Ente watschelt los.)“

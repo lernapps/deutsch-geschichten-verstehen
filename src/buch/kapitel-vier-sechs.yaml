@@ -4,15 +4,17 @@ competencies: [jugendbuch-lesen]
 scope: |
   Die zweite Hälfte des Übungsbuchs: Höhepunkt und Auflösung. Der Höhepunkt ist der Moment mit der größten Spannung.
 blocks:
+  - type: text
+    text: |
+      Seit Kapitel 3 weißt du, wem die Dose gehört, und Nela weiß es auch. Jetzt kommt der Teil eines Buches, bei dem man nicht
+      gern aufhört. Achte darauf, an welcher Stelle es dir so geht, und ob die Figuren am Ende noch so sind wie am Anfang.
   - type: section
     id: einstieg
     title: Wie geht es weiter?
     blocks:
       - type: text
         text: |
-          Ich kann erkennen, wo eine lange Geschichte am spannendsten ist und wie sie sich löst.
-
-          Du weißt jetzt: Die Dose gehört Herrn Brandt.
+          Nela hat die Dose noch unter ihrem Bett. Über Herrn Brandt sagen alle im Haus, er sei unfreundlich.
       - type: single-choice
         id: erinnern
         text: Warum fällt es Nela schwer, die Dose zurückzubringen?
@@ -29,15 +31,16 @@ blocks:
         explanation: Die Gründe stehen in den ersten drei Kapiteln.
   - type: section
     id: erklaerung
-    title: Höhepunkt und Auflösung
+    title: Warum du weiterlesen willst
     blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Der **Höhepunkt** ist der Moment, in dem noch offen ist, wie es ausgeht. Danach kommt die **Auflösung**: Die
-              Fragen werden beantwortet.
+      - type: text
+        text: |
+          Nela hat zwei Gründe zu zögern, und du weißt nicht, wie Herr Brandt sie empfangen wird. Solange so eine Frage offen
+          ist, steigt die Spannung. Die Stelle, an der sie am größten ist, kennst du von der Treppe: der **Höhepunkt**.
+          Danach werden die Fragen nach und nach beantwortet. Diesen Teil nennt man **Auflösung**. Oft erfährst du dabei auch,
+          dass eine Figur anders ist, als man am Anfang dachte.
+
+          **Merke: Vor dem Höhepunkt ist offen, wie es ausgeht. Die Auflösung beantwortet, was offen war.**
   - type: section
     id: lesen
     title: Lesen
@@ -258,13 +261,23 @@ blocks:
         explanation: Die Auflösung beantwortet, was bis zum Höhepunkt offen war.
       - type: open-task
         id: brief-deutung
-        task:
-          "Erkläre in zwei bis drei Sätzen, was Hanna mit „Pflanz sie im Frühling, und nicht allein“ wohl gemeint hat. Nenne
-          eine Stelle aus der Geschichte, die deine Erklärung stützt."
+        task: |
+          In eurem Lesekreis sagt jemand: „Herr Brandt ist von Anfang bis Ende ein Griesgram.“ Stimmt das? Antworte mit Stellen
+          aus dem ganzen Buch.
         points:
-          - { text: "Die Erklärung passt zu Herrn Brandts Alleinsein.", source: /buch/kapitel-vier-sechs/#lesen }
-          - { text: "Eine Stelle aus der Geschichte wird genannt.", source: /buch/kapitel-vier-sechs/#lesen }
-          - { text: "Die Sätze sind vollständig.", kind: form }
+          - {
+              text: "Am Anfang passt es: Er grüßt nie, schimpft über jeden Ball oder öffnet nur einen Spalt und brummt.",
+              source: /buch/kapitel-vier-sechs/#lesen,
+            }
+          - {
+              text: "Dann ändert sich etwas: Er macht die Tür ganz auf, kocht Kakao und erzählt Nela von Hanna.",
+              source: /buch/kapitel-vier-sechs/#lesen,
+            }
+          - {
+              text: "„Bis Ende“ stimmt nicht: Er holt Nela und Ilyas zum Pflanzen und lächelt.",
+              source: /buch/kapitel-vier-sechs/#lesen,
+            }
         solution: |
-          Zum Beispiel: Hanna wollte, dass ihr Mann nicht einsam bleibt. Er soll die Samen mit anderen pflanzen. In Kapitel 6
-          holt er Nela und Ilyas dazu.
+          „Am Anfang stimmt es: Er schimpft über jeden Ball und öffnet Nela nur einen Spalt. Als er die Dose sieht, macht er die
+          Tür ganz auf, kocht Kakao und erzählt von seiner Frau Hanna. Im Frühling holt er Nela und Ilyas, pflanzt mit ihnen die
+          Samen und lächelt. Ein Griesgram bis zum Schluss ist er also nicht.“

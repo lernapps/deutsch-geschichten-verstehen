@@ -5,14 +5,17 @@ scope: |
   Ein Sachtext berichtet über Wirkliches, das man nachprüfen kann. Ein erzählender Text erzählt, was eine Figur erlebt, und ist oft
   erfunden, auch wenn echte Orte darin vorkommen. Die Briefform sagt darüber nichts.
 blocks:
+  - type: text
+    text: |
+      Stell dir vor, du suchst für ein Referat etwas über Igel. Du findest einen Text, in dem ein Igel gähnt und redet.
+      Darfst du das in dein Referat schreiben? Bevor du eine Geschichte genauer untersuchst, musst du merken, ob ein Text von
+      unserer Welt berichtet oder etwas erfindet.
   - type: section
     id: einstieg
     title: Zweimal ein Igel
     blocks:
       - type: text
         text: |
-          Ich kann sagen, ob ein Text von der wirklichen Welt berichtet oder etwas Erfundenes erzählt.
-
           **Text A:** Igel halten von etwa November bis März Winterschlaf. Dabei sinkt ihre Körpertemperatur stark, und sie
           leben von ihrem Fett.
 
@@ -34,34 +37,24 @@ blocks:
         explanation: Text A ist ein Sachtext. Text B erzählt, was eine erfundene Figur sagt und tut.
   - type: section
     id: erklaerung
-    title: Sachtext und erzählender Text
+    title: Was die beiden Igeltexte trennt
     blocks:
       - type: text
         text: |
-          Ein **Sachtext** berichtet über die wirkliche Welt. Du kannst seine Angaben nachprüfen.
+          Beide Texte handeln von einem Igel. In Text A steht, wann Igel schlafen und wovon sie dann leben. Das kannst du
+          in einem Buch nachschlagen oder bei einer Fachstelle erfragen. In Text B gähnt Stups und spricht. Stups gibt es
+          nur in diesem Text: Er ist eine **Figur**, also ein Mensch, Tier oder Ding, das in einer Geschichte etwas erlebt.
+          Text B ist ein erzählender Text.
 
-          Ein **erzählender Text** erzählt, was eine Figur erlebt. Oft ist das erfunden. Dinge wie ein sprechender
-          Igel können darin geschehen.
+          Lass dich nicht täuschen: „Am Hamburger Hafen fragte die Möwe Frieda den alten Kran, ob er sich nie langweile.“
+          Den Hafen gibt es wirklich, die redende Möwe nicht. Ein echter Ort, ein echter Name oder die Form eines Briefs
+          machen eine Geschichte nicht wahr. Umgekehrt kann ein Sachtext Fehler enthalten: Dass man etwas nachprüfen kann,
+          heißt noch nicht, dass es stimmt.
+
+          **Merke: Frag, ob du die Angaben in der Wirklichkeit nachprüfen kannst oder ob es die Figur nur im Text gibt.**
       - type: definition
         term: Sachtext
         explanation: Ein Text über die wirkliche Welt, dessen Angaben man nachprüfen kann.
-      - type: example
-        title: Achtung, Falle
-        blocks:
-          - type: text
-            text: |
-              „Am Hamburger Hafen fragte die Möwe Frieda den alten Kran, ob er sich nie langweile.“
-
-              Den Hamburger Hafen gibt es wirklich. Trotzdem ist der Text erfunden: Eine Möwe spricht nicht. **Ein echter
-              Ort macht eine Geschichte nicht wahr.**
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              - Eine **Figur** ist ein Mensch, Tier oder Ding, das in einer Geschichte etwas erlebt.
-              - Frage: „Kann ich das nachprüfen?“ und „Gibt es diese Figur nur im Text?“
-              - Ein echter Ort, ein echter Name oder ein Brief machen einen Text noch nicht zu einem Sachtext.
   - type: section
     id: uebung
     title: Übung
@@ -135,13 +128,30 @@ blocks:
         explanation: Nachprüfbar ist, was man beobachten oder in einer verlässlichen Quelle nachsehen kann.
       - type: open-task
         id: eigene-saetze
-        task: Schreibe zu einem Tier deiner Wahl zwei Sätze. Der erste gehört in einen Sachtext, der zweite in eine Geschichte.
-        points:
-          - { text: "Der erste Satz lässt sich nachprüfen.", source: /text/erfunden/#erklaerung }
-          - { text: "Der zweite Satz erzählt etwas Erfundenes über das Tier.", source: /text/erfunden/#erklaerung }
-          - { text: "Beide Sätze haben Satzzeichen am Ende.", kind: form }
-        solution: |
-          Zum Beispiel:
+        task: |
+          Luca schreibt für die Schülerzeitung. Er schickt dir diesen Text (ausgedacht) und fragt: „Kann ich das so als
+          Bericht drucken?“
 
-          1. Eine Schnecke trägt ein Haus aus Kalk auf dem Rücken.
-          2. Die Schnecke Berta zog an diesem Morgen lieber wieder ins Bett.
+          Antworte Luca in drei bis fünf Sätzen: Was darf in den Bericht, was nicht, und was sollte er vorher prüfen?
+        material:
+          - type: text
+            text: |
+              Seit Montag steht im Schulgarten eine neue Regentonne. Sie fasst 500 Liter. „Endlich muss niemand mehr zum
+              Wasserhahn laufen“, seufzte die alte Gießkanne Gerda. Die Garten-AG will mit dem Regenwasser die Beete gießen.
+        points:
+          - {
+              text: "Den Satz mit Gerda streiche ich: Eine Gießkanne kann nicht seufzen, Gerda gibt es nur in diesem Text.",
+              source: /text/erfunden/#erklaerung,
+            }
+          - {
+              text: "Die Sätze über Tonne und Garten-AG dürfen bleiben: Man kann im Schulgarten nachsehen oder die AG fragen.",
+              source: /text/erfunden/#erklaerung,
+            }
+          - {
+              text: "Die 500 Liter prüft Luca vor dem Druck: Was man nachprüfen kann, muss noch nicht stimmen.",
+              source: /text/erfunden/#erklaerung,
+            }
+        solution: |
+          Zum Beispiel: „Streich den Satz mit Gerda, denn eine Gießkanne kann nicht seufzen, die gibt es nur in deinem Text.
+          Die Tonne und die Garten-AG kannst du drinlassen, das kann man im Schulgarten ansehen oder die AG fragen. Frag aber
+          vorher nach, ob wirklich 500 Liter hineinpassen.“

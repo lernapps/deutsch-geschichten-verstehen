@@ -4,14 +4,16 @@ competencies: [lesetagebuch]
 scope: |
   Ein guter Eintrag sagt in eigenen Worten, was passiert, enthält einen eigenen Gedanken und gibt an, wo die Stelle steht.
 blocks:
+  - type: text
+    text: |
+      Die vier Rubriken kennst du. Ein gefülltes Fach ist aber noch kein guter Eintrag. Stell dir vor, du schlägst in zwei
+      Wochen nach, weil ihr über das Buch sprecht: Hilft dir dann „Das war voll cool“?
   - type: section
     id: einstieg
     title: Was fehlt?
     blocks:
       - type: text
         text: |
-          Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
-
           **Eintrag:** „Kapitel 4. Das war voll cool.“
       - type: single-choice
         id: fehlt-was
@@ -29,35 +31,27 @@ blocks:
         explanation: Ein Eintrag soll auch Wochen später noch verständlich sein.
   - type: section
     id: erklaerung
-    title: Vier Prüffragen
+    title: Was diesem Eintrag fehlt
     blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              1. Steht drin, **was passiert**?
-              2. Sind es **eigene Worte**?
-              3. Steht ein **eigener Gedanke** dabei?
-              4. Ist die **Stelle** angegeben (Kapitel oder Seite)?
-      - type: example
-        title: Schwach und besser
-        blocks:
-          - type: text
-            text: |
-              **Schwach:** „Kapitel 4. Das war voll cool.“
+      - type: text
+        text: |
+          Aus „Kapitel 4. Das war voll cool.“ erfährst du später nicht, was geschah und was dir daran gefiel. Ein Eintrag
+          hilft dir, wenn er auch dann noch verständlich ist. Dafür nennt er, **was passiert**, und zwar in **eigenen
+          Worten**, denn nur dann hast du es selbst verstanden. Er enthält einen **eigenen Gedanken** und sagt, **wo** die
+          Stelle steht, damit du sie wiederfindest. Aus dem schwachen Eintrag wird so: „Kapitel 3: Nela entdeckt, dass die
+          Dose Herrn Brandt gehört. Ich finde, sie sollte sie zurückgeben, weil sie ihm wichtig sein muss.“
 
-              **Besser:** „Kapitel 3: Nela entdeckt, dass die Dose Herrn Brandt gehört. Ich finde, sie sollte sie zurückgeben.“
+          **Merke: Prüf jeden Eintrag auf Ereignis, eigene Worte, eigenen Gedanken und Stelle.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: matching
         id: was-fehlt
-        text: Jedem Eintrag fehlt vor allem eines. Ordne zu.
+        text: Jedem Eintrag fehlt vor allem eines. Ordne zu. Du darfst dafür in den Kapiteln nachlesen.
         pairs:
           - {
-              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ (Im Buch steht: ‚Herr Brandt bat Nela in die Küche und machte Kakao.‘)",
+              left: "„Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“",
               right: eigene Worte,
             }
           - { left: "„Nela findet die Dose und versteckt sie. Ich finde das falsch.“", right: die Angabe der Stelle }
@@ -82,23 +76,31 @@ blocks:
             info: Kein Satz ist aus dem Buch abgeschrieben.
         explanation: Dem Eintrag fehlen die Stelle und ein eigener Gedanke.
       - type: open-task
-        id: eintrag-verbessern
-        task: "Verbessere den Eintrag „Kapitel 4. Das war voll cool.“ Schreibe ihn so, dass er alle vier Prüffragen erfüllt."
-        points:
-          - { text: "Was in Kapitel 4 passiert, steht in eigenen Worten da.", source: /tagebuch/eintraege/#erklaerung }
-          - { text: "Ein eigener Gedanke mit Begründung steht dabei.", source: /tagebuch/eintraege/#erklaerung }
-          - { text: Die Sätze sind vollständig., kind: form }
-        solution: |
-          Zum Beispiel: Kapitel 4: Nela bringt Herrn Brandt im Gewitter die Dose zurück. Ich finde das mutig, weil sie Angst
-          hatte.
-      - type: open-task
         id: eigener-eintrag
-        task: Schreibe einen Eintrag zu einem Kapitel aus „Die blaue Dose“. Prüfe ihn selbst mit den vier Fragen.
+        task: |
+          Ben zeigt dir seinen Eintrag (ausgedacht) und fragt: „Ist der so gut?“
+
+          Vergleiche mit Kapitel 5. Sag Ben, was fehlt, und schreibe ihm einen besseren Eintrag.
+        material:
+          - type: text
+            text: |
+              Herr Brandt bat Nela in die Küche und machte Kakao. Er holte eine kleine Holzkiste aus dem Schrank. Ich fand das
+              Kapitel gut.
         points:
-          - { text: "Es steht drin, was passiert, in eigenen Worten.", source: /tagebuch/eintraege/#erklaerung }
-          - { text: "Ein eigener Gedanke steht dabei.", source: /tagebuch/eintraege/#erklaerung }
-          - { text: "Das Kapitel ist angegeben.", source: /tagebuch/eintraege/#erklaerung }
-          - { text: "Ganze Sätze mit Satzzeichen.", kind: form }
+          - { text: "Die Angabe „Kapitel 5“ fehlt.", source: /tagebuch/eintraege/#erklaerung }
+          - {
+              text: "Die ersten beiden Sätze sind aus dem Buch abgeschrieben. Besser sind eigene Worte.",
+              source: /tagebuch/eintraege/#erklaerung,
+            }
+          - {
+              text: "Das Wichtigste fehlt: Der Schlüssel passt zur Kiste, und darin liegt Hannas Brief.",
+              source: /tagebuch/eintraege/#erklaerung,
+            }
+          - {
+              text: "„Gut“ reicht nicht als Gedanke. Es braucht ein „weil“, das sich auf das Kapitel bezieht.",
+              source: /tagebuch/eintraege/#erklaerung,
+            }
         solution: |
-          Zum Beispiel: Kapitel 3: Nela sieht auf einem Foto, dass die Dose Herrn Brandt gehört. Ich glaube, sie schämt sich,
-          weil sie sie versteckt hat.
+          „Du hast das Kapitel nicht genannt, fast alles abgeschrieben, und das Wichtigste fehlt. Besser: ‚Kapitel 5: Herr Brandt
+          erzählt Nela von seiner Frau Hanna. Mit dem Schlüssel aus der Dose öffnet er eine Kiste, in der ein Brief von Hanna
+          liegt. Ich fand das schön, weil er endlich mit jemandem über sie spricht.‘“

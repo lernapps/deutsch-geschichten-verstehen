@@ -5,14 +5,17 @@ scope: |
   Texte wollen Verschiedenes: erzählen, beschreiben, informieren, anleiten, überzeugen. Die Form (Brief, Zettel) sagt die
   Absicht nicht. Viele Texte haben eine Hauptabsicht.
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt erkennen, ob ein Text von der Wirklichkeit berichtet. Zwei wahre Texte können aber ganz Verschiedenes
+      von dir wollen. Liegt ein Zettel auf dem Küchentisch, musst du wissen: Sollst du nur Bescheid wissen oder etwas tun?
+      Wer das erkennt, reagiert richtig und kann selbst so schreiben, dass andere verstehen, was er will.
   - type: section
     id: einstieg
     title: Ein Zettel und eine Geschichte
     blocks:
       - type: text
         text: |
-          Ich kann sagen, was ein Text von mir will.
-
           **Zettel am Kühlschrank:** „Nimm die Butter heraus. Lass sie eine Stunde liegen. Rühre dann den Zucker unter.“
 
           **Anfang eines Heftes:** „Als Finn die Butter suchte, saß darauf schon die Katze.“
@@ -32,24 +35,24 @@ blocks:
         explanation: Wer anleitet, will, dass du Schritt für Schritt etwas tust.
   - type: section
     id: erklaerung
-    title: Fünf Absichten
+    title: Was der Zettel von dir will
     blocks:
       - type: text
         text: |
-          Frage: **Was will der Text von mir?**
+          Der Zettel fängt jeden Satz mit einer Aufforderung an: „Nimm …“, „Lass …“, „Rühre …“. Er **leitet an**, du sollst
+          etwas tun. In der Geschichte kommt auch etwas nacheinander vor, aber dort erlebt Finn etwas, und du sollst nur mit
+          ihm mitfiebern: Der Text **erzählt**.
 
-          - **erzählen:** Du sollst mit jemandem mitfiebern. Eine Figur erlebt etwas nacheinander.
-          - **beschreiben:** Du sollst etwas vor dir sehen. Farbe, Form und Größe eines bestimmten Dings oder Tiers, keine Ereignisse.
-          - **informieren:** Du sollst etwas wissen. Aussagen, die man nachprüfen kann.
-          - **anleiten:** Du sollst etwas tun. „Nimm …“, „Zuerst …, dann …“.
-          - **überzeugen:** Du sollst etwas glauben oder mitmachen. Eine Meinung mit „weil“ oder „unbedingt“, oder eine Einladung mit Lob („spannend!“), auch wenn sie mit „Komm!“ beginnt.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Beschreiben malt aus, wie etwas aussieht („Unser Hund Balu hat ein braunes Fell.“). Informieren teilt mit, was man wissen soll („Die Turnhalle ist ab Montag geschlossen.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
-              etwas?“
+          Ein Text kann noch anderes wollen. „Unser Hund Balu hat ein braunes Fell und ein weißes Ohr“ **beschreibt**: Du
+          siehst danach einen bestimmten Hund vor dir. „Die Turnhalle ist ab Montag geschlossen“ **informiert**: Du sollst
+          eine Tatsache wissen. Wer beschreibt, teilt natürlich auch etwas mit. Von Beschreiben sprechen wir, wenn es darum
+          geht, wie etwas aussieht. „Komm zur Lesenacht, sie ist spannend!“ will dich **überzeugen**: Du sollst etwas
+          glauben oder mitmachen, und der Text gibt dir dafür einen Grund oder lobt die Sache.
+
+          Viele Texte wollen mehreres. Dann fragst du nach der Hauptabsicht.
+
+          **Merke: Frag, was nach dem Lesen mit dir geschehen soll: mitfiebern, etwas sehen, etwas wissen, etwas tun oder
+          etwas glauben und mitmachen.**
   - type: section
     id: uebung
     title: Übung
@@ -118,17 +121,28 @@ blocks:
       - type: open-task
         id: andere-absicht
         task: |
-          Schreibe zum selben Ding, zum Beispiel zu einem Fahrrad, zwei kurze Texte mit verschiedenen Absichten. Schreibe über
-          jeden Text, was er will.
+          Am Samstag ist Schulflohmarkt. Aylin will, dass viele kommen, und zeigt dir ihre drei Zettel (ausgedacht):
+
+          1. „Der Flohmarkt beginnt am Samstag um 10 Uhr auf dem Schulhof.“
+          2. „Stell deinen Tisch an die Wand. Klebe an jedes Teil ein Preisschild.“
+          3. „Das Fahrrad ist grün und hat vorne einen Korb aus Draht.“
+
+          Sie fragt: „Reicht das, damit viele kommen?“ Antworte ihr: Was will jeder Zettel? Schreibe ihr dann den Zettel, der
+          noch fehlt.
         points:
-          - { text: "Die beiden Texte haben verschiedene Absichten.", source: /text/absicht/#erklaerung }
           - {
-              text: "Zu jeder Absicht passt mindestens ein erkennbares Zeichen aus der Liste.",
+              text: "Zettel 1 informiert, wann und wo der Flohmarkt ist. Zettel 2 leitet Leute an, die schon verkaufen.",
               source: /text/absicht/#erklaerung,
             }
-          - { text: "Die Sätze sind vollständig.", kind: form }
+          - {
+              text: "Zettel 3 beschreibt nur das Fahrrad. Keiner der drei will jemanden zum Kommen überreden.",
+              source: /text/absicht/#erklaerung,
+            }
+          - {
+              text: "Meine Einladung nennt Samstag, 10 Uhr, den Schulhof und einen Grund zu kommen.",
+              source: /text/absicht/#erklaerung,
+            }
         solution: |
-          Zum Beispiel:
-
-          - **Beschreiben:** Das Rad ist rot, hat breite Reifen und eine silberne Klingel.
-          - **Überzeugen:** Fahrt mehr mit dem Rad, denn das ist gesund und macht Spaß!
+          Zum Beispiel: „Zettel 1 informiert, Zettel 2 leitet an, Zettel 3 beschreibt. Keiner will jemanden überzeugen zu
+          kommen. Dir fehlt eine Einladung: ‚Komm am Samstag um 10 Uhr auf den Schulhof! Beim Flohmarkt findest du Bücher,
+          Spiele und vielleicht dein nächstes Fahrrad, und alles kostet weniger als neu.‘“

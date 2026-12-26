@@ -8,15 +8,17 @@ scope: |
   Schritt hängt mit den anderen zusammen. Der Höhepunkt ist der Schritt mit der größten Spannung: Noch ist offen, wie es
   ausgeht. Danach löst sich die Spannung auf. Er ist nicht automatisch der letzte Schritt.
 blocks:
+  - type: text
+    text: |
+      Du erkennst jetzt, wann ein Text erzählt. Aber wie gibst du eine Geschichte weiter? Wer aufgeregt berichtet, springt oft:
+      erst das Ende, dann den Grund. Wer zuhört, versteht erst, was passiert ist, wenn die Schritte in der richtigen
+      Reihenfolge stehen.
   - type: section
     id: einstieg
     title: Was geschah zuerst?
     blocks:
       - type: text
         text: |
-          Ich kann die Ereignisse einer Geschichte in die Reihenfolge bringen, in der sie geschehen, und die spannendste
-          Stelle finden.
-
           Lena erzählt ihrem Vater: „Ich bin nass bis auf die Haut! Vorhin hat es angefangen zu schütten. Ich war
           nämlich losgelaufen, um unsere Katze vom Dach zu holen. Und die Katze saß dort, weil ein Hund sie
           hochgejagt hatte.“
@@ -28,25 +30,25 @@ blocks:
           - Lena läuft los, um die Katze zu holen.
           - Es beginnt zu schütten.
           - Lena steht nass vor ihrem Vater.
-        hint: "Achte auf „war losgelaufen“: So sagt man, dass etwas schon vorher geschehen ist."
+        hint: "Frag bei jedem Satz von Lena: Was musste davor schon geschehen sein?"
         explanation: "Lena erzählt zuerst das Ende. Am Anfang steht der Hund, denn ohne ihn säße die Katze nicht auf dem Dach. „war losgelaufen“ heißt: Das war schon vorher. Lena lief also los, bevor es zu schütten begann."
         links:
           - title: Handlung (Wikipedia)
             url: "https://de.wikipedia.org/wiki/Handlung_(Erz%C3%A4hlkunst)"
   - type: section
     id: erklaerung
-    title: So baust du die Treppe
+    title: Lenas Geschichte als Treppe
     blocks:
       - type: text
         text: |
-          Die Handlung einer Geschichte sind die Schritte, die nacheinander geschehen. Die Schritte hängen zusammen:
-          Oft wäre der nächste ohne den vorigen nicht möglich. Wir legen sie auf eine **Handlungstreppe**: Unten ist der erste Schritt, oben der letzte.
+          Lena fängt beim Ende an: Sie ist nass. Erst danach sagt sie, warum, und ganz zuletzt kommt der Hund, mit dem alles
+          begann. „Ich war losgelaufen“ verrät, dass etwas schon vorher geschehen war. Die **Handlung** sind die Schritte in
+          der Reihenfolge, in der sie **geschehen**. Jeder Schritt ist etwas, das passiert oder das eine Figur tut. Wie
+          jemand aussieht oder wie das Wetter war, ist kein Schritt, solange sich dadurch nichts ändert.
 
-          Ein Schritt ist etwas, das passiert oder das eine Figur tut. Wetter oder Aussehen zu beschreiben, ist kein
-          Schritt.
-
-          Ein Schritt ist besonders: der **Höhepunkt**. Dort ist die **Spannung** am größten: Du willst unbedingt wissen,
-          wie es weitergeht, denn noch ist offen, wie es ausgeht. Danach löst sich die Spannung. Im Beispiel trägt er einen Rahmen.
+          Legst du die Schritte übereinander, den ersten unten, entsteht die **Handlungstreppe**. Ein Schritt darauf ist
+          besonders. Sieh dir die Katzengeschichte an: Als Lena dort auf dem Dach ausrutscht, willst du unbedingt wissen,
+          wie es weitergeht. Das ist der Höhepunkt, hier mit Rahmen.
       - type: definition
         term: Höhepunkt
         explanation: Der Schritt mit der größten Spannung, an dem noch offen ist, wie es ausgeht.
@@ -69,14 +71,8 @@ blocks:
           Die Treppe von unten nach oben: 1. Ein Hund jagt die Katze auf das Dach. 2. Lena stellt eine Leiter an die
           Wand, weil die Katze nicht allein herunterkommt. 3. Höhepunkt: Oben rutscht Lena aus und kann sich gerade noch
           festhalten. 4. Lena zieht sich hoch, greift die Katze und klettert sicher hinunter.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              - Ordne nach dem, was **geschieht**, nicht danach, was zuerst erzählt wird.
-              - Frage bei jedem Schritt: „Was musste vorher passiert sein?“
-              - Der Höhepunkt ist nicht einfach der letzte Schritt. Frage: „Wo weiß ich noch nicht, wie es ausgeht?“
+      - type: text
+        text: "**Merke: Ordne nach dem, was geschieht, nicht nach dem, was zuerst erzählt wird. Der Höhepunkt ist nicht einfach der letzte Schritt.**"
   - type: section
     id: uebung
     title: Übung
@@ -182,7 +178,7 @@ blocks:
           - Ben sucht in der Werkzeugkiste eine Birne.
           - Die Birne rollt Richtung Gully.
           - Ben schraubt die Birne fest und fährt los.
-        hint: "„Am Morgen hatte er noch …“: Diese Form sagt, dass etwas schon vorher geschehen ist."
+        hint: "Nicht jeder Satz steht an seiner Stelle. Achte auf Zeitangaben und auf die Form der Verben."
         explanation: "Die Geschichte beginnt am Abend, aber gegen die Mülltonne rollte Ben schon am Morgen. „hatte … geklingelt“ zeigt das."
       - type: multiple-choice
         id: echte-schritte
@@ -229,20 +225,39 @@ blocks:
             url: "https://de.wikipedia.org/wiki/Spannungskurve"
       - type: open-task
         id: eigene-treppe
-        task: Schreibe eine eigene kurze Geschichte als Treppe mit fünf Schritten. Schreibe jeden Schritt als einen Satz. Vor den Höhepunkt schreibst du „Höhepunkt:“.
+        task: |
+          Mika schickt dir eine Sprachnachricht (ausgedacht). Für die Klassenzeitung will Mika daraus eine Geschichte machen,
+          die alle verstehen.
+
+          Schreibe für Mika die Schritte als Treppe in der Reihenfolge auf, in der sie geschehen sind. Markiere den Höhepunkt und
+          erkläre, warum du ihn dort setzt. Sage auch, welchen Satz du weglässt.
+        material:
+          - type: text
+            text: |
+              „Ich hab Krümel wieder! Er saß im Gummistiefel. Gesucht hab ich ihn, weil seine Käfigtür offen stand. Die hatte ich
+              nach dem Füttern nicht richtig zugemacht. Er ist ja so klein und hellbraun! Als es dann im Stiefel raschelte, war
+              die Katze schon auf dem Weg dorthin, und ich wusste nicht, ob ich schneller bin.“
         points:
-          - { text: "Fünf Schritte in der Reihenfolge, in der sie geschehen.", source: /handlung/treppe/#erklaerung }
-          - { text: "Die Schritte hängen zusammen: Keiner steht ohne Grund da.", source: /handlung/treppe/#erklaerung }
           - {
-              text: "Der markierte Höhepunkt ist der Moment, in dem noch offen ist, wie es ausgeht.",
+              text: "Unten steht: Mika macht die Käfigtür nicht richtig zu. Das „hatte … zugemacht“ war vor der Suche.",
               source: /handlung/treppe/#erklaerung,
             }
-          - { text: "Ganze Sätze mit Satzzeichen am Ende.", kind: form }
+          - {
+              text: "Danach: Tür steht offen und Mika sucht – es raschelt, die Katze kommt – Mika holt Krümel aus dem Stiefel.",
+              source: /handlung/treppe/#erklaerung,
+            }
+          - {
+              text: "Höhepunkt ist das Rascheln mit der Katze: Da ist noch offen, wer zuerst bei Krümel ist.",
+              source: /handlung/treppe/#erklaerung,
+            }
+          - {
+              text: "„Er ist ja so klein und hellbraun“ lasse ich weg: Es beschreibt nur, dabei geschieht nichts.",
+              source: /handlung/treppe/#erklaerung,
+            }
         solution: |
-          Ein Beispiel:
+          1. Ich mache nach dem Füttern die Käfigtür nicht richtig zu.
+          2. Die Tür steht offen, und ich suche Krümel.
+          3. **Höhepunkt:** Im Stiefel raschelt es, und die Katze ist schon unterwegs. Noch ist offen, wer schneller ist.
+          4. Ich hole Krümel aus dem Gummistiefel.
 
-          1. Tom lässt beim Bäcker seine Brotdose auf der Theke stehen.
-          2. In der Schule merkt er, dass sie fehlt.
-          3. Nach der Schule rennt er zurück zum Bäcker.
-          4. **Höhepunkt:** Die Bäckerin schließt gerade die Tür ab, als er ankommt.
-          5. Sie sieht ihn, sperrt noch einmal auf und gibt ihm die Dose.
+          Den Satz „Er ist ja so klein und hellbraun“ lasse ich weg, weil dabei nichts passiert.
