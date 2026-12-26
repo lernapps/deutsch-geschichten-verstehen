@@ -172,7 +172,7 @@ Die Muster des Leitfadens (Sortieren, Handlungstreppe, Figurenkarte, Markierübu
 - [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
 - [x] (skipped: Eintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
 - [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
