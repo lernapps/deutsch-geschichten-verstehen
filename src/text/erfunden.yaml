@@ -51,7 +51,7 @@ blocks:
           machen eine Geschichte nicht wahr. Umgekehrt kann ein Sachtext Fehler enthalten: Dass man etwas nachprüfen kann,
           heißt noch nicht, dass es stimmt.
 
-          **Merke: Frag, ob du die Angaben in der Wirklichkeit nachprüfen kannst oder ob es die Figur nur im Text gibt.**
+          **Merke: Frag, ob der Text etwas über die wirkliche Welt sagen will, das man prüfen kann, oder von einer Figur erzählt, die es nur im Text gibt.**
       - type: definition
         term: Sachtext
         explanation: Ein Text über die wirkliche Welt, dessen Angaben man nachprüfen kann.
@@ -92,40 +92,38 @@ blocks:
                 s3: sach
       - type: single-choice
         id: brief
-        text: |
-          „Liebe Oma, heute hat ein Drache in unserem Garten geschnarcht. Deshalb haben wir nicht geschlafen.“
-          Was trifft zu?
+        text: "„Liebe Oma, heute hat ein Drache in unserem Garten geschnarcht. Deshalb haben wir nicht geschlafen.“ Was trifft zu?"
         options:
-          - text: Es ist ein Sachtext, denn es ist ein Brief.
+          - text: "Ein Sachtext, weil es ein Brief an Oma ist."
             correct: false
-            info: Die Briefform sagt nur, an wen der Text geht. Sie sagt nicht, ob etwas wahr ist.
-          - text: Es ist ein Sachtext, denn Gärten gibt es wirklich.
+            info: "Die Briefform sagt nur, an wen der Text geht. Sie sagt nicht, ob etwas wahr ist."
+          - text: "Ein Sachtext, weil es Gärten wirklich gibt."
             correct: false
-            info: Ein echter Ort macht den Text noch nicht wahr.
-          - text: Der Text erzählt etwas Erfundenes, denn Drachen gibt es nicht.
+            info: "Ein echter Ort macht den Text noch nicht wahr."
+          - text: "Etwas Erfundenes, weil es Drachen nicht gibt."
             correct: true
-            info: Ein schnarchender Drache ist erfunden, auch in einem Brief an Oma.
-        explanation: Entscheidend ist, ob man das Berichtete nachprüfen kann, nicht die Form.
+            info: "Ein schnarchender Drache ist erfunden, auch in einem Brief an Oma."
+        explanation: "Entscheidend ist, ob man das Berichtete nachprüfen kann, nicht die Form."
       - type: multiple-choice
         id: nachpruefen
-        text: Welche Sätze könntest du nachprüfen? Wähle alle.
+        text: "Welche Sätze wollen etwas über die wirkliche Welt sagen, das man prüfen kann? Wähle alle."
         options:
-          - text: Der Mond hat keine eigene Lichtquelle.
+          - text: "Der Mond hat keine eigene Lichtquelle."
             correct: true
-            info: Das kannst du in einem Sachbuch oder bei einer Sternwarte prüfen.
-          - text: Der Mond bat die Sterne, leiser zu funkeln.
+            info: "Das kannst du in einem Sachbuch oder bei einer Sternwarte prüfen."
+          - text: "Der Mond bat die Sterne, leiser zu funkeln."
             correct: false
-            info: Sterne bitten niemanden. Das ist erzählt, nicht beobachtet.
-          - text: In Deutschland gibt es mehrere Zoos.
+            info: "Hier wird von einem Mond erzählt, der bittet. Den gibt es nur im Satz."
+          - text: "In Deutschland gibt es mehrere Zoos."
             correct: true
-            info: Das kannst du auf einer Liste der Zoos nachsehen.
-          - text: Igel legen Eier.
+            info: "Das kannst du auf einer Liste der Zoos nachsehen."
+          - text: "Igel legen Eier."
             correct: true
-            info: Das kannst du nachprüfen, und es ist falsch. Igel bekommen lebende Junge. Auch ein Sachtext kann Fehler enthalten.
-          - text: Der Zoo schloss traurig seine Augen.
+            info: "Der Satz will etwas über echte Igel sagen. Geprüft ist er falsch: Igel bekommen lebende Junge."
+          - text: "Der Zoo schloss traurig seine Augen."
             correct: false
-            info: Ein Zoo hat keine Augen. Das erzählt eine erfundene Welt.
-        explanation: Nachprüfbar ist, was man beobachten oder in einer verlässlichen Quelle nachsehen kann.
+            info: "Ein Zoo hat keine Augen. Das erzählt eine erfundene Welt."
+        explanation: "Auch ein Satz, der falsch ist, kann ein Sachsatz sein. Darum muss man nachprüfen."
       - type: open-task
         id: eigene-saetze
         task: |
@@ -143,7 +141,7 @@ blocks:
             licence: CC-BY-4.0
         points:
           - {
-              text: "Den Satz mit Gerda streiche ich: Eine Gießkanne kann nicht seufzen, Gerda gibt es nur in diesem Text.",
+              text: "Den Satz mit Gerda soll Luca streichen: Eine Gießkanne kann nicht seufzen, Gerda gibt es nur in diesem Text.",
               source: /text/erfunden/#erklaerung,
             }
           - {

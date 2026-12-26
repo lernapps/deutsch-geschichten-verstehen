@@ -25,10 +25,10 @@ blocks:
         id: ueberblick-was
         text: Warum weißt du nach Tonis Antwort mehr über das Buch als nach Kims?
         options:
-          - text: Toni nennt, wer etwas tut und welches Problem daraus entsteht.
+          - text: Toni sagt, wer handelt und welches Problem entsteht.
             correct: true
             info: Daraus erkennst du die Handlung.
-          - text: Toni zählt mehr Einzelheiten aus den Kapiteln auf.
+          - text: Toni zählt mehr Einzelheiten aus allen Kapiteln auf.
             correct: false
             info: Kim zählt viel mehr Einzelheiten auf. Trotzdem weißt du nicht, was geschieht.
           - text: Toni sagt, ob die Geschichte gut oder schlecht ist.
@@ -51,97 +51,29 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: text
-        text: Lege die sechs Kapitel auf die Treppe. Markiere mit dem Knopf „Höhepunkt“ den spannendsten Schritt.
-      - type: vue-component
-        id: treppe-buch-ganz
-        component: Handlungstreppe
-        props:
-          modus: ordnen
-          geschichten:
-            - id: treppe-buch-ganz
-              titel: "Die blaue Dose"
-              schritte:
-                - {
-                    id: s1,
-                    text: "Nela findet unter dem Apfelbaum eine blaue Dose.",
-                    grund: "Ohne den Fund passiert nichts weiter.",
-                  }
-                - {
-                    id: s2,
-                    text: "Nela versteckt die Dose, statt sie Herrn Brandt zu geben.",
-                    grund: "Verstecken kann man nur, was man schon gefunden hat.",
-                  }
-                - {
-                    id: s3,
-                    text: "Auf dem Foto erkennt Nela Herrn Brandt.",
-                    grund: "Das Foto liegt in der Dose, die sie versteckt hat. Erst am Morgen sieht sie es.",
-                  }
-                - {
-                    id: s4,
-                    text: "Nela klingelt im Gewitter bei Herrn Brandt und gibt ihm die Dose.",
-                    grund: "Erst weil sie weiß, wem die Dose gehört, geht sie hin.",
-                  }
-                - {
-                    id: s5,
-                    text: "Herr Brandt erzählt von Hanna und öffnet mit dem Schlüssel die Holzkiste.",
-                    grund: "Den Schlüssel hat er erst, seit Nela ihm die Dose gebracht hat.",
-                  }
-                - {
-                    id: s6,
-                    text: "Im Frühling pflanzen die drei die Samen.",
-                    grund: "Der Wunsch dazu steht im Brief aus der Kiste.",
-                  }
-              hoehepunkt: s4
-              hoehepunktFrage: "Frage dich: Wo ist noch nicht klar, ob alles gut ausgeht?"
-          hoehepunktMarkieren: true
-          texte:
-            aufgabe: "Ordne die Geschichte „{titel}“ auf der Treppe."
-            stufe: "Stufe {n} von {von}"
-            ablegen: hier ablegen
-            vorrat: Schritte
-            hoch: hoch
-            runter: runter
-            hoehepunkt: Höhepunkt
-            fuss: Fuß der Treppe
-            ort: Ort
-            zeit: Zeit
-            bitteWaehlen: bitte wählen
-            haupt: Hauptfigur
-            neben: Nebenfigur
-            lehre: Lehre
-            gelegt: "Liegt jetzt auf {ziel}: {karte}"
-            zurueck: "Liegt wieder bei den Schritten: {karte}"
-            falschFolge: "Dieser Schritt steht noch nicht an der richtigen Stelle: {schritt} {grund}"
-            falschHoehepunkt: "Dieser Schritt ist nicht der Höhepunkt: {schritt} {grund}"
-            falschFuss: "Schau noch einmal nach: {was}"
-            falschLehre: "{lehre} {grund}"
-            unbeantwortet:
-              Leg jeden Schritt auf eine Stufe und markiere, wenn es einen Knopf dafür gibt, den Höhepunkt. Dann kannst
-              du prüfen.
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                folge:
-                  - s1
-                  - s2
-                  - s3
-                  - s4
-                  - s5
-                  - s6
-                hoehepunkt: s4
-          rejected:
-            - seed: 1
-              answer:
-                folge:
-                  - s2
-                  - s1
-                  - s3
-                  - s4
-                  - s5
-                  - s6
-                hoehepunkt: s4
+      - type: multiple-choice
+        id: auswahl-ueberblick
+        text: Welche Sätze gehören in einen Überblick über „Die blaue Dose“? Wähle alle.
+        options:
+          - text: Nela findet eine Dose und versteckt sie unter ihrem Bett.
+            correct: true
+            info: Damit beginnt das Problem.
+          - text: Nela trägt beim Suchen im Hof ihre gelbe Jacke.
+            correct: false
+            info: Ohne die Jacke liefe die Geschichte genauso.
+          - text: Ein Foto zeigt Nela, dass die Dose mit Herrn Brandt zu tun hat.
+            correct: true
+            info: Erst dadurch muss sie sich entscheiden.
+          - text: Herr Brandt macht in seiner Küche Kakao für Nela.
+            correct: false
+            info: Das ist schön zu lesen, verändert aber nichts.
+          - text: Nela bringt ihm die Dose, und er erzählt von Hanna.
+            correct: true
+            info: Das ändert, wie die beiden zueinander stehen.
+          - text: Ilyas wohnt im zweiten Stock desselben Hauses.
+            correct: false
+            info: Das ist eine Angabe, kein Ereignis.
+        explanation: In den Überblick kommt, was die Geschichte verändert.
       - type: vue-component
         id: karte-buch
         component: Figurenkarte

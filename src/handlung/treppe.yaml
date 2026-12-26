@@ -19,19 +19,19 @@ blocks:
     blocks:
       - type: text
         text: |
-          Lena erzählt ihrem Vater: „Ich bin nass bis auf die Haut! Vorhin hat es angefangen zu schütten. Ich war
-          nämlich losgelaufen, um unsere Katze vom Dach zu holen. Und die Katze saß dort, weil ein Hund sie
-          hochgejagt hatte.“
+          Lena erzählt ihrem Vater: „Die Katze und ich sind wieder unten! Oben auf dem Dach bin ich nämlich
+          ausgerutscht und hing kurz an der Regenrinne. Hinaufgeklettert war ich, weil ein Hund die Katze dorthin
+          gejagt hatte.“
       - type: ordering
         id: zuerst
         text: In welcher Reihenfolge ist alles geschehen? Lena erzählt anders.
         items:
           - Ein Hund jagt die Katze auf das Dach.
-          - Lena läuft los, um die Katze zu holen.
-          - Es beginnt zu schütten.
-          - Lena steht nass vor ihrem Vater.
+          - Lena klettert zu der Katze hinauf.
+          - Lena rutscht aus und hängt an der Regenrinne.
+          - Lena und die Katze kommen unten an.
         hint: "Frag bei jedem Satz von Lena: Was musste davor schon geschehen sein?"
-        explanation: "Lena erzählt zuerst das Ende. Am Anfang steht der Hund, denn ohne ihn säße die Katze nicht auf dem Dach. „war losgelaufen“ heißt: Das war schon vorher. Lena lief also los, bevor es zu schütten begann."
+        explanation: "Lena erzählt zuerst das Ende. „Hinaufgeklettert war ich“ und „gejagt hatte“ heißen: Das war schon vorher. Am Anfang steht der Hund, denn ohne ihn säße die Katze nicht auf dem Dach."
         links:
           - title: Handlung (Wikipedia)
             url: "https://de.wikipedia.org/wiki/Handlung_(Erz%C3%A4hlkunst)"
@@ -41,14 +41,14 @@ blocks:
     blocks:
       - type: text
         text: |
-          Lena fängt beim Ende an: Sie ist nass. Erst danach sagt sie, warum, und ganz zuletzt kommt der Hund, mit dem alles
-          begann. „Ich war losgelaufen“ verrät, dass etwas schon vorher geschehen war. Die **Handlung** sind die Schritte in
-          der Reihenfolge, in der sie **geschehen**. Jeder Schritt ist etwas, das passiert oder das eine Figur tut. Wie
-          jemand aussieht oder wie das Wetter war, ist kein Schritt, solange sich dadurch nichts ändert.
+          Lena fängt beim Ende an: Sie ist wieder unten. Ganz zuletzt kommt der Hund, mit dem alles begann. „Ich war
+          hinaufgeklettert“ verrät, dass etwas schon vorher geschehen war. Die **Handlung** sind die Schritte in der
+          Reihenfolge, in der sie **geschehen**. Jeder Schritt ist etwas, das passiert oder das eine Figur tut. Wie jemand
+          aussieht oder wie das Wetter war, ist kein Schritt, solange sich dadurch nichts ändert.
 
           Legst du die Schritte übereinander, den ersten unten, entsteht die **Handlungstreppe**. Ein Schritt darauf ist
-          besonders. Sieh dir die Katzengeschichte an: Als Lena dort auf dem Dach ausrutscht, willst du unbedingt wissen,
-          wie es weitergeht. Das ist der Höhepunkt, hier mit Rahmen.
+          besonders: Als Lena an der Regenrinne hängt, willst du unbedingt wissen, wie es weitergeht. Das ist der
+          Höhepunkt, hier mit Rahmen.
       - type: definition
         term: Höhepunkt
         explanation: Der Schritt mit der größten Spannung, an dem noch offen ist, wie es ausgeht.
@@ -61,16 +61,12 @@ blocks:
             titel: Die Katze auf dem Dach
             schritte:
               - { text: Ein Hund jagt die Katze auf das Dach. }
-              - { text: "Lena stellt eine Leiter an die Wand, weil die Katze nicht allein herunterkommt." }
-              - {
-                  text: "Oben rutscht Lena aus und kann sich gerade noch an der Regenrinne festhalten.",
-                  hoehepunkt: true,
-                }
-              - { text: "Lena zieht sich hoch, greift die Katze und klettert sicher hinunter." }
+              - { text: Lena klettert zu der Katze hinauf. }
+              - { text: "Lena rutscht aus und hängt an der Regenrinne.", hoehepunkt: true }
+              - { text: Lena und die Katze kommen unten an. }
         nojs: |
-          Die Treppe von unten nach oben: 1. Ein Hund jagt die Katze auf das Dach. 2. Lena stellt eine Leiter an die
-          Wand, weil die Katze nicht allein herunterkommt. 3. Höhepunkt: Oben rutscht Lena aus und kann sich gerade noch
-          festhalten. 4. Lena zieht sich hoch, greift die Katze und klettert sicher hinunter.
+          Die Treppe von unten nach oben: 1. Ein Hund jagt die Katze auf das Dach. 2. Lena klettert zu der Katze hinauf.
+          3. Höhepunkt: Lena rutscht aus und hängt an der Regenrinne. 4. Lena und die Katze kommen unten an.
       - type: text
         text: "**Merke: Ordne nach dem, was geschieht, nicht nach dem, was zuerst erzählt wird. Der Höhepunkt ist nicht einfach der letzte Schritt.**"
   - type: section
@@ -162,10 +158,10 @@ blocks:
       # reading-text
       - type: quote
         text: |
-          Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Am Morgen hatte er noch fröhlich geklingelt und war mit dem Rad gegen die Mülltonne gerollt. Jetzt musste er zum Training. Draußen wurde es schon dunkel, und ein kalter Wind
+          Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Am Morgen hatte er noch fröhlich geklingelt und war mit dem Rad gegen die Mülltonne gerollt. Jetzt musste er zum Training und hockte mit dem Rad vor dem Haus. Draußen wurde es schon dunkel, und ein kalter Wind
           pfiff durch die Straße. Er durchsuchte die Werkzeugkiste nach einer neuen Birne. Schließlich fand er sie. Aber
           als er sie einsetzen wollte, rutschte sie ihm aus den Fingern und rollte Richtung Gully. Die Laternen gingen an.
-          Im letzten Moment erwischte Ben sie. Dann schraubte er sie fest, das Licht ging an, und er fuhr los.
+          Im letzten Moment erwischte Ben die Birne. Dann schraubte er sie fest, das Licht ging an, und er fuhr los.
         origin: { author: Für diese App geschrieben, work: Bens Fahrradlicht, year: 2026 }
         source: Für diese App geschrieben
         licence: CC-BY-4.0
@@ -195,7 +191,7 @@ blocks:
             info: Die Birne rutscht weg. Darauf muss Ben reagieren.
           - text: Draußen ist es dunkel geworden.
             correct: false
-            info: Das beschreibt, wie es draußen ist. Niemand tut etwas, und nichts daraus folgt.
+            info: "Das beschreibt, wie es draußen ist. Es ist kein Ereignis, das Ben auslöst oder das ihm zustößt."
           - text: Ben schraubt die Birne fest, und das Licht geht an.
             correct: true
             info: Damit ist das Problem gelöst.

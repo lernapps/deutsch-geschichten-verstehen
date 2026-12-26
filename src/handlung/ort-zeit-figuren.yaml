@@ -7,16 +7,17 @@ scope: |
 blocks:
   - type: text
     text: |
-      Die Treppe zeigt dir, was geschieht. Beim Lesen willst du dir aber auch alles vorstellen: Wo bin ich, wann ist das, und
-      um wen geht es? Viele Geschichten sagen das nicht geradeheraus. Dann musst du es selbst herausfinden.
+      Die Treppe zeigt dir, was geschieht. Stell dir nun vor, du sollst zu einer Geschichte ein Bild malen: Wo spielt
+      es, wann, und wer kommt in die Mitte? Viele Geschichten sagen das nicht geradeheraus. Dann musst du es selbst
+      herausfinden.
   - type: section
     id: einstieg
     title: Wo und wann?
     blocks:
       - type: text
         text: |
-          „Der letzte Bus war längst weg. Die Verkäuferin wischte schon die Theke ab, und im Regal
-          standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
+          „‚Wir schließen gleich‘, sagte die Verkäuferin und wischte die Theke ab. Der letzte Bus war längst weg, und im
+          Regal standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
       - type: single-choice
         id: wo-ist-jule
         text: Wo ist Jule?
@@ -43,7 +44,7 @@ blocks:
 
           Ort, Zeit und Figuren bilden den **Fuß** der Handlungstreppe, denn ohne sie hängen die Schritte in der Luft. Bei
           den Figuren ist Jule die, um die es geht: Sie will etwas, und die Geschichte folgt ihr. Die Verkäuferin ist eine
-          **Nebenfigur**, sie kommt dazu, hilft oder stört.
+          **Nebenfigur**, obwohl sie zuerst redet: Sie kommt dazu, hilft oder stört.
 
           **Merke: Nenne zu Ort und Zeit immer den Hinweis. Die Hauptfigur ist nicht einfach die, die zuerst redet.**
       - type: definition
@@ -55,20 +56,20 @@ blocks:
     blocks:
       - type: matching
         id: hinweise-zeit
-        text: Welcher Hinweis verrät welche Zeit? Ordne zu.
+        text: Welcher Hinweis verrät welche Tageszeit? Ordne zu.
         pairs:
           - {
               left: "Der Bäcker schließt gerade die Ladentür auf, und die Brötchen dampfen noch.",
               right: früher Morgen,
             }
-          - { left: "Die Schatten auf dem Hof sind ganz kurz, und alle suchen den Schatten.", right: Mittag im Sommer }
-          - { left: "Im Treppenhaus riecht es nach Abendbrot, und jemand schaltet das Licht an.", right: Abend }
+          - { left: "Die Schatten auf dem Hof sind ganz kurz, und aus der Mensa riecht es nach Suppe.", right: Mittag }
+          - { left: "Im Treppenhaus geht das Licht an, und aus den Küchen klappert Geschirr.", right: Abend }
           - {
-              left: "Der Atem steht als Wolke in der Luft, und die Pfützen knacken unter den Schuhen.",
-              right: kalter Wintertag,
+              left: "Alle Fenster ringsum sind dunkel, eine Eule ruft, und die Straße ist leer.",
+              right: mitten in der Nacht,
             }
-        hint: Suche in jedem Satz, was man sehen oder hören kann. Welche Zeit passt dazu?
-        explanation: "Ort und Zeit stehen oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie."
+        hint: Suche in jedem Satz, was man sehen oder hören kann. Wann am Tag ist das so?
+        explanation: "Die Tageszeit steht oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie."
       - type: quote
         text: |
           „Trödel nicht!“, rief die große Schwester und war schon drei Stände weiter. Überall roch es nach Äpfeln und
@@ -282,7 +283,7 @@ blocks:
         id: fuss-eigen
         task: |
           Euer Lesekreis druckt eine Geschichte. Nele soll das Bild dazu zeichnen und fragt dich: „Wo und wann spielt das, und
-          wen zeichne ich groß in die Mitte?“ Das ist der Anfang (ausgedacht):
+          wen zeichne ich groß in die Mitte?“ Lies unten den Anfang (ausgedacht).
 
           Antworte Nele und nenne zu jeder Angabe den Hinweis, der sie verrät.
         material:

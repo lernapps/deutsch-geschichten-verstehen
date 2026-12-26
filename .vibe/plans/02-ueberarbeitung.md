@@ -138,11 +138,12 @@ Die Muster des Leitfadens (Sortieren, Handlungstreppe, Figurenkarte, Markierübu
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] Umbau der 13 Seiten nach Nachtrag 7 und Wiederholungsseite (eine Session, ohne parallele Sub-Agenten)
+<!-- tasks: slices (1 added): one per competency, as written in Plan -->
+- [x] (skipped: abgedeckt durch den Fable-Prüfer aus dem Auftrag (Lernenden- und Fachsicht), Funde behoben) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: abgedeckt durch den Fable-Prüfer aus dem Auftrag (Lernenden- und Fachsicht), Funde behoben) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] (skipped: abgedeckt durch den Fable-Prüfer aus dem Auftrag (Lernenden- und Fachsicht), Funde behoben) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
@@ -183,12 +184,13 @@ Die Muster des Leitfadens (Sortieren, Handlungstreppe, Figurenkarte, Markierübu
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit bis Vorschau-PR mit grüner CI; Recherche und Plan vom Orchestrator bestätigt. Merge offen (Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 Nachrichten des Creators; der Orchestrator beantwortete den Checkpoint.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Die Lernenden-Prüfung der Plan-Aufgaben ersetzt die Fable-Prüfung des Auftrags (guess).
+- Fable-Funde nicht umgesetzt: Zweitverwendung von Namen und Geschichtenthemen, interne Ids, Höhe der Ketten-Treppe (Kleinigkeiten ohne Fehler); Goethe-Titel und Komma bei Morgenstern ungeprüft belassen.

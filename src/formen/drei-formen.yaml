@@ -30,18 +30,18 @@ blocks:
           FROSCH (lacht): Du spinnst.
       - type: single-choice
         id: welche-form
-        text: Ein Vers ist eine Zeile eines Gedichts. Welcher Text ist in Verse geteilt?
+        text: "Welchen der drei Texte könnten zwei Kinder sofort mit verteilten Rollen spielen?"
         options:
-          - text: Text A
+          - text: "Text A"
             correct: false
-            info: Text A läuft als Fließtext. Die Zeilen enden, wo die Seite endet.
-          - text: Text C
+            info: "In Text A berichtet jemand, was die Schnecke tut. Für zwei Spielende gibt es keine Rede."
+          - text: "Text B"
             correct: false
-            info: In Text C stehen Namen vor den Sätzen. Die Zeilen folgen der Rede.
-          - text: Text B
+            info: "In Text B stehen Verse, aber kein Name sagt, wer was spricht."
+          - text: "Text C"
             correct: true
-            info: In Text B endet jede Zeile an einer festen Stelle. Das sind Verse.
-        explanation: Ein Vers ist eine Zeile eines Gedichts. Er endet dort, wo der Dichter ihn enden lässt.
+            info: "Vor jedem Satz steht, wer ihn spricht, und in Klammern, wie."
+        explanation: "Woran das liegt, ist der Unterschied zwischen den drei Bauweisen."
   - type: section
     id: erklaerung
     title: Ein Mond, drei Bauweisen
@@ -54,8 +54,10 @@ blocks:
           Rede steht der Name, und in Klammern steht, wie man sie spielt. Diese drei Bauweisen heißen Epik, Lyrik und
           Dramatik.
 
-          **Merke: Frag nacheinander: Erzählt jemand? Stehen Namen vor der Rede? Ist der Text in Verse geteilt? Ein Reim oder
-          wörtliche Rede allein entscheiden nichts.**
+          Auch ein Gedicht kann etwas erzählen, wie Text B von der Schnecke. Entscheidend sind dann die Verse.
+
+          **Merke: Frag zuerst, ob der Text in Verse geteilt ist, dann, ob Namen vor der Rede stehen. Sonst ist es eine
+          Erzählung. Ein Reim oder wörtliche Rede allein entscheiden nichts.**
       - type: definition
         term: Epik
         explanation: Die erzählenden Texte, zum Beispiel Erzählung und Roman.
@@ -109,18 +111,18 @@ blocks:
         licence: gemeinfrei
       - type: single-choice
         id: woran-lyrik
-        text: Woran erkennst du an diesen beiden Texten, dass es Gedichte sind?
+        text: "Woran erkennst du an diesen beiden Texten, dass es Gedichte sind?"
         options:
-          - text: Sie sind kurz.
+          - text: "Sie sind sehr kurz."
             correct: false
-            info: Auch Erzählungen können sehr kurz sein.
-          - text: Sie sind in Verse geteilt.
+            info: "Auch Erzählungen können sehr kurz sein."
+          - text: "Sie sind in Verse geteilt."
             correct: true
-            info: Jede Zeile endet an einer festen Stelle, nicht am Seitenrand.
-          - text: Es kommt Natur vor.
+            info: "Jede Zeile endet an einer festen Stelle, nicht am Seitenrand."
+          - text: "Sie haben Reime."
             correct: false
-            info: Natur kommt auch in Erzählungen und Theaterstücken vor.
-        explanation: Das sichere Merkmal ist die Einteilung in Verse.
+            info: "Diese beiden reimen sich zwar, aber nicht jedes Gedicht tut das."
+        explanation: "Das sichere Merkmal ist die Einteilung in Verse."
   - type: section
     id: uebung
     title: Übung
@@ -177,7 +179,7 @@ blocks:
       - type: open-task
         id: eigene-form
         task: |
-          Für den Theaterabend gibt dir Ben sein „Theaterstück“ (ausgedacht):
+          Für den Theaterabend gibt dir Ben sein „Theaterstück“ (ausgedacht). Lies es unten.
 
           Erkläre Ben, warum das noch kein Theaterstück ist, und schreibe die Stelle so um, dass zwei Kinder sie spielen können.
         material:

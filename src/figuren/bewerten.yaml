@@ -42,7 +42,7 @@ blocks:
           „Jonas hatte sich das Buch ausgeliehen“ sagt nichts darüber, ob er falsch handelt, Leihen ist in Ordnung. Erst
           „Ich habe es noch nicht fertig“ zeigt, dass er den Schaden verschweigt. So wird aus einer Meinung ein Urteil, dem
           andere folgen können: „Ich finde es falsch, dass Jonas nichts sagt, **weil** Aylin ein Recht darauf hat, es zu
-          wissen. Im Text steht: ‚Er legte das Buch in den Ranzen, ohne etwas zu sagen.‘“
+          wissen. Im Text steht: ‚Jonas sagte: Ich habe es noch nicht fertig.‘“
 
           Die **Begründung** sagt, warum du so urteilst, zum Beispiel wem es schadet oder nützt. Der **Beleg** ist die Stelle,
           die zeigt, was die Figur tut oder sagt. Du darfst auch anders urteilen, etwa „Ich kann verstehen, dass er Angst
@@ -125,19 +125,18 @@ blocks:
                 beleg: a
       - type: single-choice
         id: begruendung-waehlen
-        text: |
-          „Ich finde richtig, dass Sofia die Kette zurückbringt, weil …“ Welcher Satz passt am besten weiter?
+        text: "„Ich finde richtig, dass Sofia die Kette zurückbringt, weil …“ Welcher Satz passt am besten weiter?"
         options:
-          - text: "… die Kette schön glitzert."
+          - text: "… die Kette so schön in der Sonne glitzert."
             correct: false
-            info: Das begründet eher, warum sie die Kette behalten wollte.
-          - text: "… Sofia Glück gehabt hat."
+            info: "Das begründet eher, warum sie die Kette behalten wollte."
+          - text: "… Sofia am Nachmittag viel Glück gehabt hat."
             correct: false
-            info: Glück ist kein Grund für richtig oder falsch.
-          - text: "… Lilli die Kette von ihrer Oma vermisst und weint."
+            info: "Glück ist kein Grund für richtig oder falsch."
+          - text: "… Lilli die Kette ihrer Oma sehr vermisst."
             correct: true
-            info: Der Grund nennt, was das Zurückgeben für Lilli bedeutet.
-        explanation: Eine gute Begründung nennt, warum das Verhalten anderen nützt oder schadet.
+            info: "Der Grund nennt, was das Zurückgeben für Lilli bedeutet."
+        explanation: "Eine gute Begründung nennt, warum das Verhalten anderen nützt oder schadet."
       - type: text
         text: Lege die Geschichte von der Kette auf die Treppe. So siehst du, wo Sofia sich entscheidet.
       - type: vue-component
@@ -209,18 +208,18 @@ blocks:
                   - s4
       - type: single-choice
         id: schritt-falsch
-        text: Bei welchem Schritt handelt Sofia noch nicht richtig?
+        text: "Auf welchen Schritt bezieht sich das Urteil „Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte“?"
         options:
-          - text: Sie findet die Kette.
+          - text: "Sie findet die Kette."
             correct: false
-            info: Etwas zu finden ist weder richtig noch falsch.
-          - text: Sie läuft zu Lilli.
+            info: "Beim Finden ist noch nichts entschieden."
+          - text: "Sie läuft zu Lilli."
             correct: false
-            info: Damit macht sie es wieder gut.
-          - text: Sie steckt die Kette ein.
+            info: "Da will sie die Kette nicht mehr behalten."
+          - text: "Sie steckt die Kette ein."
             correct: true
-            info: Sie behält etwas, das ihr nicht gehört, ohne zu fragen.
-        explanation: An der Treppe sieht man, dass Sofia erst falsch und dann richtig handelt.
+            info: "Hier nimmt sie die Kette an sich, um sie zu behalten."
+        explanation: "Ein Urteil bezieht sich auf einen bestimmten Schritt. An der Treppe findest du ihn."
       - type: open-task
         id: eigenes-urteil
         task: |
@@ -237,15 +236,13 @@ blocks:
             licence: CC-BY-4.0
         points:
           - {
-              text: "Falsch ist, dass er auf den Hund zeigt („zeigte er auf den Hund“), weil der Hund dafür Schimpfe bekommt.",
+              text: "Ich sage, was ich falsch finde, mit Grund (der Hund bekommt die Schimpfe) und Stelle („zeigte er auf den Hund“).",
               source: /figuren/bewerten/#erklaerung,
             }
+          - { text: "Ich gehe auf „Moritz sah zu Boden“ ein.", source: /figuren/bewerten/#erklaerung }
+          - { text: "Ich gehe auf „Der Hund war es nicht“ ein.", source: /figuren/bewerten/#erklaerung }
           - {
-              text: "Gegen „einfach gemein“ spricht, dass er zu Boden sieht: Es ist ihm offenbar nicht egal.",
-              source: /figuren/bewerten/#erklaerung,
-            }
-          - {
-              text: "Am Ende gibt er zu: „Der Hund war es nicht.“ Das macht einen Teil wieder gut.",
+              text: "Ich sage, ob „einfach gemein“ stimmt, und stütze das mit einer dieser Stellen.",
               source: /figuren/bewerten/#erklaerung,
             }
         solution: |

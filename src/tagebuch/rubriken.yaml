@@ -87,7 +87,7 @@ blocks:
           - text: "„Er nahm den Schlüssel, und seine Hand zitterte.“"
             correct: false
             info: Das ist der Wortlaut aus Kapitel 4. Als Zitat gehört er in „Lieblingsstelle“.
-          - text: Herr Brandt ist aufgeregt, als er den Schlüssel nimmt.
+          - text: Herr Brandt greift mit zitternder Hand nach dem Schlüssel.
             correct: true
             info: Der Satz sagt das Ereignis mit anderen Wörtern.
           - text: Die drei säen im April die Samen.
@@ -118,7 +118,7 @@ blocks:
               source: /tagebuch/rubriken/#erklaerung,
             }
           - {
-              text: "Lieblingsstelle: „Er nahm den Schlüssel, und seine Hand zitterte.“ in Anführungszeichen.",
+              text: "Lieblingsstelle: „Er nahm den Schlüssel, und seine Hand zitterte.“ „So ein schöner Satz!“ zeigt nur, welcher gemeint ist.",
               source: /tagebuch/rubriken/#erklaerung,
             }
           - {

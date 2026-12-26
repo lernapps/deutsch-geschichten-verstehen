@@ -44,7 +44,7 @@ blocks:
 
           Diese vier Felder bilden die Figurenkarte. Dazu kommt ein Schild: Haupt- oder Nebenfigur.
 
-          **Merke: Aussehen kann man sehen. Eine Eigenschaft zeigt sich erst darin, was die Figur tut.**
+          **Merke: Aussehen kann man sehen. Eine Eigenschaft zeigt sich oft erst darin, was die Figur tut.**
   - type: section
     id: uebung
     title: Übung
@@ -153,7 +153,7 @@ blocks:
         id: eigene-karte
         task: |
           Im Leseclub soll zu jeder neuen Geschichte eine Figurenkarte an die Wand, damit auch die mitreden können, die noch
-          nicht gelesen haben. Heute bist du dran (ausgedacht):
+          nicht gelesen haben. Heute bist du mit der Geschichte unten (ausgedacht) dran.
 
           Schreibe die Karte zu Frieda: zu jedem Feld einen Satz, und ob sie Haupt- oder Nebenfigur ist, mit Grund.
         material:

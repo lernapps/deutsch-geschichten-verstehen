@@ -3,7 +3,7 @@ description: Aus dem Handeln einer Figur schließen, wie sie ist und was sie wil
 competencies: [figuren-untersuchen]
 scope: |
   Eigenschaften und Wünsche stehen oft nicht wörtlich da. Man schließt sie aus dem, was eine Figur tut, sagt und denkt.
-  Eine Lage wie „hungrig“ oder „müde“ ist keine Eigenschaft.
+  Ein Zustand wie „hungrig“ oder „müde“ ist keine Eigenschaft.
 blocks:
   - type: text
     text: |
@@ -26,7 +26,7 @@ blocks:
             info: Er behält nicht, was ihm nicht gehört.
           - text: hungrig
             correct: false
-            info: Das steht nicht da, und es wäre eine Lage, keine Eigenschaft.
+            info: Das steht nicht da, und es wäre ein Zustand, keine Eigenschaft.
           - text: neugierig
             correct: false
             info: Er fragt und forscht hier nichts.
@@ -39,12 +39,13 @@ blocks:
         text: |
           Noah könnte den Schein behalten, und er hätte sogar einen Grund dafür: das Heft. Er bringt ihn trotzdem zurück.
           Wer nicht ehrlich wäre, hätte anders gehandelt. So schließt du: **Was tut die Figur, und was hätte eine andere
-          getan?** Daraus ergibt sich auch, was sie will.
+          getan?** Auch seinen Wunsch erkennst du daran: Der Schein soll zu dem zurück, dem er gehört, obwohl Noah gern ein
+          Heft hätte.
 
-          Pass auf, was du eine Eigenschaft nennst. Eine **Eigenschaft** bleibt und zeigt sich auch an anderen Tagen. Eine
-          **Lage** wie hungrig, müde oder nass geht vorbei. Ein **Gefühl** ist, wie es einer Figur gerade geht: traurig,
-          froh, ängstlich. Man erkennt es oft daran, was der Körper tut. Darum reicht ein einzelner Moment selten: Wer einmal
-          laut wird, ist noch nicht unfreundlich.
+          Pass auf, was du eine Eigenschaft nennst. Eine **Eigenschaft** bleibt und zeigt sich auch an anderen Tagen. Ein
+          **Zustand** wie hungrig, müde oder nass geht vorbei. Ein **Gefühl** ist, wie es einer Figur gerade geht: traurig,
+          froh, erschrocken. Man erkennt es oft daran, was der Körper tut. Eine einzelne Handlung ist darum ein Hinweis.
+          Sicherer wirst du, wenn mehrere Stellen dasselbe zeigen.
 
           **Merke: Sag zu jedem Eigenschaftswort, welche Handlung es zeigt.**
   - type: section
@@ -85,7 +86,7 @@ blocks:
               answer: ausdauernd
           rejected:
             - seed: 1
-              answer: ehrgeizlos
+              answer: bequem
       - type: quote
         text: |
           Jeden Morgen stellt Frau Sahin eine Schale Wasser vor die Tür, für die Vögel. Auch im Regen geht sie hinaus. Als

@@ -164,13 +164,13 @@ blocks:
         id: frage-3
         text: "Warum wird Nela „heiß im Gesicht“, als sie das Foto sieht?"
         options:
-          - text: "Weil es in der Wohnung sehr warm ist."
+          - text: "Weil es in der Wohnung an diesem Morgen sehr warm ist."
             correct: false
             info: "Von der Wärme steht nichts da. Lies Kapitel 3 noch einmal."
-          - text: "Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört."
+          - text: "Weil sie merkt, dass sie etwas von Herrn Brandt behalten hat."
             correct: true
             info: "Sie schämt sich, ohne dass das Wort dasteht."
-          - text: "Weil sie sich über das schöne Foto freut."
+          - text: "Weil sie sich über das schöne alte Foto von Herzen freut."
             correct: false
             info: "Der nächste Satz sagt etwas anderes: Die Dose gehörte nicht ihr."
         explanation: "Gefühle stehen oft zwischen den Zeilen."
