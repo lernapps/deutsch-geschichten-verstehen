@@ -164,12 +164,13 @@ Die Muster des Leitfadens (Sortieren, Handlungstreppe, Figurenkarte, Markierübu
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Creator, über den Orchestrator weitergegeben: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“. Der Orchestrator hat PR #3 gemergt.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
 - [ ] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
@@ -185,13 +186,16 @@ Die Muster des Leitfadens (Sortieren, Handlungstreppe, Figurenkarte, Markierübu
 
 ### Phases reached
 
-Commit bis Vorschau-PR mit grüner CI; Recherche und Plan vom Orchestrator bestätigt. Merge offen (Orchestrator).
+Commit: Recherche und Plan vom Orchestrator bestätigt, PR #3 gemergt und online (Lauf „Pages“ grün, Adresse geprüft).
 
 ### Creator turns after the plan
 
-0 Nachrichten des Creators; der Orchestrator beantwortete den Checkpoint.
+1, über den Orchestrator weitergegeben: stehendes Ja zum Mergen („guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“).
 
 ### Where I had to guess
 
-- Die Lernenden-Prüfung der Plan-Aufgaben ersetzt die Fable-Prüfung des Auftrags (guess).
-- Fable-Funde nicht umgesetzt: Zweitverwendung von Namen und Geschichtenthemen, interne Ids, Höhe der Ketten-Treppe (Kleinigkeiten ohne Fehler); Goethe-Titel und Komma bei Morgenstern ungeprüft belassen.
+- Die Lernenden- und Fachprüfung der Plan-Aufgaben ersetzt die Fable-Prüfung des Auftrags; nach den Korrekturen kein zweiter Lauf.
+- Fable-Kleinigkeiten offen: mehrfach genutzte Namen (dürfen laut Orchestrator bleiben) und Themen, interne Ids, leichte Ketten-Treppe.
+- Goethe „Ein gleiches“ (Druck 1815): nur an Sekundärangaben aus der Websuche belegt, unverändert.
+- Morgenstern „Das ästhetische Wiesel“: die ersten drei Verse stimmen mit Projekt Gutenberg überein.
+- Morgenstern „Die drei Spatzen“, Komma nach „Haselstrauch“: ungeprüft. LiederNet ohne, eine Vertonungsseite mit Komma; keine Druckausgabe gelesen (Wikisource 429, Gutenberg-Band ohne das Gedicht in den gelesenen Kapiteln), unverändert.
