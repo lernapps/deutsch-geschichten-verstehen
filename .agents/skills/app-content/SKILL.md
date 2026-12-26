@@ -31,9 +31,21 @@ Ids are bare in page front matter (`deutsch` unit app).
 ## Content structure
 
 Chapter order in `src/app.yaml`: text, formen, handlung, figuren, buch, tagebuch. A page: front matter
-(competencies, `scope`), then sections `einstieg` (try first, then feedback), `erklaerung` (example, counterexample,
-typical mistake, note „Merke“), `uebung` (easy to hard). At least one question or generated block per page, and every
-chapter ends with an `open-task` with checklist and model answer. Model page: `src/handlung/treppe.yaml`.
+(competencies, `scope`), then:
+
+1. A first `text` block: connects to the previous page and says in the learner's own life why this is needed. Never
+   „Ich kann …“ or „Hier lernst du …“.
+2. `einstieg`: a find or puzzle the learner notices something in, never a definition.
+3. `erklaerung`: one flowing text that explains exactly that find, at most one „**Merke: …**“ sentence in it. No
+   second box, list or table with the same content. `definition` cards only for a new term, not repeated in the text.
+4. `uebung`: easy to hard; justify and apply. No hint names the solution.
+5. One `open-task` at the end of the page: a situation with an addressee („Luca fragt dich …“), invented material as
+   a `quote` block under `material`, more than the closed exercises ask (transfer, distinguish, judge), 3 to 4
+   `points` that name the content this material requires (not the form), and a `solution` that fulfils exactly them.
+   Where a quick judgement is at stake, a point names the second passage that refutes or supports it.
+
+At least one question or generated block per page. A recap page only has the connecting first paragraph, the recap
+text and a self-test. Model page: `src/handlung/treppe.yaml`.
 
 ## Terminology
 
@@ -57,7 +69,8 @@ folder.
 - Markierübung (`MarkingExercise` over `AnnotatedTextExercise`): texts in `src/texts/`.
 - single-choice / multiple-choice: distractors from the same text, equal number of options, correct option not
   always in the same position (the runtime shuffles deterministically).
-- open-task: checklist plus model answer; nothing is sent. Quote point texts that contain a comma.
+- open-task: see page structure; nothing is sent. No `>` quotations in `task` (build error). Quote point texts that
+  contain a comma.
 - Practice book „Die blaue Dose“: `src/texts/kapitel-1.md` … `kapitel-6.md`, read with `TextReader` (ids
   `kapitel-N`), one question per chapter whose wrong answers name the chapter. `Buchblatt` is the print template for the
   learner's own book: no storage, no name field.
@@ -82,7 +95,7 @@ or sentences changed. „informiert“ cards use curated facts only. Spannung is
 1. Add `src/<chapter>/chapter.yaml` and its entry in `src/app.yaml`.
 2. Add pages with competencies and `scope`.
 3. Put data in `src/data/`, texts in `src/texts/`; reuse the patterns above.
-4. End the chapter with an `open-task`; keep nothing stored and ask for no names. Add 2 bis 3 exercises per page to
+4. End each page with an `open-task`; keep nothing stored and ask for no names. Add 2 bis 3 exercises per page to
    `selfAssessment` in the chapter's `chapter.yaml` (skill `lernapps-explainer-self-assessment`).
 5. `npx vp check --fix`, tests, `npx --no -- lernapps check`, commit.
 
@@ -96,3 +109,5 @@ or sentences changed. „informiert“ cards use curated facts only. Spannung is
 - Fuß tasks: place and time never stand word for word in the steps; two figures per story.
 - No grade level in any learner text („5. Klasse“ slipped in once).
 - Distractors are plausible misconceptions, all options built alike.
+- No name that pairs a figure behaving badly with a stereotype of origin.
+- Replacing a whole section can drop an exercise: build after every edit (`selfAssessment` catches ids).

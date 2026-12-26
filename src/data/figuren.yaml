@@ -41,28 +41,28 @@
         text: "Paula sieht, dass ein Kind hingefallen ist, und läuft sofort zu ihm.",
         passend: [hilfsbereit],
         falsch: [neugierig, leichtsinnig, erschrocken, geizig],
-        grund: "Sie wartet nicht und kümmert sich um das Kind.",
+        grund: "Achte darauf, was sie tut: Sie wartet nicht und kümmert sich um das Kind.",
       }
     - {
         id: h2,
         text: "Paula springt vom Dreimeterbrett, obwohl ihre Knie zittern.",
         passend: [mutig],
-        falsch: [leichtsinnig, ängstlich, ehrgeizig, faul],
-        grund: "Sie hat Angst und tut es trotzdem, das ist keine Unvorsicht.",
+        falsch: [leichtsinnig, übermütig, ehrgeizig, faul],
+        grund: "Schau auf beides: Ihre Knie zittern, und sie springt trotzdem.",
       }
     - {
         id: h3,
         text: "Paula merkt sich den Geburtstag jedes Kindes und bringt jedem eine Kleinigkeit mit.",
         passend: [aufmerksam],
         falsch: [neugierig, stolz, ehrgeizig, vergesslich],
-        grund: "Sie denkt an andere.",
+        grund: "Sie merkt sich, was anderen wichtig ist, und tut etwas für sie.",
       }
     - {
         id: h4,
-        text: "Paula fragt im Sachunterricht immer weiter, bis sie weiß, wie ein Motor läuft.",
+        text: "Paula fragt im Unterricht immer weiter, bis sie weiß, wie ein Motor läuft.",
         passend: [wissbegierig],
         falsch: [ungeduldig, besserwisserisch, stolz, gleichgültig],
-        grund: "Sie will etwas wirklich verstehen.",
+        grund: "Sie fragt so lange, bis sie es verstanden hat.",
       }
 - id: emil
   name: Emil
@@ -94,29 +94,29 @@
         id: h1,
         text: "Emil baut sein Modell dreimal neu auf, bis alles passt.",
         passend: [ausdauernd],
-        falsch: [ungeduldig, ehrgeizlos, unzufrieden, müde],
-        grund: "Er gibt nicht nach dem ersten Versuch auf.",
+        falsch: [ungeduldig, bequem, unzufrieden, müde],
+        grund: "Er fängt jedes Mal neu an, bis es passt.",
       }
     - {
         id: h2,
         text: "Emil gibt zu, dass er die Tasse zerbrochen hat, obwohl niemand es gesehen hat.",
         passend: [ehrlich],
         falsch: [ängstlich, unvorsichtig, höflich, stolz],
-        grund: "Er sagt die Wahrheit, obwohl er auch schweigen könnte.",
+        grund: "Er sagt, was war, obwohl er auch schweigen könnte.",
       }
     - {
         id: h3,
         text: "Emil hört der neuen Mitschülerin lange zu, bevor er ihr die Schule zeigt.",
         passend: [rücksichtsvoll],
         falsch: [schüchtern, neugierig, langsam, gleichgültig],
-        grund: "Er nimmt sich Zeit für sie.",
+        grund: "Er nimmt sich Zeit und hört ihr zu, bevor er loslegt.",
       }
     - {
         id: h4,
         text: "Emil räumt nach dem Basteln alles auf, auch die Sachen der anderen.",
         passend: [hilfsbereit],
         falsch: [pingelig, müde, gehorsam, stolz],
-        grund: "Er tut mehr, als er müsste.",
+        grund: "Er räumt auch weg, was nicht von ihm ist.",
       }
 - id: paula-text
   name: Paula
@@ -130,7 +130,7 @@
       }
     - {
         id: b,
-        text: "In der Pause sitzt sie am liebsten neben Emil.",
+        text: "In der Pause sitzt sie immer neben Emil.",
         feld: beziehungen,
         grund: "Es zeigt, wie sie zu Emil steht.",
       }

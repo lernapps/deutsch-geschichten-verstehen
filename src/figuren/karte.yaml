@@ -5,14 +5,16 @@ scope: |
   Eine Figurenkarte hält fest, was der Text über eine Figur sagt: Aussehen (was man sehen kann), Eigenschaften (wie die
   Figur ist), Wünsche (was sie will) und Beziehungen (wie sie zu anderen steht). Haupt- und Nebenfigur werden markiert.
 blocks:
+  - type: text
+    text: |
+      Ort, Zeit und Hauptfigur findest du jetzt. Aber was ist das für eine Figur? Erzählst du jemandem von einem Buch, kommt
+      genau diese Frage. Eine Figurenkarte hilft dir zu antworten: Sie sammelt, was der Text wirklich über die Figur sagt.
   - type: section
     id: einstieg
     title: Was weißt du über Mia?
     blocks:
       - type: text
         text: |
-          Ich kann zu einer Figur sammeln, was der Text über sie sagt.
-
           „Mia zog ihre gelben Gummistiefel an. Sie wollte unbedingt den Frosch im Teich sehen. Ihrem Nachbarn Herrn Koch
           half sie jeden Sonntag beim Gießen.“
       - type: single-choice
@@ -31,22 +33,18 @@ blocks:
         explanation: Wünsche erkennst du an Wörtern wie „will“, „möchte“, „hofft“.
   - type: section
     id: erklaerung
-    title: Die vier Felder
+    title: Drei Sätze über Mia
     blocks:
       - type: text
         text: |
-          Jede Stelle über eine Figur gehört in eines von vier Feldern:
+          Die drei Sätze sagen ganz Verschiedenes. Die gelben Stiefel kann man sehen: Das gehört zum **Aussehen**. „Sie
+          wollte unbedingt den Frosch sehen“ ist ein **Wunsch**. Dass sie Herrn Koch jeden Sonntag hilft, zeigt, wie sie zu
+          ihm steht, also eine **Beziehung**. Es zeigt aber auch, wie sie ist, nämlich hilfsbereit, und das ist eine
+          **Eigenschaft**. Zeigt eine Stelle zwei Dinge, legst du sie dorthin, wo sie vor allem hingehört.
 
-          - **Aussehen:** Was kann man sehen? „trägt gelbe Stiefel“
-          - **Eigenschaften:** Wie ist die Figur? „hilft gern, ist geduldig“
-          - **Wünsche:** Was will sie? „möchte den Frosch sehen“
-          - **Beziehungen:** Wie steht sie zu anderen? „ist mit Herrn Koch befreundet“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Manche Stelle zeigt mehr als eine Sache. Wähle, was sie vor allem zeigt. Und: Aussehen ist nicht dasselbe wie Eigenschaft: „hat rote Haare“ sieht man, „ist mutig“ zeigt sich erst im Handeln.
+          Diese vier Felder bilden die Figurenkarte. Dazu kommt ein Schild: Haupt- oder Nebenfigur.
+
+          **Merke: Aussehen kann man sehen. Eine Eigenschaft zeigt sich oft erst darin, was die Figur tut.**
   - type: section
     id: uebung
     title: Übung
@@ -153,21 +151,38 @@ blocks:
         explanation: Den Wunsch erschließt du aus dem, was Kemal tut.
       - type: open-task
         id: eigene-karte
-        task:
-          Lege eine Figurenkarte zu einer Figur aus einem Buch oder Film an, das du kennst. Schreibe zu jedem der vier
-          Felder mindestens einen Satz. Schreibe auch dazu, ob sie Haupt- oder Nebenfigur ist.
+        task: |
+          Im Leseclub soll zu jeder neuen Geschichte eine Figurenkarte an die Wand, damit auch die mitreden können, die noch
+          nicht gelesen haben. Heute bist du mit der Geschichte unten (ausgedacht) dran.
+
+          Schreibe die Karte zu Frieda: zu jedem Feld einen Satz, und ob sie Haupt- oder Nebenfigur ist, mit Grund.
+        material:
+          - type: quote
+            text: |
+              Frieda klebte sich das dritte Pflaster aufs Knie. Seit einer Woche übte sie jeden Nachmittag auf dem alten Rad ihres
+              Bruders Theo. Nach dem Sturz hatte sie nur kurz die Zähne zusammengebissen und war wieder aufgestiegen. Am Samstag
+              wollte sie mit zum Waldsee fahren, ohne dass Theo auf sie warten musste.
+            origin: { author: Für diese App geschrieben, work: Friedas Ausflug, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
-          - { text: "Jedes Feld hat mindestens einen Satz.", source: /figuren/karte/#erklaerung }
-          - { text: "Bei Aussehen steht nur Sichtbares.", source: /figuren/karte/#erklaerung }
+          - { text: "Aussehen: Frieda hat Pflaster am Knie. Das kann man sehen.", source: /figuren/karte/#erklaerung }
           - {
-              text: "Die Figur ist als Haupt- oder Nebenfigur bezeichnet.",
+              text: "Eigenschaft: ausdauernd oder zäh, denn sie übt jeden Nachmittag und steigt nach dem Sturz wieder auf.",
+              source: /figuren/karte/#erklaerung,
+            }
+          - {
+              text: "Wunsch: ohne Warten mit zum Waldsee fahren. Beziehung: Theo ist ihr Bruder.",
+              source: /figuren/karte/#erklaerung,
+            }
+          - {
+              text: "Frieda ist die Hauptfigur, weil die Geschichte ihr folgt und erzählt, was sie will.",
               source: /handlung/ort-zeit-figuren/#erklaerung,
             }
-          - { text: "Die Sätze sind vollständig.", kind: form }
         solution: |
-          Beispiel zu Paula aus den Übungen (Hauptfigur):
+          **Frieda (Hauptfigur,** denn die Geschichte folgt ihr und erzählt, was sie will)
 
-          - **Aussehen:** Sie trägt eine grüne Jacke mit Flicken.
-          - **Eigenschaften:** Sie ist hilfsbereit.
-          - **Wünsche:** Sie möchte beim Schwimmfest dabei sein.
-          - **Beziehungen:** Sie ist mit Emil befreundet.
+          - **Aussehen:** Sie hat Pflaster am Knie.
+          - **Eigenschaften:** Sie ist ausdauernd: Sie übt jeden Nachmittag und steigt nach dem Sturz wieder auf.
+          - **Wünsche:** Sie will mit zum Waldsee fahren, ohne dass Theo warten muss.
+          - **Beziehungen:** Theo ist ihr Bruder, und sie übt auf seinem alten Rad.
