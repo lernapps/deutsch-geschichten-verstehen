@@ -161,11 +161,14 @@ blocks:
 
           Antworte Lea: Hat sie recht? Erkläre, warum Jakob gefaucht hat, und nenne eine Eigenschaft mit der Stelle, die sie zeigt.
         material:
-          - type: text
+          - type: quote
             text: |
               „Lass das!“, fauchte Jakob, als Ida nach seiner Tasche griff. Er war blass und hatte seit dem Morgen kaum etwas
               gesagt. In der Pause sah Ida, wie er einen verletzten Spatz aus der Tasche in einen Karton setzte und ihm vorsichtig
               Wasser hinstellte. Dann schob er Ida den Karton hin. „Hältst du ihn mal? Aber leise.“
+            origin: { author: Für diese App geschrieben, work: Jakob und Ida, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - {
               text: "Das „Lass das!“ allein reicht nicht: Jakob wollte den Spatz in der Tasche schützen.",

@@ -82,10 +82,13 @@ blocks:
 
           Vergleiche mit Kapitel 5. Sag Ben, was fehlt, und schreibe ihm einen besseren Eintrag.
         material:
-          - type: text
+          - type: quote
             text: |
               Herr Brandt bat Nela in die Küche und machte Kakao. Er holte eine kleine Holzkiste aus dem Schrank. Ich fand das
               Kapitel gut.
+            origin: { author: Für diese App geschrieben, work: Bens Eintrag, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - { text: "Die Angabe „Kapitel 5“ fehlt.", source: /tagebuch/eintraege/#erklaerung }
           - {

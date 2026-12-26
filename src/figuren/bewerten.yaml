@@ -228,10 +228,13 @@ blocks:
 
           Antworte in der Gruppe: Was findest du an seinem Verhalten falsch oder richtig? Und stimmt „einfach gemein“?
         material:
-          - type: text
+          - type: quote
             text: |
               Moritz aß heimlich den letzten Keks. Als seine Schwester Lina danach suchte, zeigte er auf den Hund. Lina schimpfte
               mit dem Hund. Moritz sah zu Boden. Vor dem Schlafen sagte er leise: „Der Hund war es nicht.“
+            origin: { author: Für diese App geschrieben, work: Der letzte Keks, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - {
               text: "Falsch ist, dass er auf den Hund zeigt („zeigte er auf den Hund“), weil der Hund dafür Schimpfe bekommt.",

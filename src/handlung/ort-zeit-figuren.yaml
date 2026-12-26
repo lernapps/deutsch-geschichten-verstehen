@@ -286,11 +286,14 @@ blocks:
 
           Antworte Nele und nenne zu jeder Angabe den Hinweis, der sie verrät.
         material:
-          - type: text
+          - type: quote
             text: |
               „Noch ein Ball, dann ist Schluss!“, rief die Trainerin. Pia wrang ihr Trikot aus. Hinter den hohen Fenstern war es
               schwarz, nur die Lampen am Parkplatz brannten. Oben auf der Tribüne gähnte ihr Vater und sah auf die Uhr. Pia
               wollte diesen einen Punkt unbedingt noch holen.
+            origin: { author: Für diese App geschrieben, work: Pias Training, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - {
               text: "Ort: eine Sporthalle. Das verraten Trainerin, Trikot, Tribüne und die hohen Fenster.",

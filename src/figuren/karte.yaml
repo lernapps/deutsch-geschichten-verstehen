@@ -157,11 +157,14 @@ blocks:
 
           Schreibe die Karte zu Frieda: zu jedem Feld einen Satz, und ob sie Haupt- oder Nebenfigur ist, mit Grund.
         material:
-          - type: text
+          - type: quote
             text: |
               Frieda klebte sich das dritte Pflaster aufs Knie. Seit einer Woche übte sie jeden Nachmittag auf dem alten Rad ihres
               Bruders Theo. Nach dem Sturz hatte sie nur kurz die Zähne zusammengebissen und war wieder aufgestiegen. Am Samstag
               wollte sie mit zum Waldsee fahren, ohne dass Theo auf sie warten musste.
+            origin: { author: Für diese App geschrieben, work: Friedas Ausflug, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - { text: "Aussehen: Frieda hat Pflaster am Knie. Das kann man sehen.", source: /figuren/karte/#erklaerung }
           - {

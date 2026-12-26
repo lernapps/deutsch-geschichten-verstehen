@@ -232,11 +232,14 @@ blocks:
           Schreibe für Mika die Schritte als Treppe in der Reihenfolge auf, in der sie geschehen sind. Markiere den Höhepunkt und
           erkläre, warum du ihn dort setzt. Sage auch, welchen Satz du weglässt.
         material:
-          - type: text
+          - type: quote
             text: |
               „Ich hab Krümel wieder! Er saß im Gummistiefel. Gesucht hab ich ihn, weil seine Käfigtür offen stand. Die hatte ich
               nach dem Füttern nicht richtig zugemacht. Er ist ja so klein und hellbraun! Als es dann im Stiefel raschelte, war
               die Katze schon auf dem Weg dorthin, und ich wusste nicht, ob ich schneller bin.“
+            origin: { author: Für diese App geschrieben, work: Mikas Nachricht, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - {
               text: "Unten steht: Mika macht die Käfigtür nicht richtig zu. Das „hatte … zugemacht“ war vor der Suche.",

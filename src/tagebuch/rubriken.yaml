@@ -105,10 +105,13 @@ blocks:
 
           Schreibe die Einträge unter die vier Rubriken. Ergänze, was noch fehlt.
         material:
-          - type: text
+          - type: quote
             text: |
               Nela bringt Herrn Brandt die Dose. Er nahm den Schlüssel, und seine Hand zitterte. So ein schöner Satz! Ich war
               richtig erleichtert. Wozu passt der Schlüssel wohl?
+            origin: { author: Für diese App geschrieben, work: Samiras Zettel, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - {
               text: "Was passiert: Nela bringt Herrn Brandt die Dose. Was denke ich: Ich war erleichtert.",

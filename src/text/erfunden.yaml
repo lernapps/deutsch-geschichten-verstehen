@@ -134,10 +134,13 @@ blocks:
 
           Antworte Luca in drei bis fünf Sätzen: Was darf in den Bericht, was nicht, und was sollte er vorher prüfen?
         material:
-          - type: text
+          - type: quote
             text: |
               Seit Montag steht im Schulgarten eine neue Regentonne. Sie fasst 500 Liter. „Endlich muss niemand mehr zum
               Wasserhahn laufen“, seufzte die alte Gießkanne Gerda. Die Garten-AG will mit dem Regenwasser die Beete gießen.
+            origin: { author: Für diese App geschrieben, work: Lucas Text, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - {
               text: "Den Satz mit Gerda streiche ich: Eine Gießkanne kann nicht seufzen, Gerda gibt es nur in diesem Text.",

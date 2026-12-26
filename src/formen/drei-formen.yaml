@@ -65,6 +65,21 @@ blocks:
       - type: definition
         term: Dramatik
         explanation: "Die Theaterstücke. Ihre Spielhinweise, meist in Klammern, heißen Regieanweisungen."
+      - type: single-choice
+        id: woertliche-rede
+        text: |
+          „‚Ich komme gleich‘, rief Opa und suchte seine Brille.“ Zu welcher Form gehört der Satz am ehesten?
+        options:
+          - text: Zur Dramatik, denn jemand spricht.
+            correct: false
+            info: In einem Theaterstück steht der Name vor der Rede, und niemand erzählt nebenher.
+          - text: Zur Lyrik, denn es gibt Anführungszeichen.
+            correct: false
+            info: Anführungszeichen haben nichts mit Versen zu tun.
+          - text: Zur Epik, denn jemand erzählt, was Opa tut.
+            correct: true
+            info: "„rief Opa und suchte“ berichtet jemand von außen."
+        explanation: Wörtliche Rede gibt es auch in Erzählungen.
   - type: section
     id: gedichte
     title: Zwei Gedichte
@@ -112,21 +127,6 @@ blocks:
     blocks:
       - type: text
         text: Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen stammen von Christian Morgenstern.
-      - type: single-choice
-        id: woertliche-rede
-        text: |
-          „‚Ich komme gleich‘, rief Opa und suchte seine Brille.“ Zu welcher Form gehört der Satz am ehesten?
-        options:
-          - text: Zur Dramatik, denn jemand spricht.
-            correct: false
-            info: In einem Theaterstück steht der Name vor der Rede, und niemand erzählt nebenher.
-          - text: Zur Lyrik, denn es gibt Anführungszeichen.
-            correct: false
-            info: Anführungszeichen haben nichts mit Versen zu tun.
-          - text: Zur Epik, denn jemand erzählt, was Opa tut.
-            correct: true
-            info: "„rief Opa und suchte“ berichtet jemand von außen."
-        explanation: Wörtliche Rede gibt es auch in Erzählungen.
       - type: vue-component
         id: sortieren-formen
         component: Sortieren
@@ -181,10 +181,13 @@ blocks:
 
           Erkläre Ben, warum das noch kein Theaterstück ist, und schreibe die Stelle so um, dass zwei Kinder sie spielen können.
         material:
-          - type: text
+          - type: quote
             text: |
               „Hast du meinen Hut gesehen?“, fragte die Ente. Der Frosch zuckte mit den Schultern. „Frag doch die Schnecke“,
               sagte er und tauchte ab. Die Ente watschelte los.
+            origin: { author: Für diese App geschrieben, work: Bens Theaterstück, year: 2026 }
+            source: Für diese App geschrieben
+            licence: CC-BY-4.0
         points:
           - {
               text: "Hier erzählt jemand, was Ente und Frosch tun. Es ist eine Erzählung, auch wenn die Figuren sprechen.",
