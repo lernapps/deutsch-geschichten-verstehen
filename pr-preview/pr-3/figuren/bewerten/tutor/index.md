@@ -60,7 +60,7 @@ ohne etwas zu sagen. Am nächsten Tag fragte Aylin danach. Jonas sagte: „Ich h
 „Jonas hatte sich das Buch ausgeliehen“ sagt nichts darüber, ob er falsch handelt, Leihen ist in Ordnung. Erst
 „Ich habe es noch nicht fertig“ zeigt, dass er den Schaden verschweigt. So wird aus einer Meinung ein Urteil, dem
 andere folgen können: „Ich finde es falsch, dass Jonas nichts sagt, **weil** Aylin ein Recht darauf hat, es zu
-wissen. Im Text steht: ‚Er legte das Buch in den Ranzen, ohne etwas zu sagen.‘“
+wissen. Im Text steht: ‚Jonas sagte: Ich habe es noch nicht fertig.‘“
 
 Die **Begründung** sagt, warum du so urteilst, zum Beispiel wem es schadet oder nützt. Der **Beleg** ist die Stelle,
 die zeigt, was die Figur tut oder sagt. Du darfst auch anders urteilen, etwa „Ich kann verstehen, dass er Angst
@@ -147,18 +147,17 @@ Lege die Geschichte von der Kette auf die Treppe. So siehst du, wo Sofia sich en
   - Nr. 37: Was denkst du über Sofia? Wähle ein Urteil und die Stelle, die es belegt. - Ich finde Sofias Verhalten am Ende richtig. - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. - „Sie steckte sie ein, denn sie glitzerte so schön.“ - „Sofia fand auf dem Spielplatz eine Kette.“ - „Zu Hause hörte sie, dass Lilli weinte, weil sie die Kette ihrer Oma verloren hatte.“ - „Sofia lief sofort zu Lilli und gab die Kette zurück.“ → Lösung: - Ich finde Sofias Verhalten am Ende richtig. → „Sofia lief sofort zu Lilli und gab die Kette zurück.“ - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. → „Sie steckte sie ein, denn sie glitzerte so schön.“ - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. → „Sie steckte sie ein, denn sie glitzerte so schön.“
   - Nr. 38: Was denkst du über Sofia? Wähle ein Urteil und die Stelle, die es belegt. - Ich finde Sofias Verhalten am Ende richtig. - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. - „Zu Hause hörte sie, dass Lilli weinte, weil sie die Kette ihrer Oma verloren hatte.“ - „Sie steckte sie ein, denn sie glitzerte so schön.“ - „Sofia fand auf dem Spielplatz eine Kette.“ - „Sofia lief sofort zu Lilli und gab die Kette zurück.“ → Lösung: - Ich finde Sofias Verhalten am Ende richtig. → „Sofia lief sofort zu Lilli und gab die Kette zurück.“ - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. → „Sie steckte sie ein, denn sie glitzerte so schön.“ - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. → „Sie steckte sie ein, denn sie glitzerte so schön.“
   - Nr. 39: Was denkst du über Sofia? Wähle ein Urteil und die Stelle, die es belegt. - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. - Ich finde Sofias Verhalten am Ende richtig. - „Sofia lief sofort zu Lilli und gab die Kette zurück.“ - „Sofia fand auf dem Spielplatz eine Kette.“ - „Sie steckte sie ein, denn sie glitzerte so schön.“ - „Zu Hause hörte sie, dass Lilli weinte, weil sie die Kette ihrer Oma verloren hatte.“ → Lösung: - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. → „Sie steckte sie ein, denn sie glitzerte so schön.“ - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. → „Sie steckte sie ein, denn sie glitzerte so schön.“ - Ich finde Sofias Verhalten am Ende richtig. → „Sofia lief sofort zu Lilli und gab die Kette zurück.“
-  - Nr. 40: Was denkst du über Sofia? Wähle ein Urteil und die Stelle, die es belegt. - Ich finde Sofias Verhalten am Ende richtig. - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. - „Sofia lief sofort zu Lilli und gab die Kette zurück.“ - „Sofia fand auf dem Spielplatz eine Kette.“ - „Zu Hause hörte sie, dass Lilli weinte, weil sie die Kette ihrer Oma verloren hatte.“ - „Sie steckte sie ein, denn sie glitzerte so schön.“ → Lösung: - Ich finde Sofias Verhalten am Ende richtig. → „Sofia lief sofort zu Lilli und gab die Kette zurück.“ - Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte. → „Sie steckte sie ein, denn sie glitzerte so schön.“ - Ich kann verstehen, dass Sofia die Kette zuerst einsteckt. → „Sie steckte sie ein, denn sie glitzerte so schön.“
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe begruendung-waehlen
 
 - Aufgabe: „Ich finde richtig, dass Sofia die Kette zurückbringt, weil …“ Welcher Satz passt am besten weiter?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ … die Kette schön glitzert. – Das begründet eher, warum sie die Kette behalten wollte.
-  - ✗ … Sofia Glück gehabt hat. – Glück ist kein Grund für richtig oder falsch.
-  - ✓ … Lilli die Kette von ihrer Oma vermisst und weint. – Der Grund nennt, was das Zurückgeben für Lilli bedeutet.
-- Lösung: … Lilli die Kette von ihrer Oma vermisst und weint.
+  - ✗ … die Kette so schön in der Sonne glitzert. – Das begründet eher, warum sie die Kette behalten wollte.
+  - ✗ … Sofia am Nachmittag viel Glück gehabt hat. – Glück ist kein Grund für richtig oder falsch.
+  - ✓ … Lilli die Kette ihrer Oma sehr vermisst. – Der Grund nennt, was das Zurückgeben für Lilli bedeutet.
+- Lösung: … Lilli die Kette ihrer Oma sehr vermisst.
 - Erklärung: Eine gute Begründung nennt, warum das Verhalten anderen nützt oder schadet.
 - Link: [../?via=tutor#begruendung-waehlen](../?via=tutor#begruendung-waehlen)
 
@@ -198,14 +197,14 @@ Lege die Geschichte von der Kette auf die Treppe. So siehst du, wo Sofia sich en
 
 ### Aufgabe schritt-falsch
 
-- Aufgabe: Bei welchem Schritt handelt Sofia noch nicht richtig?
+- Aufgabe: Auf welchen Schritt bezieht sich das Urteil „Ich finde es nicht richtig, dass Sofia die Kette zuerst behalten wollte“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie findet die Kette. – Etwas zu finden ist weder richtig noch falsch.
-  - ✗ Sie läuft zu Lilli. – Damit macht sie es wieder gut.
-  - ✓ Sie steckt die Kette ein. – Sie behält etwas, das ihr nicht gehört, ohne zu fragen.
+  - ✗ Sie findet die Kette. – Beim Finden ist noch nichts entschieden.
+  - ✗ Sie läuft zu Lilli. – Da will sie die Kette nicht mehr behalten.
+  - ✓ Sie steckt die Kette ein. – Hier nimmt sie die Kette an sich, um sie zu behalten.
 - Lösung: Sie steckt die Kette ein.
-- Erklärung: An der Treppe sieht man, dass Sofia erst falsch und dann richtig handelt.
+- Erklärung: Ein Urteil bezieht sich auf einen bestimmten Schritt. An der Treppe findest du ihn.
 - Link: [../?via=tutor#schritt-falsch](../?via=tutor#schritt-falsch)
 
 ### Aufgabe eigenes-urteil
@@ -218,9 +217,10 @@ Lege die Geschichte von der Kette auf die Treppe. So siehst du, wo Sofia sich en
   - > – Für diese App geschrieben, Der letzte Keks, 2026
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Falsch ist, dass er auf den Hund zeigt („zeigte er auf den Hund“), weil der Hund dafür Schimpfe bekommt. Quelle: [/figuren/bewerten/#erklaerung](../../../figuren/bewerten/#erklaerung)
-  - P2 (Inhalt) Gegen „einfach gemein“ spricht, dass er zu Boden sieht: Es ist ihm offenbar nicht egal. Quelle: [/figuren/bewerten/#erklaerung](../../../figuren/bewerten/#erklaerung)
-  - P3 (Inhalt) Am Ende gibt er zu: „Der Hund war es nicht.“ Das macht einen Teil wieder gut. Quelle: [/figuren/bewerten/#erklaerung](../../../figuren/bewerten/#erklaerung)
+  - P1 (Inhalt) Ich sage, was ich falsch finde, mit Grund (der Hund bekommt die Schimpfe) und Stelle („zeigte er auf den Hund“). Quelle: [/figuren/bewerten/#erklaerung](../../../figuren/bewerten/#erklaerung)
+  - P2 (Inhalt) Ich gehe auf „Moritz sah zu Boden“ ein. Quelle: [/figuren/bewerten/#erklaerung](../../../figuren/bewerten/#erklaerung)
+  - P3 (Inhalt) Ich gehe auf „Der Hund war es nicht“ ein. Quelle: [/figuren/bewerten/#erklaerung](../../../figuren/bewerten/#erklaerung)
+  - P4 (Inhalt) Ich sage, ob „einfach gemein“ stimmt, und stütze das mit einer dieser Stellen. Quelle: [/figuren/bewerten/#erklaerung](../../../figuren/bewerten/#erklaerung)
 - Musterantwort: „Ich finde es falsch, dass Moritz auf den Hund zeigt, weil der Hund ausgeschimpft wird, obwohl er nichts getan hat. ‚Einfach gemein‘ finde ich aber zu hart: Moritz sieht zu Boden, es ist ihm also nicht egal. Und später sagt er: ‚Der Hund war es nicht.‘ Damit beginnt er, es wieder gutzumachen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigenes-urteil](../?via=tutor#eigenes-urteil)

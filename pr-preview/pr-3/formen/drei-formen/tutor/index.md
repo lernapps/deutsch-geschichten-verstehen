@@ -72,8 +72,10 @@ festen Stelle, auch wenn auf der Seite noch Platz wäre. In C erzählt niemand: 
 Rede steht der Name, und in Klammern steht, wie man sie spielt. Diese drei Bauweisen heißen Epik, Lyrik und
 Dramatik.
 
-**Merke: Frag nacheinander: Erzählt jemand? Stehen Namen vor der Rede? Ist der Text in Verse geteilt? Ein Reim oder
-wörtliche Rede allein entscheiden nichts.**
+Auch ein Gedicht kann etwas erzählen, wie Text B von der Schnecke. Entscheidend sind dann die Verse.
+
+**Merke: Frag zuerst, ob der Text in Verse geteilt ist, dann, ob Namen vor der Rede stehen. Sonst ist es eine
+Erzählung. Ein Reim oder wörtliche Rede allein entscheiden nichts.**
 
 - **Epik**: Die erzählenden Texte, zum Beispiel Erzählung und Roman.
 
@@ -118,14 +120,14 @@ Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen s
 
 ### Aufgabe welche-form
 
-- Aufgabe: Ein Vers ist eine Zeile eines Gedichts. Welcher Text ist in Verse geteilt?
+- Aufgabe: Welchen der drei Texte könnten zwei Kinder sofort mit verteilten Rollen spielen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Text A – Text A läuft als Fließtext. Die Zeilen enden, wo die Seite endet.
-  - ✗ Text C – In Text C stehen Namen vor den Sätzen. Die Zeilen folgen der Rede.
-  - ✓ Text B – In Text B endet jede Zeile an einer festen Stelle. Das sind Verse.
-- Lösung: Text B
-- Erklärung: Ein Vers ist eine Zeile eines Gedichts. Er endet dort, wo der Dichter ihn enden lässt.
+  - ✗ Text A – In Text A berichtet jemand, was die Schnecke tut. Für zwei Spielende gibt es keine Rede.
+  - ✗ Text B – In Text B stehen Verse, aber kein Name sagt, wer was spricht.
+  - ✓ Text C – Vor jedem Satz steht, wer ihn spricht, und in Klammern, wie.
+- Lösung: Text C
+- Erklärung: Woran das liegt, ist der Unterschied zwischen den drei Bauweisen.
 - Link: [../?via=tutor#welche-form](../?via=tutor#welche-form)
 
 ### Aufgabe woertliche-rede
@@ -145,9 +147,9 @@ Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen s
 - Aufgabe: Woran erkennst du an diesen beiden Texten, dass es Gedichte sind?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie sind kurz. – Auch Erzählungen können sehr kurz sein.
+  - ✗ Sie sind sehr kurz. – Auch Erzählungen können sehr kurz sein.
   - ✓ Sie sind in Verse geteilt. – Jede Zeile endet an einer festen Stelle, nicht am Seitenrand.
-  - ✗ Es kommt Natur vor. – Natur kommt auch in Erzählungen und Theaterstücken vor.
+  - ✗ Sie haben Reime. – Diese beiden reimen sich zwar, aber nicht jedes Gedicht tut das.
 - Lösung: Sie sind in Verse geteilt.
 - Erklärung: Das sichere Merkmal ist die Einteilung in Verse.
 - Link: [../?via=tutor#woran-lyrik](../?via=tutor#woran-lyrik)
@@ -224,7 +226,7 @@ Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen s
 
 ### Aufgabe eigene-form
 
-- Aufgabe: Für den Theaterabend gibt dir Ben sein „Theaterstück“ (ausgedacht): Erkläre Ben, warum das noch kein Theaterstück ist, und schreibe die Stelle so um, dass zwei Kinder sie spielen können.
+- Aufgabe: Für den Theaterabend gibt dir Ben sein „Theaterstück“ (ausgedacht). Lies es unten. Erkläre Ben, warum das noch kein Theaterstück ist, und schreibe die Stelle so um, dass zwei Kinder sie spielen können.
 - Material:
   - > „Hast du meinen Hut gesehen?“, fragte die Ente. Der Frosch zuckte mit den Schultern. „Frag doch die Schnecke“,
   - > sagte er und tauchte ab. Die Ente watschelte los.

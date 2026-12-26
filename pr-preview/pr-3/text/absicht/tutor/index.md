@@ -43,8 +43,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erkennen, ob ein Text erzählt, beschreibt, informiert, anleitet oder überzeugen will.
 
-Du kannst jetzt erkennen, ob ein Text von der Wirklichkeit berichtet. Zwei wahre Texte können aber ganz Verschiedenes
-von dir wollen. Liegt ein Zettel auf dem Küchentisch, musst du wissen: Sollst du nur Bescheid wissen oder etwas tun?
+Du kannst jetzt erkennen, ob ein Text von der Wirklichkeit berichtet. Zwei Texte über dieselbe Sache können aber ganz
+Verschiedenes von dir wollen. Liegt ein Zettel auf dem Küchentisch, musst du wissen: Sollst du nur Bescheid wissen oder etwas tun?
 Wer das erkennt, reagiert richtig und kann selbst so schreiben, dass andere verstehen, was er will.
 
 ### Ein Zettel und eine Geschichte
@@ -57,20 +57,20 @@ Wer das erkennt, reagiert richtig und kann selbst so schreiben, dass andere vers
 
 ### Was der Zettel von dir will
 
-Der Zettel fängt jeden Satz mit einer Aufforderung an: „Nimm …“, „Lass …“, „Rühre …“. Er **leitet an**, du sollst
-etwas tun. In der Geschichte kommt auch etwas nacheinander vor, aber dort erlebt Finn etwas, und du sollst nur mit
-ihm mitfiebern: Der Text **erzählt**.
+Der Zettel fängt jeden Satz mit einer Aufforderung an: „Nimm …“, „Lass …“, „Rühre …“. Er zeigt dir Schritt für
+Schritt, wie etwas geht: Er **leitet an**. In der Geschichte kommt auch etwas nacheinander vor, aber dort erlebt
+Finn etwas, und du sollst nur mit ihm mitfiebern: Der Text **erzählt**.
 
-Ein Text kann noch anderes wollen. „Unser Hund Balu hat ein braunes Fell und ein weißes Ohr“ **beschreibt**: Du
-siehst danach einen bestimmten Hund vor dir. „Die Turnhalle ist ab Montag geschlossen“ **informiert**: Du sollst
-eine Tatsache wissen. Wer beschreibt, teilt natürlich auch etwas mit. Von Beschreiben sprechen wir, wenn es darum
-geht, wie etwas aussieht. „Komm zur Lesenacht, sie ist spannend!“ will dich **überzeugen**: Du sollst etwas
-glauben oder mitmachen, und der Text gibt dir dafür einen Grund oder lobt die Sache.
+Ein Text kann noch anderes wollen. „Unser Hund Balu hat ein braunes Fell und ein weißes Ohr“ **beschreibt**: Er
+sagt, wie ein bestimmtes Tier, Ding oder ein Mensch aussieht, sodass du es erkennen würdest. „Die Turnhalle ist ab
+Montag geschlossen“ **informiert**: Du sollst eine Tatsache wissen. Wer beschreibt, teilt natürlich auch etwas mit,
+aber er malt ein Bild von etwas Bestimmtem. „Komm zur Lesenacht, sie ist spannend!“ will dich **überzeugen**: Du
+sollst Lust bekommen mitzumachen oder etwas glauben, und der Text gibt dir dafür einen Grund oder lobt die Sache.
 
 Viele Texte wollen mehreres. Dann fragst du nach der Hauptabsicht.
 
-**Merke: Frag, was nach dem Lesen mit dir geschehen soll: mitfiebern, etwas sehen, etwas wissen, etwas tun oder
-etwas glauben und mitmachen.**
+**Merke: Frag, was der Text bei dir erreichen will: dass du mitfieberst, etwas vor dir siehst, etwas weißt, etwas
+Schritt für Schritt tust oder etwas glaubst und mitmachen möchtest.**
 
 ### Übung
 
@@ -175,10 +175,10 @@ etwas glauben und mitmachen.**
 - Aufgabe: „Komm mit ins Museum! Dort kannst du echte Dinosaurierknochen sehen, und das ist wirklich spannend.“ Was will der Text vor allem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er will, dass du etwas vor dir siehst. – Die Knochen werden nur genannt, nicht in Farbe und Form beschrieben.
-  - ✗ Er will, dass du etwas weißt. – Du erfährst zwar, was es dort gibt. Aber dafür bräuchte der Satz nicht „Komm mit!“.
-  - ✓ Er will dich dazu bringen mitzukommen. – „Komm mit!“ und „wirklich spannend“ sollen dich überzeugen.
-- Lösung: Er will dich dazu bringen mitzukommen.
+  - ✗ Er will, dass du den Weg dorthin findest. – Der Text sagt nicht, wie man Schritt für Schritt hinkommt.
+  - ✗ Er will, dass du die Knochen kennst. – Du erfährst zwar, was es dort gibt. Aber dafür bräuchte es kein „Komm mit!“.
+  - ✓ Er will, dass du mitkommen möchtest. – „Komm mit!“ und „wirklich spannend“ sollen dir Lust machen.
+- Lösung: Er will, dass du mitkommen möchtest.
 - Erklärung: Ein Text kann Nebenabsichten haben. Gefragt ist, was er vor allem erreichen will.
 - Link: [../?via=tutor#zwei-absichten](../?via=tutor#zwei-absichten)
 

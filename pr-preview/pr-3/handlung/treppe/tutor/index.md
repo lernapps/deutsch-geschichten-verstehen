@@ -49,26 +49,26 @@ Reihenfolge stehen.
 
 ### Was geschah zuerst?
 
-Lena erzählt ihrem Vater: „Ich bin nass bis auf die Haut! Vorhin hat es angefangen zu schütten. Ich war
-nämlich losgelaufen, um unsere Katze vom Dach zu holen. Und die Katze saß dort, weil ein Hund sie
-hochgejagt hatte.“
+Lena erzählt ihrem Vater: „Die Katze und ich sind wieder unten! Oben auf dem Dach bin ich nämlich
+ausgerutscht und hing kurz an der Regenrinne. Hinaufgeklettert war ich, weil ein Hund die Katze dorthin
+gejagt hatte.“
 
 - Aufgabe `zuerst` (unten)
 
 ### Lenas Geschichte als Treppe
 
-Lena fängt beim Ende an: Sie ist nass. Erst danach sagt sie, warum, und ganz zuletzt kommt der Hund, mit dem alles
-begann. „Ich war losgelaufen“ verrät, dass etwas schon vorher geschehen war. Die **Handlung** sind die Schritte in
-der Reihenfolge, in der sie **geschehen**. Jeder Schritt ist etwas, das passiert oder das eine Figur tut. Wie
-jemand aussieht oder wie das Wetter war, ist kein Schritt, solange sich dadurch nichts ändert.
+Lena fängt beim Ende an: Sie ist wieder unten. Ganz zuletzt kommt der Hund, mit dem alles begann. „Ich war
+hinaufgeklettert“ verrät, dass etwas schon vorher geschehen war. Die **Handlung** sind die Schritte in der
+Reihenfolge, in der sie **geschehen**. Jeder Schritt ist etwas, das passiert oder das eine Figur tut. Wie jemand
+aussieht oder wie das Wetter war, ist kein Schritt, solange sich dadurch nichts ändert.
 
 Legst du die Schritte übereinander, den ersten unten, entsteht die **Handlungstreppe**. Ein Schritt darauf ist
-besonders. Sieh dir die Katzengeschichte an: Als Lena dort auf dem Dach ausrutscht, willst du unbedingt wissen,
-wie es weitergeht. Das ist der Höhepunkt, hier mit Rahmen.
+besonders: Als Lena an der Regenrinne hängt, willst du unbedingt wissen, wie es weitergeht. Das ist der
+Höhepunkt, hier mit Rahmen.
 
 - **Höhepunkt**: Der Schritt mit der größten Spannung, an dem noch offen ist, wie es ausgeht.
 
-Interaktiv: Die Treppe von unten nach oben: 1. Ein Hund jagt die Katze auf das Dach. 2. Lena stellt eine Leiter an die Wand, weil die Katze nicht allein herunterkommt. 3. Höhepunkt: Oben rutscht Lena aus und kann sich gerade noch festhalten. 4. Lena zieht sich hoch, greift die Katze und klettert sicher hinunter.
+Interaktiv: Die Treppe von unten nach oben: 1. Ein Hund jagt die Katze auf das Dach. 2. Lena klettert zu der Katze hinauf. 3. Höhepunkt: Lena rutscht aus und hängt an der Regenrinne. 4. Lena und die Katze kommen unten an.
 
 **Merke: Ordne nach dem, was geschieht, nicht nach dem, was zuerst erzählt wird. Der Höhepunkt ist nicht einfach der letzte Schritt.**
 
@@ -88,10 +88,10 @@ Und jetzt die ganze Treppe mit acht Stufen.
 
 Nun ohne Kärtchen. Lies die Geschichte.
 
-> Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Am Morgen hatte er noch fröhlich geklingelt und war mit dem Rad gegen die Mülltonne gerollt. Jetzt musste er zum Training. Draußen wurde es schon dunkel, und ein kalter Wind
+> Am Abend sah Ben, dass sein Fahrradlicht kaputt war. Am Morgen hatte er noch fröhlich geklingelt und war mit dem Rad gegen die Mülltonne gerollt. Jetzt musste er zum Training und hockte mit dem Rad vor dem Haus. Draußen wurde es schon dunkel, und ein kalter Wind
 > pfiff durch die Straße. Er durchsuchte die Werkzeugkiste nach einer neuen Birne. Schließlich fand er sie. Aber
 > als er sie einsetzen wollte, rutschte sie ihm aus den Fingern und rollte Richtung Gully. Die Laternen gingen an.
-> Im letzten Moment erwischte Ben sie. Dann schraubte er sie fest, das Licht ging an, und er fuhr los.
+> Im letzten Moment erwischte Ben die Birne. Dann schraubte er sie fest, das Licht ging an, und er fuhr los.
 >
 > – Für diese App geschrieben, Bens Fahrradlicht, 2026
 
@@ -107,8 +107,8 @@ Nun ohne Kärtchen. Lies die Geschichte.
 
 - Aufgabe: In welcher Reihenfolge ist alles geschehen? Lena erzählt anders.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ein Hund jagt die Katze auf das Dach., 2. Lena läuft los, um die Katze zu holen., 3. Es beginnt zu schütten., 4. Lena steht nass vor ihrem Vater.
-- Erklärung: Lena erzählt zuerst das Ende. Am Anfang steht der Hund, denn ohne ihn säße die Katze nicht auf dem Dach. „war losgelaufen“ heißt: Das war schon vorher. Lena lief also los, bevor es zu schütten begann.
+- Lösung: 1. Ein Hund jagt die Katze auf das Dach., 2. Lena klettert zu der Katze hinauf., 3. Lena rutscht aus und hängt an der Regenrinne., 4. Lena und die Katze kommen unten an.
+- Erklärung: Lena erzählt zuerst das Ende. „Hinaufgeklettert war ich“ und „gejagt hatte“ heißen: Das war schon vorher. Am Anfang steht der Hund, denn ohne ihn säße die Katze nicht auf dem Dach.
 - Tipp der App: Frag bei jedem Satz von Lena: Was musste davor schon geschehen sein?
 - Link: [../?via=tutor#zuerst](../?via=tutor#zuerst)
 
@@ -136,9 +136,7 @@ Nun ohne Kärtchen. Lies die Geschichte.
   - Nr. 12: Ordne die Geschichte „Berta und der Sprungturm“ auf der Treppe. - Berta springt, klatscht ins Wasser und taucht stolz wieder auf. - Berta schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an. - Am Freitag will die Schnecke Berta im Freibad zum ersten Mal vom Sprungturm springen. → Lösung: 1. Am Freitag will die Schnecke Berta im Freibad zum ersten Mal vom Sprungturm springen. 2. Berta schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an. 3. Berta springt, klatscht ins Wasser und taucht stolz wieder auf.
   - Nr. 13: Ordne die Geschichte „Der Drachen in der Eiche“ auf der Treppe. - Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter. - Der Drachen von Mika verfängt sich hoch oben in der alten Eiche auf der Wiese. - Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. → Lösung: 1. Der Drachen von Mika verfängt sich hoch oben in der alten Eiche auf der Wiese. 2. Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. 3. Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter.
   - Nr. 14: Ordne die Geschichte „Der Drachen in der Eiche“ auf der Treppe. - Der Drachen von Mika verfängt sich hoch oben in der alten Eiche auf der Wiese. - Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter. - Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. → Lösung: 1. Der Drachen von Mika verfängt sich hoch oben in der alten Eiche auf der Wiese. 2. Opa Kurt eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. 3. Mit einem letzten Zug holt Opa Kurt den Drachen heil herunter.
-  - Nr. 15: Ordne die Geschichte „Berta und der Sprungturm“ auf der Treppe. - Berta springt, klatscht ins Wasser und taucht stolz wieder auf. - Am Freitag will die Schnecke Berta im Freibad zum ersten Mal vom Sprungturm springen. - Berta schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an. → Lösung: 1. Am Freitag will die Schnecke Berta im Freibad zum ersten Mal vom Sprungturm springen. 2. Berta schaut vom Brett in die Tiefe, ihre Fühler zittern, und alle unten halten den Atem an. 3. Berta springt, klatscht ins Wasser und taucht stolz wieder auf.
-  - Nr. 16: Ordne die Geschichte „Der Drachen in der Eiche“ auf der Treppe. - Mit einem letzten Zug holt Opa Heinz den Drachen heil herunter. - Opa Heinz eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. - Der Drachen von Mika verfängt sich hoch oben in der alten Eiche auf der Wiese. → Lösung: 1. Der Drachen von Mika verfängt sich hoch oben in der alten Eiche auf der Wiese. 2. Opa Heinz eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. 3. Mit einem letzten Zug holt Opa Heinz den Drachen heil herunter.
-- Hier stehen die Nummern 1 bis 16 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 14 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe treppe-fuenf
 
@@ -189,7 +187,8 @@ Nun ohne Kärtchen. Lies die Geschichte.
   - Nr. 11: Ordne die Geschichte „Der Kuchen für die Nachbarin“ auf der Treppe. - Emil zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun. - Emil verrührt Butter, Zucker und Mehl zu einem Teig. - Am Mittwoch nach dem Essen will Emil in der Küche heimlich einen Kuchen für Frau Kaya backen. - Als Emil das letzte Ei in den Teig schlagen will, rollt es vom Tisch und zerplatzt. - Emil und Frau Kaya essen ein warmes Stück und lachen über den braunen Rand. - Statt Ei rührt Emil Apfelmus in den Teig und schiebt ihn in den Ofen. - Am Ende spülen die beiden gemeinsam die Schüssel. - Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf. → Lösung: 1. Am Mittwoch nach dem Essen will Emil in der Küche heimlich einen Kuchen für Frau Kaya backen. 2. Emil verrührt Butter, Zucker und Mehl zu einem Teig. 3. Als Emil das letzte Ei in den Teig schlagen will, rollt es vom Tisch und zerplatzt. 4. Statt Ei rührt Emil Apfelmus in den Teig und schiebt ihn in den Ofen. 5. Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf. 6. Emil zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun. 7. Emil und Frau Kaya essen ein warmes Stück und lachen über den braunen Rand. 8. Am Ende spülen die beiden gemeinsam die Schüssel. Höhepunkt: Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf.
   - Nr. 12: Ordne die Geschichte „Der Drachen in der Eiche“ auf der Treppe. - Jona will hinaufklettern, aber der unterste Ast ist viel zu hoch. - Eine Böe reißt Jona die Schnur aus der Hand, und der Drachen treibt davon. - Der Drachen von Jona verfängt sich hoch oben in der alten Eiche auf der Wiese. - Mit einem letzten Zug holt Opa Heinz den Drachen heil herunter. - Jona wickelt die Schnur auf und läuft mit dem Drachen froh nach Hause. - Opa Heinz eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. - Jona ruft laut um Hilfe. - Nach der Schule lässt Jona auf der Wiese den neuen Drachen steigen. → Lösung: 1. Nach der Schule lässt Jona auf der Wiese den neuen Drachen steigen. 2. Eine Böe reißt Jona die Schnur aus der Hand, und der Drachen treibt davon. 3. Der Drachen von Jona verfängt sich hoch oben in der alten Eiche auf der Wiese. 4. Jona will hinaufklettern, aber der unterste Ast ist viel zu hoch. 5. Jona ruft laut um Hilfe. 6. Opa Heinz eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich. 7. Mit einem letzten Zug holt Opa Heinz den Drachen heil herunter. 8. Jona wickelt die Schnur auf und läuft mit dem Drachen froh nach Hause. Höhepunkt: Opa Heinz eilt herbei und fischt mit einer Angelrute nach der Schnur, da knackt der Ast gefährlich.
   - Nr. 13: Ordne die Geschichte „Der Kuchen für die Nachbarin“ auf der Treppe. - Emil verrührt Butter, Zucker und Mehl zu einem Teig. - Am Ende spülen die beiden gemeinsam die Schüssel. - Statt Ei rührt Emil Apfelmus in den Teig und schiebt ihn in den Ofen. - Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf. - Emil zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun. - Emil und Frau Kaya essen ein warmes Stück und lachen über den braunen Rand. - Am Sonntagvormittag will Emil in der Küche heimlich einen Kuchen für Frau Kaya backen. - Als Emil das letzte Ei in den Teig schlagen will, rollt es vom Tisch und zerplatzt. → Lösung: 1. Am Sonntagvormittag will Emil in der Küche heimlich einen Kuchen für Frau Kaya backen. 2. Emil verrührt Butter, Zucker und Mehl zu einem Teig. 3. Als Emil das letzte Ei in den Teig schlagen will, rollt es vom Tisch und zerplatzt. 4. Statt Ei rührt Emil Apfelmus in den Teig und schiebt ihn in den Ofen. 5. Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf. 6. Emil zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun. 7. Emil und Frau Kaya essen ein warmes Stück und lachen über den braunen Rand. 8. Am Ende spülen die beiden gemeinsam die Schüssel. Höhepunkt: Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf.
-- Hier stehen die Nummern 1 bis 13 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 14: Ordne die Geschichte „Der Kuchen für die Nachbarin“ auf der Treppe. - Emil und Frau Kaya essen ein warmes Stück und lachen über den braunen Rand. - Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf. - Emil zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun. - Emil verrührt Butter, Zucker und Mehl zu einem Teig. - Am Mittwoch nach dem Essen will Emil in der Küche heimlich einen Kuchen für Frau Kaya backen. - Als Emil das letzte Ei in den Teig schlagen will, rollt es vom Tisch und zerplatzt. - Am Ende spülen die beiden gemeinsam die Schüssel. - Statt Ei rührt Emil Apfelmus in den Teig und schiebt ihn in den Ofen. → Lösung: 1. Am Mittwoch nach dem Essen will Emil in der Küche heimlich einen Kuchen für Frau Kaya backen. 2. Emil verrührt Butter, Zucker und Mehl zu einem Teig. 3. Als Emil das letzte Ei in den Teig schlagen will, rollt es vom Tisch und zerplatzt. 4. Statt Ei rührt Emil Apfelmus in den Teig und schiebt ihn in den Ofen. 5. Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf. 6. Emil zieht den Kuchen gerade noch rechtzeitig heraus: Nur der Rand ist braun. 7. Emil und Frau Kaya essen ein warmes Stück und lachen über den braunen Rand. 8. Am Ende spülen die beiden gemeinsam die Schüssel. Höhepunkt: Der Kuchen ist noch im Ofen, da klingelt Frau Kaya an der Tür, und gleichzeitig steigt Rauch auf.
+- Hier stehen die Nummern 1 bis 14 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ben-reihenfolge
 
@@ -208,7 +207,7 @@ Nun ohne Kärtchen. Lies die Geschichte.
   - ✓ Ben durchsucht die Werkzeugkiste nach einer Birne. – Das tut Ben, und daraus folgt das Weitere.
   - ✗ Ben muss noch zum Training. – Das erklärt nur, warum es eilt. Dabei passiert nichts.
   - ✓ Die Birne rollt Richtung Gully. – Die Birne rutscht weg. Darauf muss Ben reagieren.
-  - ✗ Draußen ist es dunkel geworden. – Das beschreibt, wie es draußen ist. Niemand tut etwas, und nichts daraus folgt.
+  - ✗ Draußen ist es dunkel geworden. – Das beschreibt, wie es draußen ist. Es ist kein Ereignis, das Ben auslöst oder das ihm zustößt.
   - ✓ Ben schraubt die Birne fest, und das Licht geht an. – Damit ist das Problem gelöst.
 - Lösung: Ben durchsucht die Werkzeugkiste nach einer Birne.; Die Birne rollt Richtung Gully.; Ben schraubt die Birne fest, und das Licht geht an.
 - Erklärung: Ein Schritt der Handlung ist etwas, das geschieht oder das eine Figur tut und das die Geschichte weiterbringt. Beschreibungen helfen beim Vorstellen.

@@ -92,22 +92,22 @@ Lege die Kapitel 4 bis 6 auf die Treppe und markiere den Höhepunkt.
 - Aufgabe: Warum fällt es Nela schwer, die Dose zurückzubringen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie mag den Schlüssel so gern. – Davon steht nichts da. Schau im Übungsbuch in Kapitel 2 nach.
-  - ✗ Sie weiß nicht, wo Herr Brandt wohnt. – Er wohnt im Erdgeschoss, das weiß sie.
-  - ✓ Sie hat die Dose ohne Erlaubnis genommen, und Herr Brandt gilt als unfreundlich. – Beides macht den Gang zu ihm schwer.
-- Lösung: Sie hat die Dose ohne Erlaubnis genommen, und Herr Brandt gilt als unfreundlich.
+  - ✗ Sie hat den Schlüssel inzwischen verloren und schämt sich dafür. – Davon steht nichts da. Schau im Übungsbuch in Kapitel 2 nach.
+  - ✗ Sie weiß nicht, in welcher Wohnung Herr Brandt zu finden ist. – Er wohnt im Erdgeschoss, das weiß sie.
+  - ✓ Sie hat die Dose heimlich genommen, und er gilt als unfreundlich. – Beides macht den Gang zu ihm schwer.
+- Lösung: Sie hat die Dose heimlich genommen, und er gilt als unfreundlich.
 - Erklärung: Die Gründe stehen in den ersten drei Kapiteln.
 - Link: [../?via=tutor#erinnern](../?via=tutor#erinnern)
 
 ### Aufgabe frage-4
 
-- Aufgabe: Warum öffnet Herr Brandt die Tür zuerst nicht ganz?
+- Aufgabe: Warum bleibt die Tür auch dann noch einen Spalt offen, als Nela ihm die Dose hinhält?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Herr Brandt weiß noch nicht, ob er Nela hereinlassen will. – Er sieht lange auf die Dose: Er ist überrascht und zögert.
-  - ✗ Die Tür klemmt wegen des Gewitters. – Davon steht nichts da. Lies Kapitel 4 noch einmal.
-  - ✗ Er will die Dose nicht sehen. – Er sieht sie lange an.
-- Lösung: Herr Brandt weiß noch nicht, ob er Nela hereinlassen will.
+  - ✓ Er ist überrascht und weiß noch nicht, was er tun soll. – Er sieht lange auf die Dose, bevor er die Tür ganz öffnet.
+  - ✗ Die Tür klemmt, weil es draußen stürmt und heftig regnet. – Davon steht nichts da. Lies Kapitel 4 noch einmal.
+  - ✗ Er will die Dose nicht sehen und schaut lieber woandershin. – Er sieht sie lange an.
+- Lösung: Er ist überrascht und weiß noch nicht, was er tun soll.
 - Erklärung: Was eine Figur tut, zeigt, was in ihr vorgeht.
 - Link: [../?via=tutor#frage-4](../?via=tutor#frage-4)
 
@@ -191,10 +191,10 @@ Lege die Kapitel 4 bis 6 auf die Treppe und markiere den Höhepunkt.
 - Aufgabe: Was ist nach dem Höhepunkt geklärt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie Herr Brandt wirklich ist und wozu der Schlüssel gehört. – Kapitel 5 beantwortet die offenen Fragen.
-  - ✗ Warum Nela gern gräbt. – Das war keine offene Frage der Geschichte.
-  - ✗ Wo Ilyas zur Schule geht. – Davon erzählt das Buch nichts.
-- Lösung: Wie Herr Brandt wirklich ist und wozu der Schlüssel gehört.
+  - ✓ Wie Herr Brandt wirklich ist und wozu der Schlüssel passt. – Kapitel 5 beantwortet die offenen Fragen.
+  - ✗ Warum Nela so gern unter dem Apfelbaum nach Sachen gräbt. – Das war keine offene Frage der Geschichte.
+  - ✗ In welche Schule Ilyas geht und wer in seiner Klasse sitzt. – Davon erzählt das Buch nichts.
+- Lösung: Wie Herr Brandt wirklich ist und wozu der Schlüssel passt.
 - Erklärung: Die Auflösung beantwortet, was bis zum Höhepunkt offen war.
 - Link: [../?via=tutor#aufloesung](../?via=tutor#aufloesung)
 

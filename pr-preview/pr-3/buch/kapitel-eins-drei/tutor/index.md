@@ -163,10 +163,10 @@ Lege die Kapitel 1 bis 3 auf die Treppe.
 - Aufgabe: Warum wird Nela „heiß im Gesicht“, als sie das Foto sieht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil es in der Wohnung sehr warm ist. – Von der Wärme steht nichts da. Lies Kapitel 3 noch einmal.
-  - ✓ Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört. – Sie schämt sich, ohne dass das Wort dasteht.
-  - ✗ Weil sie sich über das schöne Foto freut. – Der nächste Satz sagt etwas anderes: Die Dose gehörte nicht ihr.
-- Lösung: Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört.
+  - ✗ Weil es in der Wohnung an diesem Morgen sehr warm ist. – Von der Wärme steht nichts da. Lies Kapitel 3 noch einmal.
+  - ✓ Weil sie merkt, dass sie etwas von Herrn Brandt behalten hat. – Sie schämt sich, ohne dass das Wort dasteht.
+  - ✗ Weil sie sich über das schöne alte Foto von Herzen freut. – Der nächste Satz sagt etwas anderes: Die Dose gehörte nicht ihr.
+- Lösung: Weil sie merkt, dass sie etwas von Herrn Brandt behalten hat.
 - Erklärung: Gefühle stehen oft zwischen den Zeilen.
 - Link: [../?via=tutor#frage-3](../?via=tutor#frage-3)
 

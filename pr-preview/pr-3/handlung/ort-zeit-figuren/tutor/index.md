@@ -43,13 +43,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wo und wann eine Geschichte spielt und wer Haupt- und wer Nebenfigur ist.
 
-Die Treppe zeigt dir, was geschieht. Beim Lesen willst du dir aber auch alles vorstellen: Wo bin ich, wann ist das, und
-um wen geht es? Viele Geschichten sagen das nicht geradeheraus. Dann musst du es selbst herausfinden.
+Die Treppe zeigt dir, was geschieht. Stell dir nun vor, du sollst zu einer Geschichte ein Bild malen: Wo spielt
+es, wann, und wer kommt in die Mitte? Viele Geschichten sagen das nicht geradeheraus. Dann musst du es selbst
+herausfinden.
 
 ### Wo und wann?
 
-„Der letzte Bus war längst weg. Die Verkäuferin wischte schon die Theke ab, und im Regal
-standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
+„‚Wir schließen gleich‘, sagte die Verkäuferin und wischte die Theke ab. Der letzte Bus war längst weg, und im
+Regal standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
 
 - Aufgabe `wo-ist-jule` (unten)
 
@@ -61,7 +62,7 @@ sieht, hört, riecht oder das Leute gerade tun. Aus ihnen **erschließt** du, wa
 
 Ort, Zeit und Figuren bilden den **Fuß** der Handlungstreppe, denn ohne sie hängen die Schritte in der Luft. Bei
 den Figuren ist Jule die, um die es geht: Sie will etwas, und die Geschichte folgt ihr. Die Verkäuferin ist eine
-**Nebenfigur**, sie kommt dazu, hilft oder stört.
+**Nebenfigur**, obwohl sie zuerst redet: Sie kommt dazu, hilft oder stört.
 
 **Merke: Nenne zu Ort und Zeit immer den Hinweis. Die Hauptfigur ist nicht einfach die, die zuerst redet.**
 
@@ -101,11 +102,11 @@ Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Ort und Zeit stehe
 
 ### Aufgabe hinweise-zeit
 
-- Aufgabe: Welcher Hinweis verrät welche Zeit? Ordne zu.
+- Aufgabe: Welcher Hinweis verrät welche Tageszeit? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Bäcker schließt gerade die Ladentür auf, und die Brötchen dampfen noch. – früher Morgen; Die Schatten auf dem Hof sind ganz kurz, und alle suchen den Schatten. – Mittag im Sommer; Im Treppenhaus riecht es nach Abendbrot, und jemand schaltet das Licht an. – Abend; Der Atem steht als Wolke in der Luft, und die Pfützen knacken unter den Schuhen. – kalter Wintertag
-- Erklärung: Ort und Zeit stehen oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie.
-- Tipp der App: Suche in jedem Satz, was man sehen oder hören kann. Welche Zeit passt dazu?
+- Lösung: Der Bäcker schließt gerade die Ladentür auf, und die Brötchen dampfen noch. – früher Morgen; Die Schatten auf dem Hof sind ganz kurz, und aus der Mensa riecht es nach Suppe. – Mittag; Im Treppenhaus geht das Licht an, und aus den Küchen klappert Geschirr. – Abend; Alle Fenster ringsum sind dunkel, eine Eule ruft, und die Straße ist leer. – mitten in der Nacht
+- Erklärung: Die Tageszeit steht oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie.
+- Tipp der App: Suche in jedem Satz, was man sehen oder hören kann. Wann am Tag ist das so?
 - Link: [../?via=tutor#hinweise-zeit](../?via=tutor#hinweise-zeit)
 
 ### Aufgabe ort-ole
@@ -197,7 +198,7 @@ Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Ort und Zeit stehe
 
 ### Aufgabe fuss-eigen
 
-- Aufgabe: Euer Lesekreis druckt eine Geschichte. Nele soll das Bild dazu zeichnen und fragt dich: „Wo und wann spielt das, und wen zeichne ich groß in die Mitte?“ Das ist der Anfang (ausgedacht): Antworte Nele und nenne zu jeder Angabe den Hinweis, der sie verrät.
+- Aufgabe: Euer Lesekreis druckt eine Geschichte. Nele soll das Bild dazu zeichnen und fragt dich: „Wo und wann spielt das, und wen zeichne ich groß in die Mitte?“ Lies unten den Anfang (ausgedacht). Antworte Nele und nenne zu jeder Angabe den Hinweis, der sie verrät.
 - Material:
   - > „Noch ein Ball, dann ist Schluss!“, rief die Trainerin. Pia wrang ihr Trikot aus. Hinter den hohen Fenstern war es
   - > schwarz, nur die Lampen am Parkplatz brannten. Oben auf der Tribüne gähnte ihr Vater und sah auf die Uhr. Pia

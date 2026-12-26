@@ -57,12 +57,23 @@ Wochen nach, weil ihr über das Buch sprecht: Hilft dir dann „Das war voll coo
 Aus „Kapitel 4. Das war voll cool.“ erfährst du später nicht, was geschah und was dir daran gefiel. Ein Eintrag
 hilft dir, wenn er auch dann noch verständlich ist. Dafür nennt er, **was passiert**, und zwar in **eigenen
 Worten**, denn nur dann hast du es selbst verstanden. Er enthält einen **eigenen Gedanken** und sagt, **wo** die
-Stelle steht, damit du sie wiederfindest. Aus dem schwachen Eintrag wird so: „Kapitel 3: Nela entdeckt, dass die
-Dose Herrn Brandt gehört. Ich finde, sie sollte sie zurückgeben, weil sie ihm wichtig sein muss.“
+Stelle steht, damit du sie wiederfindest. Aus dem schwachen Eintrag wird so: „Kapitel 4: Nela klingelt bei Herrn Brandt und gibt ihm die
+Dose. Ich fand das mutig, weil sie sich traut, obwohl er brummt.“
 
 **Merke: Prüf jeden Eintrag auf Ereignis, eigene Worte, eigenen Gedanken und Stelle.**
 
 ### Übung
+
+> Herr Brandt bat Nela in die Küche und machte Kakao.
+> Hanna sei seine Frau gewesen, erzählte er, und sie sei vor drei Jahren gestorben.
+> Den Schlüssel habe sie gut versteckt, damit er ihn nicht zu früh finde.
+> Er holte eine kleine Holzkiste aus dem Schrank.
+> Der Schlüssel passte.
+> In der Kiste lag ein Brief.
+> Herr Brandt las ihn leise, und dann las er ihn Nela noch einmal laut vor.
+> „Die Samen sind von unserem Apfelbaum“, stand darin.
+>
+> – Für diese App geschrieben, Die blaue Dose, Kapitel 5, 2026
 
 - Aufgabe `was-fehlt` (unten)
 
@@ -84,7 +95,7 @@ Dose Herrn Brandt gehört. Ich finde, sie sollte sie zurückgeben, weil sie ihm 
 
 ### Aufgabe was-fehlt
 
-- Aufgabe: Jedem Eintrag fehlt vor allem eines. Ordne zu. Du darfst dafür in den Kapiteln nachlesen.
+- Aufgabe: Jedem Eintrag fehlt vor allem eines. Ordne zu. Kapitel 5 steht darüber zum Vergleichen.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ – eigene Worte; „Nela findet die Dose und versteckt sie. Ich finde das falsch.“ – die Angabe der Stelle; „Kapitel 6: Die drei pflanzen die Samen.“ – ein eigener Gedanke; „Kapitel 2: Ich finde Ilyas klug.“ – was passiert
 - Erklärung: Prüfe jeden Eintrag mit den vier Fragen: Ereignis, eigene Worte, eigener Gedanke, Stelle.
@@ -105,7 +116,7 @@ Dose Herrn Brandt gehört. Ich finde, sie sollte sie zurückgeben, weil sie ihm 
 
 ### Aufgabe eigener-eintrag
 
-- Aufgabe: Ben zeigt dir seinen Eintrag (ausgedacht) und fragt: „Ist der so gut?“ Vergleiche mit Kapitel 5. Sag Ben, was fehlt, und schreibe ihm einen besseren Eintrag.
+- Aufgabe: Ben zeigt dir seinen Eintrag (ausgedacht) und fragt: „Ist der so gut?“ Vergleiche mit Kapitel 5 oben auf dieser Seite. Sag Ben, was fehlt, und schreibe ihm einen besseren Eintrag.
 - Material:
   - > Herr Brandt bat Nela in die Küche und machte Kakao. Er holte eine kleine Holzkiste aus dem Schrank. Ich fand das
   - > Kapitel gut.
